@@ -37,6 +37,10 @@
 			"Enabled": true
 		},
 		{
+			"Name": "AndroidFileServer",
+			"Enabled": false
+		},
+		{
 			"Name": "AESGCMHandlerComponent",
 			"Enabled": true
 		},

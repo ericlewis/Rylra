@@ -4,6 +4,8 @@
 
 The project is pinned to Unreal Engine 5.9. The Mac development target uses arm64 and Metal SM6. Keep the engine source, MetaHuman Creator core data and the Xcode Metal toolchain installed. The project-local MetaHuman Crowd Content plugin carries the character samples. No extra service or account is required to run the local game.
 
+The [Android File Server](https://dev.epicgames.com/documentation/en-us/unreal-engine/android-file-server-for-unreal-engine) plugin and its network transfer setting are disabled. The Mac and Linux targets do not use it. If Android development resumes, use ADB or configure a new private token outside version control. Treat the former development token as exposed.
+
 The 5.9 descriptor refresh was limited to the cached `SupportedTargetPlatforms` metadata for `PlayFabParty`, `XInputDevice` and `GameInputWindows`. Their enabled states and platform allowlists are unchanged. UnrealBuildTool still reports that the engine's Fab plugin uses `ToolsetRegistry` without declaring the dependency in its plugin descriptor. The editor and game build with the installed descriptors. Recheck this warning when upgrading the engine.
 
 | Command | Result |

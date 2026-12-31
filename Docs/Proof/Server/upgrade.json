@@ -1,0 +1,91 @@
+{
+  "automation": {
+    "fullTestPath": "Rylra.Saves.TypedReader",
+    "state": "Success",
+    "errors": 0,
+    "warnings": 0
+  },
+  "previous_settings_round_trip": [
+    "controller sensitivity",
+    "mouse sensitivity",
+    "inverted vertical axis",
+    "subtitles",
+    "background audio"
+  ],
+  "local_settings_file_unchanged": true,
+  "coast": {
+    "passed": true,
+    "map": "L_CoastalSurvival",
+    "original_unchanged": true,
+    "runs": [
+      {
+        "loaded": true,
+        "imported": true,
+        "buildings": 0,
+        "saved": true,
+        "elapsed_seconds": 3.09,
+        "clock_delta_minutes": 3.09,
+        "exit": 0
+      },
+      {
+        "loaded": true,
+        "imported": false,
+        "buildings": 0,
+        "saved": true,
+        "elapsed_seconds": 3.35,
+        "clock_delta_minutes": 3.35,
+        "exit": 0
+      }
+    ]
+  },
+  "hosted": {
+    "host": "editor dedicated server",
+    "transport": "DTLS",
+    "network": "loopback",
+    "processes": [
+      {
+        "role": "OnlineReturn",
+        "exit": 0,
+        "elapsed_s": 86.4,
+        "checks": [
+          "OnlineReturn 0 Solo saved, travel requested",
+          "OnlineReturn 1 DTLS connected and crew replicated without a local host pawn",
+          "OnlineReturn 2 Restored the shared base, crate and separate kit after process restart",
+          "PASS OnlineReturn step=99 Solo restored independently"
+        ]
+      },
+      {
+        "role": "OnlineReturnPeer",
+        "exit": 0,
+        "elapsed_s": 171.5,
+        "checks": [
+          "OnlineReturnPeer 0 Solo saved, travel requested",
+          "OnlineReturnPeer 1 DTLS connected and crew replicated without a local host pawn",
+          "OnlineReturnPeer 2 Restored the shared base, crate and separate kit after process restart",
+          "PASS OnlineReturnPeer step=99 Solo restored independently"
+        ]
+      },
+      {
+        "role": "restarted-server",
+        "exit": 0,
+        "elapsed_s": 326.7,
+        "checks": []
+      }
+    ],
+    "samples": [
+      {
+        "state": "empty",
+        "rss_MiB": 5394.9,
+        "cpu_percent": 38.4
+      }
+    ],
+    "passed": true,
+    "previous_generation": 14,
+    "migrated_generation": 19,
+    "original_files_unchanged": 6,
+    "same_world": true,
+    "solo_slots": 2,
+    "returning_players": 2,
+    "no_invite_keys_in_logs": true
+  }
+}

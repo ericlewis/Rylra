@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2048" height="1024" viewBox="0 0 2048 1024">
+  <title>Rylra · Salt Reach</title>
+  <defs>
+    <path id="r" fill-rule="evenodd" d="M0 0H265L342 77V213L272 283L359 434H228L148 293H112V434H0V182L43 139H0ZM112 96V197H208L230 175V118L208 96Z"/>
+    <g id="name" transform="translate(72 240)">
+      <use xlink:href="#r"/>
+      <path transform="translate(373 0)" d="M0 0H126L194 153L262 0H387L250 274V434H138V274Z"/>
+      <path transform="translate(793 0)" d="M0 0H114V329H307L272 434H0Z"/>
+      <use xlink:href="#r" x="1131"/>
+      <path transform="translate(1507 0)" fill-rule="evenodd" d="M0 434L126 0H272L398 434H280L262 363H135L117 434ZM159 270H238L199 115Z"/>
+    </g>
+    <g id="subtitle" transform="translate(515 734)" fill="none" stroke-width="16" stroke-linejoin="bevel">
+      <path d="M-443 33H-48M1065 33H1462" stroke-width="10"/>
+      <path d="M61 0H0V33H61V66H0M107 74L135 -3H148L176 74M121 43H162M228 -8V66H282M323 0H395M359 0V74"/>
+      <path d="M497 74V0H556V34H497M528 34L561 72M677 0H616V66H677M616 33H669"/>
+      <path d="M723 74L751 -3H764L792 74M737 43H778M902 0H843V66H902M957 -8V74M1017 -8V74M957 33H1017"/>
+    </g>
+    <filter id="diffuse" x="-20%" y="-45%" width="140%" height="190%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <rect id="ground" width="2048" height="1024" fill="#132426"/>
+  <use id="glow" xlink:href="#name" filter="url(#diffuse)" opacity="0"/>
+  <use id="edge-light" xlink:href="#name" filter="url(#edge)" opacity="0"/>
+  <use id="letters" xlink:href="#name" fill="#f3efdf"/>
+  <use id="reach" xlink:href="#subtitle" stroke="#f9b356"/>
+</svg>

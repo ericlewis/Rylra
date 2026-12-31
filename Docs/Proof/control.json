@@ -1,0 +1,94 @@
+{
+  "name": "Rylra_Automation_Render_FF14039D2F494B1CAEABDDFC5EA57E79",
+  "seconds": 20.02,
+  "frames": 706,
+  "frame_ms": {
+    "avg": 28.348,
+    "p50": 27.973,
+    "p95": 33.828,
+    "p99": 40.467,
+    "max": 41.983
+  },
+  "game_ms": {
+    "avg": 2.564,
+    "p50": 2.46,
+    "p95": 3.333,
+    "p99": 3.912,
+    "max": 5.723
+  },
+  "render_ms": {
+    "avg": 28.355,
+    "p50": 27.847,
+    "p95": 33.841,
+    "p99": 40.04,
+    "max": 41.972
+  },
+  "gpu_ms": {
+    "avg": 23.389,
+    "p50": 22.616,
+    "p95": 28.734,
+    "p99": 31.608,
+    "max": 34.954
+  },
+  "context": {
+    "name": "Rylra_Automation_Render_FF14039D2F494B1CAEABDDFC5EA57E79",
+    "back_buffer": [
+      1920,
+      1080
+    ],
+    "rhi": "Metal",
+    "feature_level": "SM6",
+    "scalability": {
+      "resolution": 0,
+      "view_distance": 3,
+      "anti_aliasing": 3,
+      "shadow": 3,
+      "gi": 3,
+      "reflection": 3,
+      "post_process": 3,
+      "texture": 3,
+      "effects": 3,
+      "foliage": 3,
+      "shading": 3
+    },
+    "cvars": {
+      "r.VSync": "0",
+      "t.MaxFPS": "0",
+      "r.AntiAliasingMethod": "4",
+      "r.ScreenPercentage": "0"
+    },
+    "camera": {
+      "location": [
+        1641.2,
+        -1573.0,
+        159.3
+      ],
+      "rotation": [
+        0.57,
+        -85.87,
+        0.0
+      ]
+    },
+    "map": "L_MeadowReach",
+    "game_mode": "OutlandsGameMode",
+    "build": "5.9.0-61469031+++UE5+Release-5.9 Development",
+    "renderer_queries": {
+      "r.DynamicGlobalIlluminationMethod": "1",
+      "r.Lumen.DiffuseIndirect.Allow": "1",
+      "r.ReflectionMethod": "1",
+      "r.Lumen.Reflections.Allow": "1",
+      "r.Lumen.HardwareRayTracing": "1",
+      "r.RayTracing": "1",
+      "r.Nanite": "1",
+      "r.Shadow.Virtual.Enable": "1",
+      "r.AntiAliasingMethod": "4",
+      "r.Streaming.PoolSize": "12288"
+    },
+    "renderer_reports_ray_tracing": true,
+    "renderer_reports_ray_tracing_shaders": true
+  },
+  "hardware": "macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+  "average_fps": 35.26,
+  "panel_zero_after_run": false,
+  "condition": "control"
+}

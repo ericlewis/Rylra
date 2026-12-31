@@ -1,0 +1,50 @@
+{
+  "target": "Rylra-Mac-Shipping",
+  "version": "0.2.1",
+  "uuid": "7C8FA5FF-DFE8-3029-9983-DEA66BD18106",
+  "passes": [
+    {
+      "run": "fresh",
+      "exit": 0,
+      "elapsed": 74.4,
+      "hour": 8.34666919708252,
+      "food": 72.53807067871094,
+      "water": 62.97031784057617,
+      "bytes": 13081,
+      "loaded_bundle_libraries": [
+        "libmetalirconverter.dylib",
+        "libogg.dylib",
+        "libonnxruntime.1.24.dylib",
+        "libsteam_api.dylib",
+        "libtbb.12.dylib",
+        "libtbbmalloc.2.dylib",
+        "libvorbis.dylib"
+      ],
+      "socket_samples": 22,
+      "peak_ip_sockets": 0,
+      "peak_non_loopback_peer_sockets": 0
+    },
+    {
+      "run": "reload",
+      "exit": 0,
+      "elapsed": 23.6,
+      "hour": 8.593385696411133,
+      "food": 71.75350189208984,
+      "water": 61.83048629760742,
+      "bytes": 13081,
+      "loaded_bundle_libraries": [
+        "libmetalirconverter.dylib",
+        "libogg.dylib",
+        "libonnxruntime.1.24.dylib",
+        "libsteam_api.dylib",
+        "libtbb.12.dylib",
+        "libtbbmalloc.2.dylib",
+        "libvorbis.dylib"
+      ],
+      "socket_samples": 6,
+      "peak_ip_sockets": 0,
+      "peak_non_loopback_peer_sockets": 0
+    }
+  ],
+  "passed": true
+}

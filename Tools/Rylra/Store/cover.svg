@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1260" height="1000" viewBox="0 0 1260 1000">
+  <title>Rylra · Salt Reach. The approach to Intake 03.</title>
+  <defs>
+    <linearGradient id="air" x2="0" y2="1">
+      <stop stop-color="#10292d"/><stop offset=".26" stop-color="#234246"/><stop offset=".44" stop-color="#7f8c78"/><stop offset=".63" stop-color="#f2aa60"/><stop offset="1" stop-color="#513026"/>
+    </linearGradient>
+    <radialGradient id="glare"><stop stop-color="#fff1ad"/><stop offset=".37" stop-color="#f9ab50" stop-opacity=".82"/><stop offset="1" stop-color="#eb7d36" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff2b9"/><stop offset=".7" stop-color="#ffb44f"/><stop offset="1" stop-color="#ef6534"/></linearGradient>
+    <radialGradient id="mist"><stop stop-color="#fdad54" stop-opacity=".46"/><stop offset=".75" stop-color="#f29a34" stop-opacity=".14"/><stop offset="1" stop-color="#e58b42" stop-opacity="0"/></radialGradient>
+    <linearGradient id="road" x2=".1" y2="1"><stop stop-color="#ebb469"/><stop offset=".38" stop-color="#b06e45"/><stop offset=".8" stop-color="#343b37"/><stop offset="1" stop-color="#162628"/></linearGradient>
+    <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".51" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+    <path id="tree" d="M0 0L-5 27 -3 24 -12 46 -6 43 -21 63 -7 57 -15 71 -12 70 -26 86 -8 80 -23 97 -18 97 -34 113 -17 110 -12 106 -25 126 -35 132 -29 133 -46 151 -28 147 -11 139 -29 160 -21 155 -48 181 -28 178 -9 168 -19 183 -41 202 -27 198 -56 225 -44 228 -14 215 -35 234 -57 244 -36 244 -17 240 -53 271 -3 260 -4 296H5L3 259 50 274 43 263 54 266 19 240 38 247 57 246 35 231 21 220 42 227 49 224 24 200 43 205 20 179 12 171 34 183 49 183 22 151 37 156 32 148 42 151 13 119 30 127 22 114 37 116 18 96 23 99 11 81 24 87 15 72 17 72 8 57 19 63 8 42 13 46 6 24 7 27Z"/>
+    <g id="copse"><use xlink:href="#tree" transform="translate(0 58) scale(.63 .82)"/><use xlink:href="#tree" transform="translate(29 118) scale(.52 .62)"/><use xlink:href="#tree" transform="translate(61 12) scale(.8 1)"/><use xlink:href="#tree" transform="translate(106 80) scale(.61 .74)"/><use xlink:href="#tree" transform="translate(143 51) scale(.5 .87)"/><use xlink:href="#tree" transform="translate(171 110) scale(.6 .66)"/></g>
+    <g id="pines"><use xlink:href="#copse"/><use xlink:href="#copse" transform="translate(184 -25) scale(.82 1.09)"/><use xlink:href="#copse" transform="translate(381 55) scale(.95 .83)"/><use xlink:href="#copse" transform="translate(710 0) scale(-1.1 1)"/><use xlink:href="#copse" x="754"/><use xlink:href="#copse" transform="translate(924 11) scale(1.1 .96)"/><use xlink:href="#copse" transform="translate(1162 54) scale(1 .86)"/></g>
+    <g id="girder">
+      <path d="M0 0h66v268h12v38H-13v-38H0z" fill="#16282a"/>
+      <path d="M52 0h13v270H52zM43 14h3v237h-3zM62 269h15v33H65z" fill="#974f2e"/>
+      <path d="M61 0h4v270h-4zM68 270h9v5h-9z" fill="#f7a84a"/>
+      <path d="M-5 17h76v10H-5zM-5 112h76v10H-5zM-5 223h76v10H-5z" fill="#101f22"/>
+      <path d="M63 16h8v10h-8zM63 111h8v10h-8zM63 222h8v10h-8zM10 198h23v5H10zM10 209h23v5H10z" fill="#dd8335"/>
+      <path d="M66 0h94L66 88z" fill="#1b302d"/>
+      <path d="M75 6h63L75 63z" fill="#905437"/>
+    </g>
+    <g id="fence" stroke="#132527" fill="none">
+      <path d="M0 0H105v74H0zM0 20h105M52 0v74" stroke-width="5"/>
+      <path d="M-2 2l-3-12M105 2l-3-12M52 2l-3-12M-5-9h107" stroke-width="2"/>
+    </g>
+  </defs>
+  <g id="intake">
+  <path fill="url(#air)" d="M0 0H1260V1000H0Z"/>
+  <ellipse cx="806" cy="626" rx="535" ry="426" fill="url(#glare)"/>
+  <circle cx="798" cy="590" r="199" fill="url(#sun)"/>
+  <g fill="#edd192" opacity=".4"><path d="M0 482l324-8 104 7 61 2-385 4zM372 538l184-17h187l39 6-208 13zM852 477l165-7-49 7zM885 610l260-11 102 7-92 1z"/></g>
+  <path d="M0 473l151 38 68 40 64-17 98 51 24-15 130 53 34-7 54 26 64-32 53 20 111-44 71-7 34-21 36 12 45-35 60-3 42-38 61-15v411H0Z" fill="#a05f42"/>
+  <path d="M0 437l95 66 105 17 45 43 94 21 42 32 84 12 14 18 121 34 47-16 60 19 97-41 86-4 75-38 24 6 112-82 70-19 89-36v386H0Z" fill="#594e40"/>
+  <use xlink:href="#pines" fill="#60513e" transform="translate(289 573) scale(.45 .43)"/>
+  <use xlink:href="#pines" fill="#5a4f3f" transform="translate(770 626) rotate(-21) scale(.42 .28)"/>
+  <path d="M0 559l253 37 232 83 180 17 113-13 81 14 166-57 235-124v383H0Z" fill="#394744"/>
+  <use xlink:href="#pines" transform="translate(-97 454) scale(.65 1.02)" fill="#30403b"/>
+  <use xlink:href="#pines" transform="translate(529 645) rotate(-1) scale(.46 .4)" fill="#64543a"/>
+  <use xlink:href="#pines" transform="translate(1080 421) scale(.36 1.25)" fill="#36443b"/>
+  <path fill="#273a35" d="M0 700l301-32 326 37 149 11 484-45v329H0Z"/>
+  <path fill="#776144" d="M467 734l269-25 195 19-13 29-585 11z"/>
+  <path fill="url(#road)" d="M710 707h74l466 293H70Z"/>
+  <path fill="#df9450" d="M704 711L194 989l273-151-161 78L0 1000H178zM787 711l438 289h35z"/>
+  <path fill="#e8ac62" d="M737 714h8l-4 7h-11zM722 730h12l-11 15h-17zM692 762h22l-23 32h-38zM623 827h45l-55 65h-65zM499 942h82l-33 48-101 10z"/>
+  <path fill="#1d312f" d="M521 796l68-21 302-17 86 57-220 4 103-11zM607 896l396-17 60 18-205 4-55 5z"/>
+  <path fill="#e4ad6c" d="M764 734l43-3 35 8-93-1zM744 753l63-6 54 7-87 6zM772 790l93-3-41 6h-80zM723 820l154 4-86 5zM744 842l91-5 57 7zM760 857l127 1-49 3z"/>
+  <g fill="none" stroke="#182829">
+    <path d="M964 517L1024 263l55 254M988 428l67-41-47-40 29-41M1062 439l-66-47 40-48" stroke-width="6"/>
+    <path d="M1024 278v-57M973 375h109m-104 49h94m-78-97h60m-54-29h49" stroke-width="8"/>
+    <path d="M1025 263q-99 205-248 228M1031 267q58 125 214 156" stroke-width="2"/>
+    <path d="M414 478v-40h583v40M439 436v44m96-44v44m91-44v44m93-44v44m91-44v44m93-44v44M410 451h596" stroke-width="5"/>
+    <path d="M300 522q283 137 430 30m-201-7q223 142 355-3m-330 5q208 95 328-5m91-16q169 74 320 15" stroke-width="4"/>
+  </g>
+  <circle cx="1024" cy="224" r="13" fill="#ff693e" opacity=".36"/><circle cx="1024" cy="224" r="5" fill="#ffd486"/>
+  <use xlink:href="#girder" transform="translate(457 490) scale(.93 .93)"/>
+  <use xlink:href="#girder" transform="translate(996 490) scale(-.89 .93)"/>
+  <path fill="#14282b" d="M344 493l81-21h610l83 17v57H344Z"/>
+  <path fill="#a95831" d="M344 491l81-21h611l86 18-6 5-88-15H430z"/>
+  <path fill="#341f1a" d="M358 502h741v34H358z"/>
+  <path stroke="#7e452d" stroke-width="8" fill="none" d="M365 534l40-30 30 30 39-30 30 30 42-30 30 30 39-30 33 30 43-30 36 30 41-30 32 30 42-30 29 30 44-30 24 30 39-30 38 30 37-30 32 30"/>
+  <rect x="611" y="469" width="219" height="80" fill="#142427"/>
+  <rect x="615" y="474" width="211" height="71" fill="#c5562d"/>
+  <path fill="#e49143" d="M615 474h211v6H615Z"/>
+  <text x="721" y="530" text-anchor="middle" font-family="DIN Condensed" font-weight="bold" font-size="53" letter-spacing="2" fill="#fff0bf">INTAKE 03</text>
+  <path fill="#ffe6a6" d="M470 547h61v5h-61zM913 547h65v5h-65z"/>
+  <use xlink:href="#fence" transform="translate(380 695)"/><use xlink:href="#fence" transform="translate(976 681) scale(1.3 1.22)"/>
+  <g fill="#16292a"><path d="M1063 550h91v221h-103V552ZM1041 550l32-26h66l23 26zm-10 55l32-25h97l40 25zM0 740h495l112 11-213 82L0 942zm945 26l315-82v316h-110l-164-109 193-18-69-3z"/></g>
+  <g fill="#0c2023"><use xlink:href="#copse" transform="translate(-73 178) scale(1.54 2.28)"/><use xlink:href="#copse" transform="translate(310 452) scale(.71 1.16)"/><use xlink:href="#copse" transform="translate(1155 256) scale(1.38 2.2)"/>
+  <path d="M0 800l101-33 44 12 53 32 95-8 51 37 146 10-70 48 63-8-135 110H0zm917 178 65-40 95-6 78-62 105-30v160H747zm74-189h108v34H991zm56-38h80v42h-80z"/></g>
+  <ellipse cx="421" cy="793" rx="203" ry="224" fill="url(#mist)"/>
+  <g transform="translate(418 633)">
+   <path d="M-58 303l79-23 35 22 98 18 124 47H-84l52-31z" fill="#0b1c20" opacity=".73"/>
+   <path fill="#0b1b1f" d="M-25 60L-42 47l1-20 9-17 18-7 1-6H9l8 6 18 8 6 18-2 17-10 9-5 15 18 7 12 12 10 29 10 41 6 31-7 15-10-4-7-20-11-14-7 28-3 23 8 50 4 38 12 18-3 7H27l-8-9-7-52-18-44-8 41-10 38-3 11 6 10-2 8H-60l2-13 11-14-2-18 11-36-2-47-7-39-9-17-7 25-12 12-12-4-2-13 9-21 4-39 10-28 20-24 23-11Z"/>
+   <path fill="#263635" d="M-34 24l9-11 27-7 20 7 7 14-4 10-57-2zM-40 88l11-15 39-2 22 16 3 58-8 16-65-5-8-22zM-68 105l18-22-4 23-14 16zM47 90l9 16-7 12-11-36zM-41 194l28 8-17 42 5-20-14-6zM7 203l24-6 6 34-10-8z"/>
+   <path fill="#132426" d="M-32 98h61v43h-61zm0 54h68l2 32h-70zM-24 46h41v14h-41zM-40 180h-19v26h19zm84-17h13v33H44z"/>
+   <path stroke="#0b1a1d" d="M-28 30h57M-40 108h72M-43 132h76M-37 90l61 74M-38 79l-30-46m7 11-4-13" stroke-width="7" fill="none"/>
+   <path fill="#76867a" d="M-10 96h20v43h-20zM-71 125h13v4h-13z"/>
+   <path fill="#102326" d="M-7 99H7v37H-7z"/><path fill="#81eddb" d="M-5 104H5v5H-5zm0 7H5v5H-5zm0 7H5v5H-5zm0 7H5v5H-5z"/>
+   <path fill="#fdaa49" d="M18 9l16 5 5 14-4 14-5-20zM24 68l18 8 11 14-18-10zm25 30 7 18 6 27-8-9zM37 218l5 42-6-18zM39 257l5 38 2 12 9 13-9-4-8-29zm-53 1-10 45 3-19zM14 161h10v4H14Z"/>
+   <path d="M71 188l9 6-28 48-6-2zm-5 27 6-12 24 5-7 15z" fill="#0a191c"/>
+  </g>
+  </g>
+  <g fill="#fff0d1" font-family="Impact">
+    <text x="63" y="296" font-size="188" letter-spacing="2" transform="scale(.992 1)">SALT REACH</text>
+  </g>
+  <g fill="#ffb15e">
+    <path d="M84 67h23L90 108H67zm34 0h23l-17 41h-23zm34 0h23l-17 41h-23z"/>
+    <text x="200" y="108" font-family="Helvetica Neue" font-weight="bold" font-size="56" letter-spacing="16">RYLRA</text>
+    <path d="M493 87h650v3H493Z" opacity=".65"/>
+  </g>
+  <path d="M0 0h1260v1000H0z" filter="url(#paper)" opacity=".105"/>
+</svg>

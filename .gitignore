@@ -1,0 +1,55 @@
+# Unreal and Xcode build products
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.xcworkspace/
+*.xcodeproj/
+*.xcuserstate
+.vs/
+*.sln
+*.suo
+*.VC.db
+.DS_Store
+__pycache__/
+
+# Local application and per-build Mac state
+/Rylra.app/
+/Build/Mac/FileOpenOrder/
+/Build/Mac/*.PackageVersionCounter
+/Build/Mac/ChunkLayerInfo/
+/Build/Scripts/*.csproj.props
+/Build/Scripts/obj/
+/Build/Scripts/uatobj/
+*.log
+*.jsonl
+
+# Local licensed content, source media, replays and review captures.
+Content/
+*.uasset
+*.umap
+*.ubulk
+*.uexp
+*.uptnl
+*.replay
+*.fbx
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.ico
+
+# Per-host data and signing material
+*.app/
+*.sav
+*.saved
+*.access
+*.ready
+*.invite
+*.p12
+*.p8
+*.key
+*.pem
+*.mobileprovision
+.env
+.env.*

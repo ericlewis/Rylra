@@ -1,0 +1,60 @@
+{
+  "license": "Original project geometry; no third-party art",
+  "coordinate_space": "Unreal centimeters; grip pivot (0,0,0), handle +Z, cutting edge +X; glTF uses meters (X,Z,Y)",
+  "tools": [
+    {
+      "name": "SM_OutlandsHatchet",
+      "triangles": 1532,
+      "bounds_cm": [
+        [
+          -5.45,
+          -2.03,
+          -11
+        ],
+        [
+          11.2,
+          2.03,
+          42.0
+        ]
+      ],
+      "materials": [
+        "HT_AshWood",
+        "HT_LightGrain",
+        "HT_DarkGrain",
+        "HT_GripCloth",
+        "HT_OchreMark",
+        "HT_CuttingEdge",
+        "HT_ForgedSteel",
+        "HT_Recess",
+        "HT_CopperPin"
+      ]
+    },
+    {
+      "name": "SM_OutlandsPickaxe",
+      "triangles": 1836,
+      "bounds_cm": [
+        [
+          -19,
+          -4.05,
+          -13
+        ],
+        [
+          25,
+          4.05,
+          56.8
+        ]
+      ],
+      "materials": [
+        "HT_AshWood",
+        "HT_LightGrain",
+        "HT_DarkGrain",
+        "HT_GripCloth",
+        "HT_OchreMark",
+        "HT_CuttingEdge",
+        "HT_ForgedSteel",
+        "HT_Recess",
+        "HT_CopperPin"
+      ]
+    }
+  ]
+}

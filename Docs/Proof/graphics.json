@@ -1,0 +1,103 @@
+{
+  "method": "Separate 13 second Unreal Insights runs. Count PSOPrecache: Precaching scopes on PSOPrecompilePool workers, 30 ms before to 500 ms after the first NFire_Exp_01 game-thread component tick. Worker misses and render timings are separate. Cache state may differ. The frame rate reports use untraced runs.",
+  "before": {
+    "first_effect_seconds": 12.3127,
+    "requests_in_blast": 60,
+    "pipeline_timers": 46,
+    "misses": 51,
+    "game_frame_max_in_window_ms": 30.82,
+    "render_frame_max_in_window_ms": 30.81,
+    "materials": {
+      "blackbody_exp_Mat": {
+        "first_seconds_from_blast": 0.0013,
+        "compiles_in_blast": 3
+      },
+      "Basic_Emi_Mat": {
+        "first_seconds_from_blast": 0.0049,
+        "compiles_in_blast": 3
+      },
+      "0_DotCircle_Mat": {
+        "first_seconds_from_blast": 0.001,
+        "compiles_in_blast": 3
+      },
+      "Smoke1_Mat": {
+        "first_seconds_from_blast": 0.0097,
+        "compiles_in_blast": 3
+      },
+      "Sequence_Mat": {
+        "first_seconds_from_blast": 0.0024,
+        "compiles_in_blast": 3
+      },
+      "Distortion_Mat": {
+        "first_seconds_from_blast": 0.0026,
+        "compiles_in_blast": 4
+      },
+      "M_WiredGlass": {
+        "first_seconds_from_blast": -9.856,
+        "compiles_in_blast": 5
+      },
+      "M_SplitOxide": {
+        "first_seconds_from_blast": 0.0202,
+        "compiles_in_blast": 1
+      },
+      "MI_Sparks_Dust": {
+        "first_seconds_from_blast": 0.0156,
+        "compiles_in_blast": 2
+      },
+      "MI_Sparks_Metal": {
+        "first_seconds_from_blast": 0.0111,
+        "compiles_in_blast": 2
+      }
+    }
+  },
+  "after": {
+    "first_effect_seconds": 14.4288,
+    "requests_in_blast": 0,
+    "pipeline_timers": 0,
+    "misses": 35,
+    "game_frame_max_in_window_ms": 44.43,
+    "render_frame_max_in_window_ms": 44.46,
+    "materials": {
+      "blackbody_exp_Mat": {
+        "first_seconds_from_blast": -11.0669,
+        "compiles_in_blast": 0
+      },
+      "Basic_Emi_Mat": {
+        "first_seconds_from_blast": -11.0576,
+        "compiles_in_blast": 0
+      },
+      "0_DotCircle_Mat": {
+        "first_seconds_from_blast": -11.0658,
+        "compiles_in_blast": 0
+      },
+      "Smoke1_Mat": {
+        "first_seconds_from_blast": -11.0511,
+        "compiles_in_blast": 0
+      },
+      "Sequence_Mat": {
+        "first_seconds_from_blast": -11.0558,
+        "compiles_in_blast": 0
+      },
+      "Distortion_Mat": {
+        "first_seconds_from_blast": -11.0644,
+        "compiles_in_blast": 0
+      },
+      "M_WiredGlass": {
+        "first_seconds_from_blast": -11.9125,
+        "compiles_in_blast": 0
+      },
+      "M_SplitPainted": {
+        "first_seconds_from_blast": -11.0539,
+        "compiles_in_blast": 0
+      },
+      "MI_Sparks_Dust": {
+        "first_seconds_from_blast": -11.0766,
+        "compiles_in_blast": 0
+      },
+      "MI_Sparks_Metal": {
+        "first_seconds_from_blast": -11.0771,
+        "compiles_in_blast": 0
+      }
+    }
+  }
+}

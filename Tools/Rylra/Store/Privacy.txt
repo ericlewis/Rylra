@@ -1,0 +1,36 @@
+RYLRA  ·  SALT REACH
+Playtest privacy notes   /   0.1.0
+
+Solo progress and preferences are stored on your Mac. You do not need
+a Rylra account to play. The game has no cloud save or public lobby.
+
+If you join a camp, your Mac connects directly to the host using a
+network address and port. The host receives your network address,
+gameplay actions, a random identifier for your character in that camp
+and the information needed to synchronize play. Network names and
+player names may be visible to peers or in diagnostic logs.
+
+The host stores the world and per-player progress on their Mac, including
+location, items, health, equipment and research. Other players can see
+your character and position. The visitor's Mac keeps a return key for
+that specific world. The host controls the lifetime of saved camp data.
+Deleting your local key does not erase the copy of your progress at
+the host. Coordinate with the host if you want them to remove a camp.
+Back up saves before removing them.
+
+The game does not provide transport encryption for co-op traffic. Use
+a trusted private network or an encrypted private VPN. Treat invitations
+and visitor files as private. The host has control over the shared game.
+
+The Mac build includes third-party platform libraries. Their privacy
+manifest identifies product interaction, gameplay content and crash data
+as possible data categories. macOS, platform services, the network you
+choose and itch.io may process additional information under their own
+settings and policies. The game does not require a Steam login.
+
+Comments on the itch.io page are public. Do not post your IP address,
+invitation, private logs or save files. If you post feedback, describe
+the problem and your system configuration without personal details.
+
+Game page    https://ericlewis.itch.io/rylra-salt-reach
+Site policy  https://itch.io/docs/legal/privacy-policy

@@ -1,0 +1,39 @@
+{
+  "runs": [
+    {
+      "launch": 1,
+      "loaded": 1,
+      "saved": 4,
+      "hour": 7.314544677734375,
+      "guest_packs": 1,
+      "solo_separate": true,
+      "survived_quit": true,
+      "empty_clock_paused": true,
+      "loopback_only": true,
+      "idle_rss_MiB": 2020.1,
+      "cpu_sample_percent": 1.4
+    },
+    {
+      "launch": 2,
+      "loaded": 4,
+      "saved": 7,
+      "hour": 7.380833148956299,
+      "guest_packs": 1,
+      "solo_separate": true,
+      "survived_quit": true,
+      "empty_clock_paused": true,
+      "loopback_only": true,
+      "idle_rss_MiB": 2044.4,
+      "cpu_sample_percent": 1.6
+    }
+  ],
+  "uuid": "0750D9D6-8D52-3BFE-9518-0F076565A981",
+  "single_writer": true,
+  "recovery": {
+    "fallback_loaded": 6,
+    "fallback_saved": 7,
+    "kept_last_good": true,
+    "blocked_incompatible_pair": true
+  },
+  "passed": true
+}

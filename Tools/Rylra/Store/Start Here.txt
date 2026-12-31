@@ -1,0 +1,68 @@
+RYLRA  ·  SALT REACH
+Free Mac playtest   /   0.1.0
+
+GETTING IN
+
+Read Playtest Terms.txt and Privacy.txt before playing. Extract the entire
+download, move Rylra.app to Applications and open it. You need an Apple
+silicon Mac running macOS 14 or newer, a keyboard and a mouse. Unreal
+Editor is not required. Allow local network access to host or join.
+
+YOUR FIRST SHELTER
+
+Start under the Intake 03 sign. Search the supply case with E. Walk to
+a tree with your hatchet and hold the left mouse button to chop. Press M
+and then S to mark stone. Close the map and use the pick on a boulder.
+
+In Tab, open the camp page and craft a stone hearth. Place it on level
+ground. Stand beside it and press E to feed it timber. Press F to place
+a foundation. A locker becomes your return point when you claim it with E.
+
+PLAY WITH FRIENDS
+
+Everyone needs the same version on a trusted LAN or encrypted private VPN.
+One person hosts. Keep public router ports closed. Each invitation includes
+a private address and temporary code. Send it directly to your friends.
+
+Host    Escape → Play with friends → Host shared camp
+Invite  Escape → Copy invitation after the camp opens
+Join    Escape → Play with friends → Paste invitation → Join camp
+Leave   Escape → Return to solo
+
+Select Next network address on the host if your friends use another
+adapter. If you prefer to type an invitation, press J on the friends
+page. Press Return to connect. An old invitation expires when camp closes.
+
+Everyone you invite can build, empty crates, remove locks and dismantle
+structures. Your pack, gear, research and crafting queue are personal.
+Time keeps running while the co-op menu is open.
+
+The host can save with F5. Choose Save and close camp for everyone
+before quitting. To resume, host on that same Mac and send the new
+invitation. The host keeps the camp while offline. Solo saves are separate.
+
+CONTROLS
+
+W A S D    Move                 Shift        Sprint
+Space      Jump or vault        P            Switch camera
+1 2 3      Hatchet, pick, rifle R            Reload or rotate
+4 5 6      Eat, drink, dress    E            Use or interact
+I          Inventory            Tab          Craft and manage camp
+F          Build                M            Field map
+H          Help                 Escape       Menu or back
+
+SAVES AND SUPPORT
+
+Close the game before making a backup. In Finder choose Go → Go to Folder
+and paste the following path on one line.
+
+~/Library/Containers/local.rylra.saltreach/Data/Library/Application Support/Epic/Rylra/Saved/SaveGames
+
+Copy both host files ending in _Friends.sav and _Friends_B.sav.
+Visitors should keep their Rylra_Visitor_ files private. Losing that
+file gives you a new character on that host.
+
+Report issues on the game page. Include your Mac model, macOS version
+and what happened. Keep invitations, saves and personal data private.
+
+https://ericlewis.itch.io/rylra-salt-reach

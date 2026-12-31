@@ -1,0 +1,244 @@
+{
+  "build": "E60B8528-8A3B-3C88-886E-A0DB4589F3F5",
+  "mode": "Development, headless loopback",
+  "description": "Three controlled shutdowns after sending the return request immediately. Each test first refuses a bad invitation. That deliberate refusal is excluded from the unexpected warning count.",
+  "runs": [
+    {
+      "slot": "Rylra_Automation_ab537c17a676453f92ee5e0642348e02",
+      "roles": [
+        "Reject",
+        "HostCrew",
+        "Claim0",
+        "Claim1",
+        "Claim2"
+      ],
+      "exits": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": 15,
+      "warnings": 0,
+      "saves": [
+        {
+          "generation": 7,
+          "sha256": "89d8f3d38368087bcb2d76a617de2eb9ad08764c265fcdd241378a23027edaf9",
+          "positive_pack_stacks": [
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Timber": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Dressing": 1
+            }
+          ],
+          "positive_crate_stacks": [
+            {
+              "Dressing": 3
+            }
+          ]
+        },
+        {
+          "generation": 6,
+          "sha256": "2bce489b2c21357a1307db7ae500f615e7c412f3abc2e29676ea486d2d93e6c0",
+          "positive_pack_stacks": [
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Timber": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Dressing": 1
+            }
+          ],
+          "positive_crate_stacks": [
+            {
+              "Dressing": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "Rylra_Automation_08961de56d4747068a64e6d1ff3b0957",
+      "roles": [
+        "Reject",
+        "HostCrew",
+        "Claim0",
+        "Claim1",
+        "Claim2"
+      ],
+      "exits": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": 15,
+      "warnings": 0,
+      "saves": [
+        {
+          "generation": 7,
+          "sha256": "5d0d4e3555bc0ac3a29f22cc5a7606d718109443a6ff5c92d1a61c67392d715f",
+          "positive_pack_stacks": [
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Timber": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Dressing": 1
+            }
+          ],
+          "positive_crate_stacks": [
+            {
+              "Dressing": 3
+            }
+          ]
+        },
+        {
+          "generation": 6,
+          "sha256": "58183078e8cdee7801fbe59f24555ef344ab2dc508cc3572718ec8ef68aae54c",
+          "positive_pack_stacks": [
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Timber": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Dressing": 1
+            }
+          ],
+          "positive_crate_stacks": [
+            {
+              "Dressing": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "Rylra_Automation_1cacb84ccc014fdf967db0c60d157938",
+      "roles": [
+        "Reject",
+        "HostCrew",
+        "Claim0",
+        "Claim1",
+        "Claim2"
+      ],
+      "exits": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": 15,
+      "warnings": 0,
+      "saves": [
+        {
+          "generation": 7,
+          "sha256": "d06e54857187da35a32882a3e2a9b8eeea4413b482c2a329093c32ca9a423d36",
+          "positive_pack_stacks": [
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Timber": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Dressing": 1
+            }
+          ],
+          "positive_crate_stacks": [
+            {
+              "Dressing": 3
+            }
+          ]
+        },
+        {
+          "generation": 6,
+          "sha256": "ad51aca9513b288995e89f96f391b5d1d90da295b4e4feec8a2c5d5363642233",
+          "positive_pack_stacks": [
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Timber": 1
+            },
+            {
+              "Ration": 1,
+              "Water": 1,
+              "Dressing": 1
+            }
+          ],
+          "positive_crate_stacks": [
+            {
+              "Dressing": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

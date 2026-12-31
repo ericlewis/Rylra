@@ -1,0 +1,19 @@
+{
+  "traders": [
+    "Mara",
+    "Rook",
+    "Vale"
+  ],
+  "slot": "Rylra_Automation_package_C11B7C8D173C4051B7A2AB133EDB7A90",
+  "run": "reload",
+  "sky": true,
+  "station": true,
+  "forest": true,
+  "soldier": true,
+  "rifle": true,
+  "saved": true,
+  "restored": true,
+  "errors": [],
+  "gpu": "LogInit: OS: macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+  "pass": true
+}

@@ -1,0 +1,24 @@
+{
+  "total": 491,
+  "salvage": 212,
+  "materials": {
+    "TIMBER": 159,
+    "SHEET": 294,
+    "BRUSH": 6,
+    "GLASS": 12,
+    "MASONRY": 14,
+    "FUEL": 6
+  },
+  "supported": 215,
+  "fracture_collections": 87,
+  "kit_meshes": 54,
+  "metal_profiles": 27,
+  "prefractured_steel": {
+    "Wainscot": 8,
+    "Cladding": 8,
+    "Infill": 8,
+    "RoofBay": 8,
+    "Stack": 4,
+    "Circulation": 6
+  }
+}

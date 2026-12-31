@@ -1,0 +1,74 @@
+{
+  "runs": [
+    {
+      "role": "Build",
+      "exit": 0,
+      "checks": [
+        "Build 0 Solo saved, travel requested",
+        "Build 1 Late join, Salt gear and guest field book ready",
+        "Build 2 Guest swung hatchet at MAWI tree",
+        "Build 3 Sent paid wall, duplicate cell and out-of-range request",
+        "Build 4 Guest took timber and deposited a dressing",
+        "Build 5 Guest secured crate, tried stale withdrawal and queued hearth",
+        "Build 6 Guest spent crafted hearth",
+        "Guest fed the shared hearth",
+        "Build 7 Guest attached frame",
+        "Build 8 Guest attached door",
+        "Build 9 Guest opened door",
+        "PASS Build step=99 Solo restored independently"
+      ],
+      "problems": []
+    },
+    {
+      "role": "Rejoin",
+      "exit": 0,
+      "checks": [
+        "Rejoin 0 Solo saved, travel requested",
+        "Rejoin 1 Restored guest kit, position, door, crate and hearth",
+        "PASS Rejoin step=99 Solo restored independently"
+      ],
+      "problems": []
+    },
+    {
+      "role": "Host",
+      "exit": 0,
+      "checks": [
+        "Host 0 Solo saved, travel requested",
+        "Host 1 Host built and stocked the base",
+        "Host 2 Guest joined with separate starter kit",
+        "Host 3 Server confirmed harvest and credited only the guest",
+        "Host 4 Host received guest deposit exactly once",
+        "Host 5 Lit hearth, reinforcement, lock and stale request checks passed",
+        "Host 6 Host sees guest doorway and open door",
+        "Host 7 READY FOR REJOIN",
+        "Host 8 Returning player rejoined live camp",
+        "PASS Host step=99 Solo restored independently"
+      ],
+      "problems": []
+    },
+    {
+      "role": "Restore",
+      "exit": 0,
+      "checks": [
+        "Restore 0 Solo saved, travel requested",
+        "Restore 1 Restored guest kit, position, door, crate and hearth",
+        "PASS Restore step=99 Solo restored independently"
+      ],
+      "problems": []
+    },
+    {
+      "role": "HostReload",
+      "exit": 0,
+      "checks": [
+        "HostReload 0 Solo saved, travel requested",
+        "HostReload 1 Cold restore verified with no clients connected",
+        "HostReload 2 Host recognized visitor after restart",
+        "PASS HostReload step=99 Solo restored independently"
+      ],
+      "problems": []
+    }
+  ],
+  "passed": true,
+  "rendered": false,
+  "recovery_fixture": "Replaced the newest test generation with an incompatible solo save"
+}

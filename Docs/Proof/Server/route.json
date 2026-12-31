@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "metres": 171.57,
+  "reloaded": [
+    "pack",
+    "foundation",
+    "lit hearth",
+    "claimed locker"
+  ],
+  "checkpoints": [
+    {
+      "step": "Wake at the intake",
+      "elapsed": 4.3,
+      "metres": 0.0
+    },
+    {
+      "step": "Search a yard cache",
+      "elapsed": 11.37,
+      "metres": 23.48
+    },
+    {
+      "step": "Gather Scrap",
+      "elapsed": 13.5,
+      "metres": 26.84
+    },
+    {
+      "step": "Gather Timber",
+      "elapsed": 25.73,
+      "metres": 54.04
+    },
+    {
+      "step": "Mark stone on the chart",
+      "elapsed": 26.07,
+      "metres": 54.04
+    },
+    {
+      "step": "Gather Stone",
+      "elapsed": 47.6,
+      "metres": 123.47
+    },
+    {
+      "step": "Reach the meadow",
+      "elapsed": 60.23,
+      "metres": 171.57
+    },
+    {
+      "step": "Craft Fire",
+      "elapsed": 64.03,
+      "metres": 171.57
+    },
+    {
+      "step": "Stoke hearth",
+      "elapsed": 65.47,
+      "metres": 171.57
+    },
+    {
+      "step": "Craft Locker",
+      "elapsed": 72.57,
+      "metres": 171.57
+    },
+    {
+      "step": "Claim camp locker",
+      "elapsed": 74.0,
+      "metres": 171.57
+    },
+    {
+      "step": "Place a foundation",
+      "elapsed": 79.0,
+      "metres": 171.57
+    },
+    {
+      "step": "Save living camp",
+      "elapsed": 80.4,
+      "metres": 171.57
+    }
+  ],
+  "replays": [
+    {
+      "file": "RylraSample.replay",
+      "bytes": 53191,
+      "sha256": "acb48d236e754e701759ef8bd72f1981dc13614fb8efac0bbcff6bf92834268a",
+      "ended_normally": true
+    },
+    {
+      "file": "PGO.replay",
+      "bytes": 128430,
+      "sha256": "79afd99c5c9d2f74355a90101fb86d4f694e6031461ff464d741c5a2cc378ffe",
+      "ended_normally": true
+    }
+  ]
+}

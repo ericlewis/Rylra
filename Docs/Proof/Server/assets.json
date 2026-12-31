@@ -1,0 +1,35 @@
+{
+  "version": "0.2.1",
+  "serialization": {
+    "packages": 26898,
+    "name_entries": 3048592,
+    "previous_identifiers": 0,
+    "name_hash_mismatches": 0,
+    "errors": 0,
+    "entries_containing_salt": 16004,
+    "scope_of_hash_check": "Names containing Salt, case-insensitive"
+  },
+  "world_partition": {
+    "checked": 4947,
+    "corrected": 121,
+    "packages": 111,
+    "changed_names": 190,
+    "verified": true
+  },
+  "initial_package_rewrites": 6199,
+  "package_moves": 280,
+  "imported_menu_masks": 2,
+  "refreshed_menu_previews": 12,
+  "earlier_releases": {
+    "Rylra-0.1.0-mac-arm64": {
+      "file_checks": 54,
+      "all_match": true,
+      "version": "0.1.0"
+    },
+    "Downloaded": {
+      "file_checks": 54,
+      "all_match": true,
+      "version": "0.1.0"
+    }
+  }
+}

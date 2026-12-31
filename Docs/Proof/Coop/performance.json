@@ -1,0 +1,193 @@
+{
+  "uuid": "21CC16AA-95B9-39A5-B41A-56F965318984",
+  "configuration": "Development",
+  "condition": "Stationary intake, one game process, separate fresh saves. No co-op sessions or builds during either measurement.",
+  "runs": [
+    {
+      "name": "Rylra_Automation_Render_A0D6FBF3222B4C8682B3BAE5ED4CD98E",
+      "seconds": 20.02,
+      "frames": 777,
+      "frame_ms": {
+        "avg": 25.751,
+        "p50": 25.098,
+        "p95": 32.12,
+        "p99": 34.109,
+        "max": 37.661
+      },
+      "game_ms": {
+        "avg": 2.522,
+        "p50": 2.403,
+        "p95": 3.472,
+        "p99": 4.119,
+        "max": 6.599
+      },
+      "render_ms": {
+        "avg": 25.759,
+        "p50": 25.02,
+        "p95": 31.63,
+        "p99": 34.435,
+        "max": 37.183
+      },
+      "gpu_ms": {
+        "avg": 20.527,
+        "p50": 19.685,
+        "p95": 25.928,
+        "p99": 27.548,
+        "max": 31.555
+      },
+      "context": {
+        "name": "Rylra_Automation_Render_A0D6FBF3222B4C8682B3BAE5ED4CD98E",
+        "back_buffer": [
+          1280,
+          800
+        ],
+        "rhi": "Metal",
+        "feature_level": "SM6",
+        "scalability": {
+          "resolution": 0,
+          "view_distance": 3,
+          "anti_aliasing": 3,
+          "shadow": 3,
+          "gi": 3,
+          "reflection": 3,
+          "post_process": 3,
+          "texture": 3,
+          "effects": 3,
+          "foliage": 3,
+          "shading": 3
+        },
+        "cvars": {
+          "r.VSync": "0",
+          "t.MaxFPS": "0",
+          "r.AntiAliasingMethod": "4",
+          "r.ScreenPercentage": "0"
+        },
+        "camera": {
+          "location": [
+            -3991.5,
+            -2205.7,
+            172.6
+          ],
+          "rotation": [
+            -1.5,
+            13.0,
+            0.0
+          ]
+        },
+        "map": "L_MeadowReach",
+        "game_mode": "OutlandsGameMode",
+        "build": "5.9.0-61469031+++UE5+Release-5.9 Development",
+        "renderer_queries": {
+          "r.DynamicGlobalIlluminationMethod": "1",
+          "r.Lumen.DiffuseIndirect.Allow": "1",
+          "r.ReflectionMethod": "1",
+          "r.Lumen.Reflections.Allow": "1",
+          "r.Lumen.HardwareRayTracing": "1",
+          "r.RayTracing": "1",
+          "r.Nanite": "1",
+          "r.Shadow.Virtual.Enable": "1",
+          "r.AntiAliasingMethod": "4",
+          "r.Streaming.PoolSize": "12288"
+        },
+        "renderer_reports_ray_tracing": true,
+        "renderer_reports_ray_tracing_shaders": true
+      },
+      "hardware": "macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+      "average_fps": 38.81,
+      "condition": "intake"
+    },
+    {
+      "name": "Rylra_Automation_Render_0C624DDB067649B29241584B4F026A90",
+      "seconds": 20.02,
+      "frames": 656,
+      "frame_ms": {
+        "avg": 30.499,
+        "p50": 29.148,
+        "p95": 41.807,
+        "p99": 48.439,
+        "max": 57.36
+      },
+      "game_ms": {
+        "avg": 2.184,
+        "p50": 2.106,
+        "p95": 2.79,
+        "p99": 3.277,
+        "max": 4.104
+      },
+      "render_ms": {
+        "avg": 30.518,
+        "p50": 28.782,
+        "p95": 41.752,
+        "p99": 48.538,
+        "max": 57.356
+      },
+      "gpu_ms": {
+        "avg": 25.583,
+        "p50": 23.838,
+        "p95": 37.094,
+        "p99": 46.889,
+        "max": 58.029
+      },
+      "context": {
+        "name": "Rylra_Automation_Render_0C624DDB067649B29241584B4F026A90",
+        "back_buffer": [
+          1920,
+          1080
+        ],
+        "rhi": "Metal",
+        "feature_level": "SM6",
+        "scalability": {
+          "resolution": 0,
+          "view_distance": 3,
+          "anti_aliasing": 3,
+          "shadow": 3,
+          "gi": 3,
+          "reflection": 3,
+          "post_process": 3,
+          "texture": 3,
+          "effects": 3,
+          "foliage": 3,
+          "shading": 3
+        },
+        "cvars": {
+          "r.VSync": "0",
+          "t.MaxFPS": "0",
+          "r.AntiAliasingMethod": "4",
+          "r.ScreenPercentage": "0"
+        },
+        "camera": {
+          "location": [
+            -3991.5,
+            -2205.7,
+            172.6
+          ],
+          "rotation": [
+            -1.5,
+            13.0,
+            0.0
+          ]
+        },
+        "map": "L_MeadowReach",
+        "game_mode": "OutlandsGameMode",
+        "build": "5.9.0-61469031+++UE5+Release-5.9 Development",
+        "renderer_queries": {
+          "r.DynamicGlobalIlluminationMethod": "1",
+          "r.Lumen.DiffuseIndirect.Allow": "1",
+          "r.ReflectionMethod": "1",
+          "r.Lumen.Reflections.Allow": "1",
+          "r.Lumen.HardwareRayTracing": "1",
+          "r.RayTracing": "1",
+          "r.Nanite": "1",
+          "r.Shadow.Virtual.Enable": "1",
+          "r.AntiAliasingMethod": "4",
+          "r.Streaming.PoolSize": "12288"
+        },
+        "renderer_reports_ray_tracing": true,
+        "renderer_reports_ray_tracing_shaders": true
+      },
+      "hardware": "macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+      "average_fps": 32.77,
+      "condition": "intake"
+    }
+  ]
+}

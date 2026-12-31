@@ -1,0 +1,118 @@
+{
+  "host": "editor dedicated server",
+  "transport": "DTLS",
+  "network": "loopback",
+  "processes": [
+    {
+      "role": "OnlineBuild",
+      "exit": 0,
+      "elapsed_s": 37.6,
+      "checks": [
+        "OnlineBuild 0 Solo saved, travel requested",
+        "OnlineBuild 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineBuild 2 Remote player requested foundation and storage",
+        "OnlineBuild 3 Server charged construction and builder deposited two timber",
+        "PASS OnlineBuild step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineVisit",
+      "exit": 0,
+      "elapsed_s": 39.4,
+      "checks": [
+        "OnlineVisit 0 Solo saved, travel requested",
+        "OnlineVisit 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineVisit 2 New visitor withdrew timber with the builder offline",
+        "PASS OnlineVisit step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "seed-server",
+      "exit": 0,
+      "elapsed_s": 101.4,
+      "checks": [
+        "OnlineSeed 0 First remote builder equipped at the meadow",
+        "OnlineSeed 1 Second remote visitor reached the crate"
+      ]
+    },
+    {
+      "role": "OnlineReturn",
+      "exit": 0,
+      "elapsed_s": 44.1,
+      "checks": [
+        "OnlineReturn 0 Solo saved, travel requested",
+        "OnlineReturn 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineReturn 2 Restored the shared base, crate and separate kit after process restart",
+        "PASS OnlineReturn step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineReturnPeer",
+      "exit": 0,
+      "elapsed_s": 42.0,
+      "checks": [
+        "OnlineReturnPeer 0 Solo saved, travel requested",
+        "OnlineReturnPeer 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineReturnPeer 2 Restored the shared base, crate and separate kit after process restart",
+        "PASS OnlineReturnPeer step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineRejectPlain",
+      "exit": 0,
+      "elapsed_s": 25.1,
+      "checks": [
+        "OnlineRejectPlain 0 Solo saved, travel requested",
+        "PASS OnlineRejectPlain step=1 Incorrect invitation refused"
+      ]
+    },
+    {
+      "role": "OnlineRejectToken",
+      "exit": 0,
+      "elapsed_s": 22.5,
+      "checks": [
+        "OnlineRejectToken 0 Solo saved, travel requested",
+        "PASS OnlineRejectToken step=1 Incorrect invitation refused"
+      ]
+    },
+    {
+      "role": "OnlineRejectKey",
+      "exit": 0,
+      "elapsed_s": 44.5,
+      "checks": [
+        "OnlineRejectKey 0 Solo saved, travel requested",
+        "PASS OnlineRejectKey step=1 Incorrect invitation refused"
+      ]
+    },
+    {
+      "role": "restarted-server",
+      "exit": 0,
+      "elapsed_s": 207.3,
+      "checks": []
+    }
+  ],
+  "samples": [
+    {
+      "state": "empty",
+      "rss_MiB": 5405.2,
+      "cpu_percent": 101.9
+    },
+    {
+      "state": "builder_left",
+      "rss_MiB": 5796.4,
+      "cpu_percent": 0.7
+    },
+    {
+      "state": "empty",
+      "rss_MiB": 5279.5,
+      "cpu_percent": 82.8
+    }
+  ],
+  "passed": true,
+  "save_hashes": [
+    "86efa53d914852ed4838fc236c48171e56305f5e8844a93b4143f58e5444b0d1",
+    "392554e9811671a4e1c22ebb9911a23f3cde0e5fa36178140a9717cf1a3d95c1"
+  ],
+  "failed_handshake_seconds": 12.035,
+  "no_invite_keys_in_logs": true
+}

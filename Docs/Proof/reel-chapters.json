@@ -1,0 +1,204 @@
+[
+  {
+    "label": "Intake road",
+    "frame": 0,
+    "time": 6.466667003929615,
+    "duration": 3.2000001668930054,
+    "walk_cm": 1496.6768763394166
+  },
+  {
+    "label": "Meadow forest",
+    "frame": 96,
+    "time": 13.000000678002834,
+    "duration": 2.9333334863185883
+  },
+  {
+    "label": "Find Timber",
+    "frame": 184,
+    "time": 17.866667598485947,
+    "duration": 0.40000002086162567
+  },
+  {
+    "label": "Harvest Timber",
+    "frame": 196,
+    "time": 18.266667619347572,
+    "duration": 1.8333334289491177
+  },
+  {
+    "label": "Collect Timber",
+    "frame": 251,
+    "time": 20.10000104829669,
+    "duration": 0.6333333663642406,
+    "yield": 36
+  },
+  {
+    "label": "Find Stone",
+    "frame": 270,
+    "time": 21.8333344720304,
+    "duration": 0.40000002086162567
+  },
+  {
+    "label": "Harvest Stone",
+    "frame": 282,
+    "time": 22.233334492892027,
+    "duration": 1.8333334289491177
+  },
+  {
+    "label": "Collect Stone",
+    "frame": 337,
+    "time": 24.066667921841145,
+    "duration": 0.6333333663642406,
+    "yield": 36
+  },
+  {
+    "label": "Choose stone hearth",
+    "frame": 356,
+    "time": 26.03333469107747,
+    "duration": 0.9333333820104599
+  },
+  {
+    "label": "Craft from gathered supplies",
+    "frame": 384,
+    "time": 26.96666807308793,
+    "duration": 1.6000000834465027
+  },
+  {
+    "label": "Place the hearth",
+    "frame": 432,
+    "time": 30.166668239980936,
+    "duration": 0.7666667066514492
+  },
+  {
+    "label": "Stoke fire",
+    "frame": 455,
+    "time": 31.600001648068428,
+    "duration": 2.3000001199543476
+  },
+  {
+    "label": "Shelter and landing",
+    "frame": 524,
+    "time": 36.43333523347974,
+    "duration": 2.600000135600567
+  },
+  {
+    "label": "Construction",
+    "frame": 602,
+    "time": 39.43333538994193,
+    "duration": 1.5333334133028984
+  },
+  {
+    "label": "Find a weak point",
+    "frame": 648,
+    "time": 43.33333559334278,
+    "duration": 0.7000000365078449
+  },
+  {
+    "label": "Cut an opening",
+    "frame": 669,
+    "time": 44.033335629850626,
+    "duration": 1.0666667222976685,
+    "missing_bays": 1
+  },
+  {
+    "label": "Widen the breach",
+    "frame": 701,
+    "time": 45.60000237822533,
+    "duration": 1.0666667222976685,
+    "missing_bays": 2
+  },
+  {
+    "label": "Broken cover",
+    "frame": 733,
+    "time": 46.666669100522995,
+    "duration": 1.0666667222976685
+  },
+  {
+    "label": "Rain over the pump house",
+    "frame": 765,
+    "time": 52.23333605751395,
+    "duration": 2.633333470672369
+  },
+  {
+    "label": "Pulse breaker",
+    "frame": 844,
+    "time": 58.333336375653744,
+    "duration": 0.7666667066514492
+  },
+  {
+    "label": "Arm the breaker",
+    "frame": 867,
+    "time": 59.10000308230519,
+    "duration": 0.46666669100522995
+  },
+  {
+    "label": "Clear the mill wall",
+    "frame": 881,
+    "time": 59.56666977331042,
+    "duration": 3.400000177323818,
+    "retreat_cm": 716.2
+  },
+  {
+    "label": "Open the pump hall",
+    "frame": 983,
+    "time": 62.96666995063424,
+    "duration": 4.733333580195904,
+    "broken_mill_parts": [
+      "Mill_5_N_Glass",
+      "Mill_5_N_Lites",
+      "Mill_5_N_Skirt",
+      "Mill_6_N_Glass",
+      "Mill_6_N_Lites",
+      "Mill_6_N_Skirt"
+    ]
+  },
+  {
+    "label": "West Pool depot",
+    "frame": 1125,
+    "time": 72.03333709016442,
+    "duration": 2.400000125169754
+  },
+  {
+    "label": "Fuel drums",
+    "frame": 1197,
+    "time": 77.46667070686817,
+    "duration": 0.8000000417232513
+  },
+  {
+    "label": "Chain reaction",
+    "frame": 1221,
+    "time": 78.26667074859142,
+    "duration": 4.866666920483112,
+    "rounds": 3,
+    "destroyed": 24
+  },
+  {
+    "label": "Cleared barrier",
+    "frame": 1367,
+    "time": 83.13333766907454,
+    "duration": 2.400000125169754
+  },
+  {
+    "label": "Field rifle",
+    "frame": 1439,
+    "time": 87.2000045478344,
+    "duration": 0.8333333767950535
+  },
+  {
+    "label": "Shoulder view",
+    "frame": 1464,
+    "time": 88.03333792462945,
+    "duration": 1.8333334289491177
+  },
+  {
+    "label": "Evening market",
+    "frame": 1519,
+    "time": 92.86667151004076,
+    "duration": 2.5333334654569626
+  },
+  {
+    "label": "The timber trail",
+    "frame": 1595,
+    "time": 98.40000513195992,
+    "duration": 2.8000001460313797
+  }
+]

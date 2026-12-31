@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "listen_only_on_loopback": true,
+  "writes_blocked": true,
+  "hashes_preserved": true,
+  "no_empty_world_save": true,
+  "no_crash": true,
+  "pass": true
+}

@@ -1,0 +1,43 @@
+{
+  "uuid": "21CC16AA-95B9-39A5-B41A-56F965318984",
+  "runs": [
+    {
+      "traders": [
+        "Mara",
+        "Rook",
+        "Vale"
+      ],
+      "slot": "Rylra_Automation_package_E26EC4F60FC54C56BD2F6A3C6F3FABF6",
+      "run": "fresh",
+      "sky": true,
+      "station": true,
+      "forest": true,
+      "soldier": true,
+      "rifle": true,
+      "saved": true,
+      "restored": false,
+      "errors": [],
+      "gpu": "LogInit: OS: macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+      "pass": true
+    },
+    {
+      "traders": [
+        "Mara",
+        "Rook",
+        "Vale"
+      ],
+      "slot": "Rylra_Automation_package_E26EC4F60FC54C56BD2F6A3C6F3FABF6",
+      "run": "reload",
+      "sky": true,
+      "station": true,
+      "forest": true,
+      "soldier": true,
+      "rifle": true,
+      "saved": true,
+      "restored": true,
+      "errors": [],
+      "gpu": "LogInit: OS: macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+      "pass": true
+    }
+  ]
+}

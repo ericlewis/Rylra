@@ -1,0 +1,180 @@
+{
+  "host": "packaged game",
+  "transport": "DTLS",
+  "network": "loopback",
+  "processes": [
+    {
+      "role": "OnlineReturn",
+      "exit": 0,
+      "elapsed_s": 17.5,
+      "checks": [
+        "OnlineReturn 0 Solo saved, travel requested",
+        "OnlineReturn 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineReturn 2 Restored the shared base, crate and separate kit after process restart",
+        "PASS OnlineReturn step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineReturnPeer",
+      "exit": 0,
+      "elapsed_s": 19.4,
+      "checks": [
+        "OnlineReturnPeer 0 Solo saved, travel requested",
+        "OnlineReturnPeer 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineReturnPeer 2 Restored the shared base, crate and separate kit after process restart",
+        "PASS OnlineReturnPeer step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineAddWall",
+      "exit": 0,
+      "elapsed_s": 20.0,
+      "checks": [
+        "OnlineAddWall 0 Solo saved, travel requested",
+        "OnlineAddWall 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineAddWall 2 Returning builder requested a wall on the original foundation",
+        "OnlineAddWall 3 Server charged six timber for the wall and the builder deposited one",
+        "OnlineAddWall 4 Verified foundation, wall, storage and personal timber",
+        "PASS OnlineAddWall step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCollect",
+      "exit": 0,
+      "elapsed_s": 28.6,
+      "checks": [
+        "OnlineCollect 0 Solo saved, travel requested",
+        "OnlineCollect 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCollect 2 The other player collected the deposit with the builder offline",
+        "OnlineCollect 3 Verified foundation, wall, storage and personal timber",
+        "PASS OnlineCollect step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "migration-server",
+      "exit": 0,
+      "elapsed_s": 91.7,
+      "checks": []
+    },
+    {
+      "role": "OnlineWallReturn",
+      "exit": 0,
+      "elapsed_s": 16.7,
+      "checks": [
+        "OnlineWallReturn 0 Solo saved, travel requested",
+        "OnlineWallReturn 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineWallReturn 2 Verified foundation, wall, storage and personal timber",
+        "PASS OnlineWallReturn step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineWallPeer",
+      "exit": 0,
+      "elapsed_s": 16.0,
+      "checks": [
+        "OnlineWallPeer 0 Solo saved, travel requested",
+        "OnlineWallPeer 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineWallPeer 2 Verified foundation, wall, storage and personal timber",
+        "PASS OnlineWallPeer step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineFull",
+      "exit": 0,
+      "elapsed_s": 11.8,
+      "checks": [
+        "OnlineFull 0 Solo saved, travel requested",
+        "PASS OnlineFull step=1 Fifth player refused"
+      ]
+    },
+    {
+      "role": "OnlineCrew0",
+      "exit": 0,
+      "elapsed_s": 31.5,
+      "checks": [
+        "OnlineCrew0 0 Solo saved, travel requested",
+        "OnlineCrew0 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew0 2 All four remote survivors visible",
+        "PASS OnlineCrew0 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew1",
+      "exit": 0,
+      "elapsed_s": 31.5,
+      "checks": [
+        "OnlineCrew1 0 Solo saved, travel requested",
+        "OnlineCrew1 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew1 2 All four remote survivors visible",
+        "PASS OnlineCrew1 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew2",
+      "exit": 0,
+      "elapsed_s": 31.6,
+      "checks": [
+        "OnlineCrew2 0 Solo saved, travel requested",
+        "OnlineCrew2 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew2 2 All four remote survivors visible",
+        "PASS OnlineCrew2 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew3",
+      "exit": 0,
+      "elapsed_s": 31.6,
+      "checks": [
+        "OnlineCrew3 0 Solo saved, travel requested",
+        "OnlineCrew3 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew3 2 All four remote survivors visible",
+        "PASS OnlineCrew3 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "restarted-server",
+      "exit": 0,
+      "elapsed_s": 70.8,
+      "checks": []
+    }
+  ],
+  "samples": [
+    {
+      "state": "empty",
+      "rss_MiB": 2123.2,
+      "cpu_percent": 80.0
+    },
+    {
+      "state": "after_construction",
+      "rss_MiB": 2253.4,
+      "cpu_percent": 1.6
+    },
+    {
+      "state": "empty",
+      "rss_MiB": 2126.2,
+      "cpu_percent": 77.9
+    },
+    {
+      "state": "four_visitors",
+      "rss_MiB": 2253.3,
+      "cpu_percent": 8.7
+    }
+  ],
+  "passed": true,
+  "uuid": "B29751E8-1CD9-37B1-B2EA-F4C25DE0C419",
+  "restarted_generation": 28,
+  "building_count": 3,
+  "timber": {
+    "builder": 38,
+    "peer": 2,
+    "crate": 1
+  },
+  "previous_generation": 14,
+  "migrated_generation": 20,
+  "original_files_unchanged": 10,
+  "same_world": true,
+  "solo_slots": 4,
+  "returning_players": 4,
+  "crew_limit_checked": true,
+  "no_invite_keys_in_logs": true
+}

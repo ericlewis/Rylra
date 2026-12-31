@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "network": "LAN flow on loopback",
+  "runs": [
+    {
+      "role": "Reject",
+      "exit": 0,
+      "checks": [
+        "Reject 0 Solo saved, travel requested",
+        "PASS Reject step=1 Incorrect invitation refused"
+      ]
+    },
+    {
+      "role": "Duplicate",
+      "exit": 0,
+      "checks": [
+        "Duplicate 0 Solo saved, travel requested",
+        "PASS Duplicate step=1 Duplicate pass refused with visible reason"
+      ]
+    },
+    {
+      "role": "HostCrew",
+      "exit": 0,
+      "checks": [
+        "HostCrew 0 Solo saved, travel requested",
+        "HostCrew 1 One timber in the shared crate, host occupies the start",
+        "HostCrew 2 Guest spawned clear of the stationary host at the intake",
+        "HostCrew 3 Three withdrawals, one winner and three conserved deposits",
+        "PASS HostCrew step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "Claim0",
+      "exit": 0,
+      "checks": [
+        "Claim0 0 Solo saved, travel requested",
+        "Claim0 1 First visitor admitted",
+        "Claim0 2 Four peers visible, contested withdrawal and personal deposit submitted",
+        "PASS Claim0 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "Claim1",
+      "exit": 0,
+      "checks": [
+        "Claim1 0 Solo saved, travel requested",
+        "Claim1 1 Four peers visible, contested withdrawal and personal deposit submitted",
+        "PASS Claim1 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "Claim2",
+      "exit": 0,
+      "checks": [
+        "Claim2 0 Solo saved, travel requested",
+        "Claim2 1 Four peers visible, contested withdrawal and personal deposit submitted",
+        "PASS Claim2 step=99 Solo restored independently"
+      ]
+    }
+  ],
+  "uuid": "E1ECC4BF-8EB6-3CA1-A9DB-8B77C8820AE9"
+}

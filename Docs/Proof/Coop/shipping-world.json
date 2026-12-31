@@ -1,0 +1,305 @@
+{
+  "configuration": "Shipping",
+  "uuid": "A9F1ADD0-8060-34D6-BCB8-3811ECB1A317",
+  "host": "Extracted ZIP",
+  "visitor": "App used for that ZIP",
+  "network": "127.0.0.1",
+  "fixture": "Copied two automation generations and the associated synthetic guest key from the verified Development test.",
+  "source_world": {
+    "generation": 17,
+    "sha256": "852db9215940ec60e85f520214c467d769c2e32784acc895f8c45f5d840b63bc",
+    "deaths": 0,
+    "door_open": true,
+    "build_pieces": 5,
+    "guest_pack": {
+      "Ration": 1,
+      "Water": 1,
+      "Timber": 9,
+      "Fiber": 2,
+      "Seed": 1,
+      "Stone": 4,
+      "Scrap": 1,
+      "Components": 2
+    },
+    "host_pack": {
+      "Ration": 1,
+      "Water": 1,
+      "Dressing": 2,
+      "Timber": 26,
+      "Scrap": 10,
+      "Stone": 4,
+      "Components": 1
+    },
+    "crates": [
+      {
+        "Timber": 20
+      }
+    ],
+    "site_contents": []
+  },
+  "passes": {
+    "prepare": [
+      {
+        "generation": 17,
+        "pieces": 5,
+        "open_doors": 1,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "852db9215940ec60e85f520214c467d769c2e32784acc895f8c45f5d840b63bc"
+      },
+      {
+        "generation": 16,
+        "pieces": 5,
+        "open_doors": 1,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "d646f1d0fc6a706ea769bbeec9cb97617a1be00d2e29c7b3c0389a0b44a800c0"
+      }
+    ],
+    "closed": [
+      {
+        "generation": 22,
+        "pieces": 5,
+        "open_doors": 0,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "3ba12e6b705a459ac79a702837ffea6880fa0710d83aca5cbe692f0472697767"
+      },
+      {
+        "generation": 21,
+        "pieces": 5,
+        "open_doors": 0,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "9043b10d08cfb0a45d4af94b59237a28d61c5e5c3648e23264ad8aeb4d1fb149"
+      }
+    ],
+    "closed_camp": [
+      {
+        "generation": 26,
+        "pieces": 5,
+        "open_doors": 0,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "103c39e3b245c103202dac353c008b39f11dfa1845236f7af813e172873cc7ac"
+      },
+      {
+        "generation": 25,
+        "pieces": 5,
+        "open_doors": 0,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "52cafad67348e7d7c22b0a20197f24ed74e7f143f72dfcc14a3192a690dc9d54"
+      }
+    ],
+    "shutdown": [
+      {
+        "generation": 26,
+        "pieces": 5,
+        "open_doors": 0,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "103c39e3b245c103202dac353c008b39f11dfa1845236f7af813e172873cc7ac"
+      },
+      {
+        "generation": 25,
+        "pieces": 5,
+        "open_doors": 0,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "52cafad67348e7d7c22b0a20197f24ed74e7f143f72dfcc14a3192a690dc9d54"
+      }
+    ],
+    "restored": [
+      {
+        "generation": 27,
+        "pieces": 5,
+        "open_doors": 0,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "9e1f0f8b3a15365dc845a747bb9940b1d246abdccd73c0c884d6d9a41f2b6670"
+      },
+      {
+        "generation": 26,
+        "pieces": 5,
+        "open_doors": 0,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "103c39e3b245c103202dac353c008b39f11dfa1845236f7af813e172873cc7ac"
+      }
+    ],
+    "reopened": [
+      {
+        "generation": 30,
+        "pieces": 5,
+        "open_doors": 1,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "1f18dae308e33d7ae4a5ad1af300f345ddd2527aaa78ef3ffb9c94218bd3f7cb"
+      },
+      {
+        "generation": 29,
+        "pieces": 5,
+        "open_doors": 1,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "d9b982ad1b0f2694bfddf8f8d2bf35838ea88432736e4d66d1163b756faca837"
+      }
+    ],
+    "final": [
+      {
+        "generation": 31,
+        "pieces": 5,
+        "open_doors": 1,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "40dd8d90df01fdfb2482be837a7e9e04d6cedbcc2dd166778edccda36bd3cdfb"
+      },
+      {
+        "generation": 30,
+        "pieces": 5,
+        "open_doors": 1,
+        "personal_packs": 2,
+        "timber_stacks": [
+          9,
+          20,
+          26
+        ],
+        "fire": true,
+        "sha256": "1f18dae308e33d7ae4a5ad1af300f345ddd2527aaa78ef3ffb9c94218bd3f7cb"
+      }
+    ]
+  },
+  "final_saves": [
+    {
+      "generation": 30,
+      "sha256": "1f18dae308e33d7ae4a5ad1af300f345ddd2527aaa78ef3ffb9c94218bd3f7cb",
+      "deaths": 0,
+      "door_open": true,
+      "build_pieces": 5,
+      "guest_pack": {
+        "Ration": 1,
+        "Water": 1,
+        "Timber": 9,
+        "Fiber": 2,
+        "Seed": 1,
+        "Stone": 4,
+        "Scrap": 1,
+        "Components": 2
+      },
+      "host_pack": {
+        "Ration": 1,
+        "Water": 1,
+        "Dressing": 2,
+        "Timber": 26,
+        "Scrap": 10,
+        "Stone": 4,
+        "Components": 1
+      },
+      "crates": [
+        {
+          "Timber": 20
+        }
+      ],
+      "site_contents": []
+    },
+    {
+      "generation": 31,
+      "sha256": "40dd8d90df01fdfb2482be837a7e9e04d6cedbcc2dd166778edccda36bd3cdfb",
+      "deaths": 0,
+      "door_open": true,
+      "build_pieces": 5,
+      "guest_pack": {
+        "Ration": 1,
+        "Water": 1,
+        "Timber": 9,
+        "Fiber": 2,
+        "Seed": 1,
+        "Stone": 4,
+        "Scrap": 1,
+        "Components": 2
+      },
+      "host_pack": {
+        "Ration": 1,
+        "Water": 1,
+        "Dressing": 2,
+        "Timber": 26,
+        "Scrap": 10,
+        "Stone": 4,
+        "Components": 1
+      },
+      "crates": [
+        {
+          "Timber": 20
+        }
+      ],
+      "site_contents": []
+    }
+  ],
+  "passed": true
+}

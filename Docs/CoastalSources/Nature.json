@@ -1,0 +1,334 @@
+{
+  "source": "Poly Haven",
+  "license": "CC0",
+  "license_url": "https://polyhaven.com/license",
+  "resolution": "4k",
+  "assets": [
+    {
+      "id": "jacaranda_tree",
+      "name": "Jacaranda Tree",
+      "authors": {
+        "Rob Tuytel": "guidance",
+        "Rico Cilliers": "All"
+      },
+      "page": "https://polyhaven.com/a/jacaranda_tree"
+    },
+    {
+      "id": "pine_sapling_small",
+      "name": "Pine Sapling Small",
+      "authors": {
+        "Rob Tuytel": "photography",
+        "Rico Cilliers": "modeling"
+      },
+      "page": "https://polyhaven.com/a/pine_sapling_small"
+    },
+    {
+      "id": "fern_02",
+      "name": "Fern 02",
+      "authors": {
+        "Rob Tuytel": "scanning",
+        "Rico Cilliers": "modeling"
+      },
+      "page": "https://polyhaven.com/a/fern_02"
+    },
+    {
+      "id": "grass_bermuda_01",
+      "name": "Grass Bermuda 01",
+      "authors": {
+        "Rico Cilliers": "All"
+      },
+      "page": "https://polyhaven.com/a/grass_bermuda_01"
+    },
+    {
+      "id": "forest_ground_04",
+      "name": "Forest Ground 04",
+      "authors": {
+        "Rob Tuytel": "Photography, Processing",
+        "Rico Cilliers": "Minor adjustment"
+      },
+      "page": "https://polyhaven.com/a/forest_ground_04"
+    }
+  ],
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/jacaranda_tree/jacaranda_tree_4k.gltf",
+      "md5": "9359d250ed5f6bc213cbfa41e9017db7",
+      "size": 9526,
+      "asset": "jacaranda_tree",
+      "role": "gltf",
+      "path": "jacaranda_tree/jacaranda_tree_4k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_branches_nor_gl_4k.jpg",
+      "md5": "ae8adce0418f2618c23e7b38ad87fd3e",
+      "size": 6917882,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_branches_nor_gl_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_branches_diff_4k.jpg",
+      "md5": "e616de0ae4534e850be7481637d6f20f",
+      "size": 4366221,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_branches_diff_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_branches_arm_4k.jpg",
+      "md5": "e9bcf4edb9d5c25e4f9daaa0a96b7004",
+      "size": 4603112,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_branches_arm_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_trunk_nor_gl_4k.jpg",
+      "md5": "1bf8439251cc60ad3d813a77aa62ac5c",
+      "size": 14011768,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_trunk_nor_gl_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_trunk_diff_4k.jpg",
+      "md5": "28cb8415057577b6b0869921a26be69f",
+      "size": 11635288,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_trunk_diff_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_trunk_arm_4k.jpg",
+      "md5": "686770d87c4ca73d7eb399438304b2ac",
+      "size": 12676928,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_trunk_arm_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_leaves_nor_gl_4k.jpg",
+      "md5": "ffcaca0f6d24c7819165de870d1f4260",
+      "size": 6512458,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_leaves_nor_gl_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_leaves_diff_4k.jpg",
+      "md5": "4429f133d6a1bc3af84c017072239c29",
+      "size": 4598266,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_leaves_diff_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/jacaranda_tree/jacaranda_tree_leaves_arm_4k.jpg",
+      "md5": "cc82720582c5ab460ccefe0b26f8a88b",
+      "size": 3951767,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/textures/jacaranda_tree_leaves_arm_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/jacaranda_tree/jacaranda_tree.bin",
+      "md5": "ae25eacd5e67ea2e9bbbaa2854b6ed99",
+      "size": 208307808,
+      "asset": "jacaranda_tree",
+      "role": "dependency",
+      "path": "jacaranda_tree/jacaranda_tree.bin"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/4k/jacaranda_tree/jacaranda_tree_leaves_alpha_4k.png",
+      "md5": "f73e809bd6d312b3fa0f356cbd932936",
+      "size": 3540700,
+      "asset": "jacaranda_tree",
+      "role": "opacity",
+      "path": "jacaranda_tree/textures/jacaranda_tree_leaves_alpha_4k.png"
+    },
+    {
+      "size": 11442,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/pine_sapling_small/pine_sapling_small_4k.gltf",
+      "md5": "3982b37f00f839f4187127a1f5c83464",
+      "asset": "pine_sapling_small",
+      "role": "gltf",
+      "path": "pine_sapling_small/pine_sapling_small_4k.gltf"
+    },
+    {
+      "size": 3874931,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_twig_arm_4k.jpg",
+      "md5": "b7919a514fa141efa29381c4261d246e",
+      "asset": "pine_sapling_small",
+      "role": "dependency",
+      "path": "pine_sapling_small/textures/pine_sapling_small_twig_arm_4k.jpg"
+    },
+    {
+      "size": 9499989,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_bark_arm_4k.jpg",
+      "md5": "b713cffa1227391c35a40de58136dbe3",
+      "asset": "pine_sapling_small",
+      "role": "dependency",
+      "path": "pine_sapling_small/textures/pine_sapling_small_bark_arm_4k.jpg"
+    },
+    {
+      "size": 9247439,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_twig_nor_gl_4k.jpg",
+      "md5": "a783cd29fad4db384c76036dc8ae6385",
+      "asset": "pine_sapling_small",
+      "role": "dependency",
+      "path": "pine_sapling_small/textures/pine_sapling_small_twig_nor_gl_4k.jpg"
+    },
+    {
+      "size": 17771796,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pine_sapling_small/pine_sapling_small.bin",
+      "md5": "76dd1802d8de128c812f2e124a258b35",
+      "asset": "pine_sapling_small",
+      "role": "dependency",
+      "path": "pine_sapling_small/pine_sapling_small.bin"
+    },
+    {
+      "size": 10052192,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_bark_nor_gl_4k.jpg",
+      "md5": "ec5566f44be52dcfe439a781f5f8f077",
+      "asset": "pine_sapling_small",
+      "role": "dependency",
+      "path": "pine_sapling_small/textures/pine_sapling_small_bark_nor_gl_4k.jpg"
+    },
+    {
+      "size": 8114102,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_bark_diff_4k.jpg",
+      "md5": "68011b284f73f153c65884d39cf42adb",
+      "asset": "pine_sapling_small",
+      "role": "dependency",
+      "path": "pine_sapling_small/textures/pine_sapling_small_bark_diff_4k.jpg"
+    },
+    {
+      "size": 4859889,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_twig_diff_4k.jpg",
+      "md5": "7e963a35d4b3304e23552a02774f54e9",
+      "asset": "pine_sapling_small",
+      "role": "dependency",
+      "path": "pine_sapling_small/textures/pine_sapling_small_twig_diff_4k.jpg"
+    },
+    {
+      "size": 666322,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/4k/pine_sapling_small/pine_sapling_small_twig_alpha_4k.png",
+      "md5": "d26c9a912dd7082e27b657a904c340da",
+      "asset": "pine_sapling_small",
+      "role": "opacity",
+      "path": "pine_sapling_small/textures/pine_sapling_small_twig_alpha_4k.png"
+    },
+    {
+      "size": 6899,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/fern_02/fern_02_4k.gltf",
+      "md5": "10425c45145273a2899b8cc585592d2e",
+      "asset": "fern_02",
+      "role": "gltf",
+      "path": "fern_02/fern_02_4k.gltf"
+    },
+    {
+      "size": 3025392,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_diff_4k.jpg",
+      "md5": "07642c942fe65ae5b03b212398ba7004",
+      "asset": "fern_02",
+      "role": "dependency",
+      "path": "fern_02/textures/fern_02_diff_4k.jpg"
+    },
+    {
+      "size": 5058951,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_nor_gl_4k.jpg",
+      "md5": "1a35f2135cd71a64a255406b11f988a2",
+      "asset": "fern_02",
+      "role": "dependency",
+      "path": "fern_02/textures/fern_02_nor_gl_4k.jpg"
+    },
+    {
+      "size": 176176,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fern_02/fern_02.bin",
+      "md5": "c061e9255f7d36ae9ce0e92ef3e100b2",
+      "asset": "fern_02",
+      "role": "dependency",
+      "path": "fern_02/fern_02.bin"
+    },
+    {
+      "size": 2569142,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_arm_4k.jpg",
+      "md5": "37426a24b433a05fe3958acc34232ede",
+      "asset": "fern_02",
+      "role": "dependency",
+      "path": "fern_02/textures/fern_02_arm_4k.jpg"
+    },
+    {
+      "size": 470827,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/4k/fern_02/fern_02_alpha_4k.png",
+      "md5": "520e194db987df18fd73b49d979ada0c",
+      "asset": "fern_02",
+      "role": "opacity",
+      "path": "fern_02/textures/fern_02_alpha_4k.png"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_bermuda_01/grass_bermuda_01_4k.gltf",
+      "md5": "c8aedcc9f547b8375080ed0cefe59a1b",
+      "size": 32912,
+      "asset": "grass_bermuda_01",
+      "role": "gltf",
+      "path": "grass_bermuda_01/grass_bermuda_01_4k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_bermuda_01/grass_bermuda_01_nor_gl_4k.jpg",
+      "md5": "39a8d0ad25332468db3e4f7f2eec490a",
+      "size": 9201751,
+      "asset": "grass_bermuda_01",
+      "role": "dependency",
+      "path": "grass_bermuda_01/textures/grass_bermuda_01_nor_gl_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_bermuda_01/grass_bermuda_01_diff_4k.jpg",
+      "md5": "b77edb8d9e05f368cdea1b11320ad742",
+      "size": 1430657,
+      "asset": "grass_bermuda_01",
+      "role": "dependency",
+      "path": "grass_bermuda_01/textures/grass_bermuda_01_diff_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_bermuda_01/grass_bermuda_01_arm_4k.jpg",
+      "md5": "61dfeb83f6bf4ed6aeb2d662510e4ec4",
+      "size": 5237653,
+      "asset": "grass_bermuda_01",
+      "role": "dependency",
+      "path": "grass_bermuda_01/textures/grass_bermuda_01_arm_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_bermuda_01/grass_bermuda_01.bin",
+      "md5": "2940aa3405004b62983fd70bede8e47f",
+      "size": 32260,
+      "asset": "grass_bermuda_01",
+      "role": "dependency",
+      "path": "grass_bermuda_01/grass_bermuda_01.bin"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/forest_ground_04/forest_ground_04_diff_4k.jpg",
+      "size": 16611792,
+      "md5": "68d76337ff8aebe1853dd20783b26008",
+      "asset": "forest_ground_04",
+      "role": "Diffuse",
+      "path": "forest_ground_04/forest_ground_04_diff_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/forest_ground_04/forest_ground_04_nor_dx_4k.jpg",
+      "size": 19393455,
+      "md5": "ad5d5a1e41c367a45ce63298654069b6",
+      "asset": "forest_ground_04",
+      "role": "nor_dx",
+      "path": "forest_ground_04/forest_ground_04_nor_dx_4k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/forest_ground_04/forest_ground_04_arm_4k.jpg",
+      "size": 12202613,
+      "md5": "351fc373d8816b52a355cead709a8532",
+      "asset": "forest_ground_04",
+      "role": "arm",
+      "path": "forest_ground_04/forest_ground_04_arm_4k.jpg"
+    }
+  ]
+}

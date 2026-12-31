@@ -1,0 +1,280 @@
+{
+  "status": "pass",
+  "frames": 2343,
+  "metres": 171.57,
+  "stops": [
+    {
+      "step": "Wake at the intake",
+      "frame": 0,
+      "elapsed": 4.3,
+      "metres": 0.0,
+      "xyz_cm": [
+        -3700,
+        -2200,
+        95
+      ],
+      "pack": {
+        "Ration": 1,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Search a yard cache",
+      "frame": 212,
+      "elapsed": 11.37,
+      "metres": 23.48,
+      "xyz_cm": [
+        -1330,
+        -1881,
+        93
+      ],
+      "pack": {
+        "Scrap": 6,
+        "Components": 2,
+        "Fiber": 2,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Gather Scrap",
+      "frame": 276,
+      "elapsed": 13.5,
+      "metres": 26.84,
+      "xyz_cm": [
+        -1149,
+        -2216,
+        95
+      ],
+      "pack": {
+        "Scrap": 11,
+        "Components": 2,
+        "Fiber": 2,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Gather Timber",
+      "frame": 643,
+      "elapsed": 25.73,
+      "metres": 54.04,
+      "xyz_cm": [
+        -3305,
+        -2574,
+        92
+      ],
+      "pack": {
+        "Timber": 22,
+        "Scrap": 11,
+        "Components": 2,
+        "Fiber": 6,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Mark stone on the chart",
+      "frame": 653,
+      "elapsed": 26.07,
+      "metres": 54.04,
+      "xyz_cm": [
+        -3305,
+        -2574,
+        92
+      ],
+      "pack": {
+        "Timber": 22,
+        "Scrap": 11,
+        "Components": 2,
+        "Fiber": 6,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Gather Stone",
+      "frame": 1299,
+      "elapsed": 47.6,
+      "metres": 123.47,
+      "xyz_cm": [
+        -8660,
+        -5206,
+        92
+      ],
+      "pack": {
+        "Timber": 22,
+        "Stone": 12,
+        "Scrap": 11,
+        "Components": 2,
+        "Fiber": 6,
+        "Ore": 1,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Reach the meadow",
+      "frame": 1678,
+      "elapsed": 60.23,
+      "metres": 171.57,
+      "xyz_cm": [
+        -3834,
+        -5360,
+        92
+      ],
+      "pack": {
+        "Timber": 22,
+        "Stone": 12,
+        "Scrap": 11,
+        "Components": 2,
+        "Fiber": 6,
+        "Ore": 1,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Craft Fire",
+      "frame": 1792,
+      "elapsed": 64.03,
+      "metres": 171.57,
+      "xyz_cm": [
+        -3834,
+        -5360,
+        92
+      ],
+      "pack": {
+        "Timber": 19,
+        "Stone": 8,
+        "Scrap": 11,
+        "Components": 2,
+        "Fiber": 6,
+        "Ore": 1,
+        "Fire": 1,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Stoke hearth",
+      "frame": 1835,
+      "elapsed": 65.47,
+      "metres": 171.57,
+      "xyz_cm": [
+        -3834,
+        -5360,
+        92
+      ],
+      "pack": {
+        "Timber": 17,
+        "Stone": 8,
+        "Scrap": 11,
+        "Components": 2,
+        "Fiber": 6,
+        "Ore": 1,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Craft Locker",
+      "frame": 2048,
+      "elapsed": 72.57,
+      "metres": 171.57,
+      "xyz_cm": [
+        -3834,
+        -5360,
+        92
+      ],
+      "pack": {
+        "Timber": 12,
+        "Stone": 8,
+        "Scrap": 6,
+        "Components": 1,
+        "Fiber": 6,
+        "Ore": 1,
+        "Locker": 1,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Claim camp locker",
+      "frame": 2091,
+      "elapsed": 74.0,
+      "metres": 171.57,
+      "xyz_cm": [
+        -3834,
+        -5360,
+        92
+      ],
+      "pack": {
+        "Timber": 12,
+        "Stone": 8,
+        "Scrap": 6,
+        "Components": 1,
+        "Fiber": 6,
+        "Ore": 1,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Place a foundation",
+      "frame": 2241,
+      "elapsed": 79.0,
+      "metres": 171.57,
+      "xyz_cm": [
+        -3834,
+        -5360,
+        92
+      ],
+      "pack": {
+        "Timber": 4,
+        "Stone": 4,
+        "Scrap": 4,
+        "Components": 1,
+        "Fiber": 6,
+        "Ore": 1,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    },
+    {
+      "step": "Save living camp",
+      "frame": 2283,
+      "elapsed": 80.4,
+      "metres": 171.57,
+      "xyz_cm": [
+        -3834,
+        -5360,
+        92
+      ],
+      "pack": {
+        "Timber": 4,
+        "Stone": 4,
+        "Scrap": 4,
+        "Components": 1,
+        "Fiber": 6,
+        "Ore": 1,
+        "Ration": 2,
+        "Dressing": 1,
+        "Water": 1
+      }
+    }
+  ],
+  "error": null
+}

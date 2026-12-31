@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "connected": true,
+      "generation": 2,
+      "distinct_host_pid": true
+    },
+    {
+      "connected": true,
+      "generation": 4,
+      "distinct_host_pid": true
+    }
+  ],
+  "version": "0.2.0",
+  "launcher": "macOS open -n -W, separate game and host",
+  "scope": "private throwaway slot, no audio, headless player",
+  "passed": true,
+  "stopped": true
+}

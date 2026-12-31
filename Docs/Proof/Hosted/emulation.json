@@ -1,0 +1,154 @@
+{
+  "host": "packaged game",
+  "transport": "DTLS",
+  "network": "loopback",
+  "processes": [
+    {
+      "role": "OnlineBuild",
+      "exit": 0,
+      "elapsed_s": 13.4,
+      "checks": [
+        "OnlineBuild 0 Solo saved, travel requested",
+        "OnlineBuild 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineBuild 2 Remote player requested foundation and storage",
+        "OnlineBuild 3 Server charged construction and builder deposited two timber",
+        "PASS OnlineBuild step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineVisit",
+      "exit": 0,
+      "elapsed_s": 12.0,
+      "checks": [
+        "OnlineVisit 0 Solo saved, travel requested",
+        "OnlineVisit 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineVisit 2 New visitor withdrew timber with the builder offline",
+        "PASS OnlineVisit step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "seed-server",
+      "exit": 0,
+      "elapsed_s": 30.1,
+      "checks": [
+        "OnlineSeed 0 First remote builder equipped at the meadow",
+        "OnlineSeed 1 Second remote visitor reached the crate"
+      ]
+    },
+    {
+      "role": "OnlineReturn",
+      "exit": 0,
+      "elapsed_s": 10.7,
+      "checks": [
+        "OnlineReturn 0 Solo saved, travel requested",
+        "OnlineReturn 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineReturn 2 Restored the shared base, crate and separate kit after process restart",
+        "PASS OnlineReturn step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineReturnPeer",
+      "exit": 0,
+      "elapsed_s": 11.1,
+      "checks": [
+        "OnlineReturnPeer 0 Solo saved, travel requested",
+        "OnlineReturnPeer 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineReturnPeer 2 Restored the shared base, crate and separate kit after process restart",
+        "PASS OnlineReturnPeer step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineFull",
+      "exit": 0,
+      "elapsed_s": 10.5,
+      "checks": [
+        "OnlineFull 0 Solo saved, travel requested",
+        "PASS OnlineFull step=1 Fifth player refused"
+      ]
+    },
+    {
+      "role": "OnlineCrew0",
+      "exit": 0,
+      "elapsed_s": 24.3,
+      "checks": [
+        "OnlineCrew0 0 Solo saved, travel requested",
+        "OnlineCrew0 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew0 2 All four remote survivors visible",
+        "PASS OnlineCrew0 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew1",
+      "exit": 0,
+      "elapsed_s": 24.3,
+      "checks": [
+        "OnlineCrew1 0 Solo saved, travel requested",
+        "OnlineCrew1 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew1 2 All four remote survivors visible",
+        "PASS OnlineCrew1 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew2",
+      "exit": 0,
+      "elapsed_s": 24.3,
+      "checks": [
+        "OnlineCrew2 0 Solo saved, travel requested",
+        "OnlineCrew2 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew2 2 All four remote survivors visible",
+        "PASS OnlineCrew2 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew3",
+      "exit": 0,
+      "elapsed_s": 24.3,
+      "checks": [
+        "OnlineCrew3 0 Solo saved, travel requested",
+        "OnlineCrew3 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew3 2 All four remote survivors visible",
+        "PASS OnlineCrew3 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "restarted-server",
+      "exit": 0,
+      "elapsed_s": 50.5,
+      "checks": []
+    }
+  ],
+  "samples": [
+    {
+      "state": "empty",
+      "rss_MiB": 2273.4,
+      "cpu_percent": 93.5
+    },
+    {
+      "state": "builder_left",
+      "rss_MiB": 2212.7,
+      "cpu_percent": 2.1
+    },
+    {
+      "state": "empty",
+      "rss_MiB": 2139.1,
+      "cpu_percent": 67.8
+    },
+    {
+      "state": "four_visitors",
+      "rss_MiB": 2254.9,
+      "cpu_percent": 7.5
+    }
+  ],
+  "passed": true,
+  "uuid": "E1ECC4BF-8EB6-3CA1-A9DB-8B77C8820AE9",
+  "outbound_emulation_each_endpoint": {
+    "PktLagMin": 35,
+    "PktLagMax": 55,
+    "PktLoss": 1
+  },
+  "save_hashes": [
+    "16dbea0b66f15a67768503e0979c10ac77d84abcb528447d85edc87ae0a33953",
+    "be77bd3455d5a0e1f30a19485cfea8f47411b071eb910b76a97c5ce9032a3bec"
+  ],
+  "no_invite_keys_in_logs": true
+}

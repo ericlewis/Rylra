@@ -1,0 +1,29 @@
+RYLRA  ·  SALT REACH
+Mac playtest 0.1.0
+
+Published by ericlewis on itch.io
+https://ericlewis.itch.io/rylra-salt-reach
+
+Rylra · Salt Reach uses Unreal® Engine. Unreal® is a trademark or
+registered trademark of Epic Games, Inc. in the United States of America
+and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+The project includes starter assets, MetaHuman and City Sample
+content from Epic Games, the Meadow Forest Biome from MAWI,
+Modular Soldier Pack Vol. 1, Modular Wooden Buildings from Hivemind,
+m4A1 Gun, the V100 sidearm, M5 VFX Vol. 2, Ultra Dynamic Sky content
+and a stability curve from STABUILD. Scanned models and surfaces
+include CC0 assets from Poly Haven.
+
+AI tools assisted with programming, interface text, inventory icon
+artwork and the illustrated cover. The gameplay screenshots come
+from the running game.
+
+The Mac runtime includes Valve's Steamworks API, Apple's Metal shader
+converter, oneTBB, ONNX Runtime, Ogg and Vorbis. Portions of this
+software are copyright © The FreeType Project (www.freetype.org).
+All rights reserved.
+
+The Notices folder includes component licenses and acknowledgments.
+The presence of a notice does not mean an optional feature is enabled.

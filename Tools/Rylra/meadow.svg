@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <rect id="tile" x="96" y="96" width="832" height="832" rx="205"/>
+    <clipPath id="crop"><use href="#tile"/></clipPath>
+    <linearGradient id="haze" x2="0" y2="1">
+      <stop stop-color="#182f32"/><stop offset=".37" stop-color="#6e7765"/><stop offset=".7" stop-color="#e6ac67"/><stop offset="1" stop-color="#9e441c"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" x2=".15" y1="0" y2="1">
+      <stop stop-color="#ffefbe"/><stop offset=".48" stop-color="#ffb653"/><stop offset=".95" stop-color="#f04b1e"/>
+    </linearGradient>
+    <linearGradient id="track" x2="0" y2="1">
+      <stop stop-color="#ffc364"/><stop offset=".44" stop-color="#a35532"/><stop offset=".94" stop-color="#17272b"/>
+    </linearGradient>
+    <path id="pine" d="M0 0L-16 56 -7 53 -27 91 -16 87 -38 135 -18 128 -43 180 -25 172 -55 231 -25 219 -59 279 -31 268 -69 333H64L33 269 58 280 26 221 53 231 22 170 44 181 16 127 36 135 14 85 26 94 7 52 15 57Z"/>
+    <g id="brace">
+      <path d="M0 0H78V249H101V316H-23V249H0Z" fill="#132324"/>
+      <path fill="#d98238" d="M61 11H70V247H61ZM75 250H101V283H94V258H75Z"/>
+      <path stroke="#0b191d" stroke-width="10" d="M-3 38H78M-3 110H78M-3 190H78"/>
+      <path stroke="#e98239" stroke-width="9" d="M2 202H24M2 222H24M2 242H24"/>
+    </g>
+  </defs>
+  <use href="#tile" transform="translate(0 10)" fill="#111c21" opacity=".25"/>
+  <g clip-path="url(#crop)">
+    <path fill="url(#haze)" d="M0 0H1024V1024H0Z"/>
+    <circle fill="url(#sun)" cx="526" cy="456" r="270"/>
+    <path fill="#bb5a31" d="M40 460L187 387 367 553 441 497 612 604 741 460 916 419 986 433V765H47Z"/>
+    <path fill="#693f32" d="M86 389L266 474 436 590 520 618 619 586 812 483 968 310V767H85Z"/>
+    <path fill="#354138" d="M20 552L234 570 485 684 608 648 866 533 1016 505V878H0Z"/>
+    <g fill="#213332">
+      <use href="#pine" transform="translate(308 488) scale(.77)"/>
+      <use href="#pine" transform="translate(411 562) scale(.52)"/>
+      <use href="#pine" transform="translate(595 558) scale(.46)"/>
+      <use href="#pine" transform="translate(660 518) scale(.67)"/>
+      <use href="#pine" transform="translate(716 452) scale(.88)"/>
+    </g>
+    <g fill="#15272b">
+      <path d="M637 364L698 175H714L760 370ZM660 333H736L703 216Z" fill-rule="evenodd"/>
+      <path d="M696 154H713V220H696ZM639 244H760V260H639ZM626 305H774V316H626Z"/>
+      <path d="M676 220L664 285M666 263L740 307M735 264L659 307M710 185V323" stroke="#14272a" stroke-width="7" fill="none"/>
+      <path d="M161 380L238 342H810L872 386V430H152Z"/>
+      <path d="M235 365V313H337V355M762 371V306H807V359M349 351V309H626V358M490 343V310" stroke="#15272b" stroke-width="9" fill="none"/>
+    </g>
+    <path d="M230 347H819" fill="none" stroke="#ee9945" stroke-width="8"/>
+    <use href="#brace" x="266" y="416"/>
+    <use href="#brace" transform="translate(759 416) scale(-1 1)"/>
+    <path d="M329 429L397 429 341 506ZM694 429L626 429 682 506Z" fill="#162627"/>
+    <path d="M340 419Q449 545 688 426M342 419Q465 501 691 420" fill="none" stroke="#182326" stroke-width="7"/>
+    <path d="M450 337H573V438H450Z" fill="#151e1e"/>
+    <path d="M463 352H561V423H463Z" fill="#d55228"/>
+    <path fill="#ffe5b1" fill-rule="evenodd" d="M474 364H506V410H474ZM484 373V401H496V373ZM515 364H548V384L544 387 548 391V410H515V401H537V392H522V382H537V373H515Z"/>
+    <g fill="#0b191d">
+      <use href="#pine" transform="translate(155 185) scale(1.8 1.76)"/>
+      <use href="#pine" transform="translate(233 375) scale(1.1 1.24)"/>
+      <use href="#pine" transform="translate(863 244) scale(1.27 1.61)"/>
+      <use href="#pine" transform="translate(795 391) scale(1 1.12)"/>
+      <path d="M0 664L295 688 500 692 735 682 1024 594V1024H0Z"/>
+    </g>
+    <path fill="url(#track)" d="M477 685L246 945H815L549 685Z"/>
+    <path fill="#ed9d51" d="M482 683L279 885 333 849 495 683ZM536 683L718 842 770 867 546 683Z"/>
+    <path d="M506 711H517L523 747H501ZM497 783H528L540 855H486Z" fill="#ffcd78"/>
+    <circle cx="704" cy="150" r="12" fill="#f46933"/>
+    <circle cx="704" cy="150" r="5" fill="#fee3a2"/>
+    <path d="M369 393H425M597 393H655" fill="none" stroke="#b8f1ee" stroke-width="8"/>
+    <use href="#tile" fill="none" stroke="#fbe8b9" stroke-width="8" opacity=".26"/>
+  </g>
+</svg>

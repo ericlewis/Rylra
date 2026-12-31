@@ -1,0 +1,103 @@
+{
+  "source": "Shipping 0.1.0 review build 61469031.0.30. Disposable camp with a restored guest. No duplicate-admission or spawn fixes in this build.",
+  "before_death": {
+    "generation": 35,
+    "sha256": "14d3ac82248cd129549c8eef924cc357e615fc05ee327108d2afb0bbed17b4c1",
+    "deaths": 0,
+    "door_open": false,
+    "build_pieces": 5,
+    "guest_pack": {
+      "Ration": 1,
+      "Water": 1,
+      "Timber": 9,
+      "Fiber": 2,
+      "Seed": 1,
+      "Stone": 4,
+      "Scrap": 1,
+      "Components": 2
+    },
+    "host_pack": {
+      "Ration": 1,
+      "Water": 1,
+      "Dressing": 2,
+      "Timber": 26,
+      "Scrap": 10,
+      "Stone": 4,
+      "Components": 1
+    },
+    "crates": [
+      {
+        "Timber": 20
+      }
+    ],
+    "site_contents": []
+  },
+  "after_death": {
+    "generation": 36,
+    "sha256": "f289c09cfabb04c38d4eb55c6b23f3aeff1ae97736947ea4bfcdb0547fd0aea4",
+    "deaths": 1,
+    "door_open": false,
+    "build_pieces": 5,
+    "guest_pack": {
+      "Ration": 1,
+      "Water": 1,
+      "Timber": 9,
+      "Fiber": 2,
+      "Seed": 1,
+      "Stone": 4,
+      "Scrap": 1,
+      "Components": 2
+    },
+    "host_pack": {},
+    "crates": [
+      {
+        "Timber": 20
+      }
+    ],
+    "site_contents": [
+      {
+        "Ration": 1,
+        "Water": 1,
+        "Dressing": 2,
+        "Timber": 26,
+        "Scrap": 10,
+        "Stone": 4,
+        "Components": 1
+      }
+    ]
+  },
+  "after_two_app_restart": {
+    "generation": 44,
+    "sha256": "22fa8f82d6013b6a78941c897e6f4dd51f2c72ade3f80b29efc12beb5b455818",
+    "deaths": 1,
+    "door_open": true,
+    "build_pieces": 5,
+    "guest_pack": {
+      "Ration": 1,
+      "Water": 1,
+      "Timber": 9,
+      "Fiber": 2,
+      "Seed": 1,
+      "Stone": 4,
+      "Scrap": 1,
+      "Components": 2
+    },
+    "host_pack": {},
+    "crates": [
+      {
+        "Timber": 20
+      }
+    ],
+    "site_contents": [
+      {
+        "Ration": 1,
+        "Water": 1,
+        "Dressing": 2,
+        "Timber": 26,
+        "Scrap": 10,
+        "Stone": 4,
+        "Components": 1
+      }
+    ]
+  }
+}

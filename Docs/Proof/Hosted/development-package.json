@@ -1,0 +1,24 @@
+{
+  "configuration": "dev",
+  "version": "0.2.0",
+  "build": "61469031.0.43",
+  "uuid": "E1ECC4BF-8EB6-3CA1-A9DB-8B77C8820AE9",
+  "arch": "arm64",
+  "signature": "Local ad hoc",
+  "permissions": [
+    "sandbox",
+    "network.client",
+    "network.server"
+  ],
+  "minimum_os": "14.00",
+  "files": 52,
+  "binary_sha256": "45d50ffa0dfb58aad1c5e8b515c01f2b6cb08463d78f99f68881697d37df3df4",
+  "unchanged_containers": 13,
+  "config_archive_sha256": "ac458d75ca59cdfa258f1df2ff392dfa95b4e156225c851719e063ea335d1230",
+  "config_archive_entries": 5445,
+  "changed_entries": [
+    "Rylra/Config/DefaultEngine.ini",
+    "Rylra/Config/DefaultGame.ini",
+    "Rylra/Config/Mac/MacEngine.ini"
+  ]
+}

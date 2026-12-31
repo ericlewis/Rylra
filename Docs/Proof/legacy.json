@@ -1,0 +1,69 @@
+{
+  "status": "pass",
+  "checks": [
+    "The earlier version 2 camp has intact walls and no spurious damaged parts or overflow cargo",
+    "Round trip preserves all nine structure IDs, inventory, equipment, camp, progression and empty depot",
+    "Fresh world restores the migrated slot with the same structures, inventory and progress"
+  ],
+  "measurements": {
+    "world": {
+      "structures": [
+        "25CCF059884C438C6076C6BEC64AA477",
+        "3AF2BB6BC94DA8E1545ADE927A332A0C",
+        "400945502E4E2ADAA15FCD8D171C041F",
+        "588088471A42FC504C9D99968215E897",
+        "75A38EB44A4A933567204284F842AEB5",
+        "7CDCD578D44F219993228B92E70B202F",
+        "84C412ED534D9C52BBA479BF2E80942E",
+        "9097AD6C2C43A1D83309DB8E17A9E4F3",
+        "ECA9E4C59342FEB3FFC224A9DA4932C9"
+      ],
+      "sites": [
+        "Fire",
+        "Generator",
+        "Generator",
+        "Lamp",
+        "Locker",
+        "Planter",
+        "Receiver",
+        "Still"
+      ],
+      "items": {
+        "Ration": 4,
+        "Water": 2,
+        "Dressing": 0,
+        "Timber": 39,
+        "Fiber": 27,
+        "Seed": 4,
+        "Stone": 32,
+        "Ore": 1,
+        "Components": 13,
+        "Scrap": 47,
+        "Brine": 4,
+        "Ingot": 8,
+        "Fire": 0,
+        "Locker": 0,
+        "Generator": 0,
+        "Lamp": 0,
+        "Fuel": 0,
+        "Lock": 1,
+        "Charcoal": 3,
+        "Receiver": 0,
+        "Planter": 0,
+        "Produce": 3,
+        "Catch": 0,
+        "Meal": 1,
+        "Still": 0,
+        "Coat": 0
+      },
+      "research": 2,
+      "deliveries": 1,
+      "deaths": 1,
+      "coat": true,
+      "empty_depot": "West Pool",
+      "reinforced": 1
+    }
+  },
+  "views": [],
+  "error": null
+}

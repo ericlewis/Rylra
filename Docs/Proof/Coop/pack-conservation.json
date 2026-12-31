@@ -1,0 +1,64 @@
+{
+  "format": "Rylra co-op v3 in UE 5.9 tagged saves",
+  "verified": true,
+  "snapshots": [
+    {
+      "generation": 9,
+      "sha256": "b6d3cb0a4f41ca604642fd30ed8bde9c6ec495226f5b398faa9faf705ff20eb7",
+      "positive_pack_stacks": [
+        {
+          "Ration": 1,
+          "Water": 1,
+          "Timber": 1
+        },
+        {
+          "Ration": 1,
+          "Water": 1
+        },
+        {
+          "Ration": 1,
+          "Water": 1
+        },
+        {
+          "Ration": 1,
+          "Water": 1,
+          "Dressing": 1
+        }
+      ],
+      "positive_crate_stacks": [
+        {
+          "Dressing": 3
+        }
+      ]
+    },
+    {
+      "generation": 8,
+      "sha256": "2db3b7eeaac1ba232c5271f7141604e9326bfbb839da97cd91d9fad5c5d13951",
+      "positive_pack_stacks": [
+        {
+          "Ration": 1,
+          "Water": 1,
+          "Timber": 1
+        },
+        {
+          "Ration": 1,
+          "Water": 1
+        },
+        {
+          "Ration": 1,
+          "Water": 1
+        },
+        {
+          "Ration": 1,
+          "Water": 1,
+          "Dressing": 1
+        }
+      ],
+      "positive_crate_stacks": [
+        {
+          "Dressing": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "First-Day.mp4": {
+    "frames": 2343,
+    "seconds": 78.1,
+    "audio_seconds": 78.101333,
+    "chapters": 13,
+    "resolution": [
+      1600,
+      920
+    ],
+    "fps": 30,
+    "max_chapter_error_ms": 0.0,
+    "mean_dbfs": -31.7,
+    "true_peak_dbfs": -4.0,
+    "black_intervals_over_150ms": 0,
+    "low_motion_intervals_over_1s": [
+      [
+        22.166667,
+        23.3
+      ],
+      [
+        64.4,
+        65.6
+      ]
+    ]
+  },
+  "Salt-Reach.mp4": {
+    "frames": 1679,
+    "seconds": 55.966667,
+    "audio_seconds": 55.966667,
+    "chapters": 31,
+    "resolution": [
+      1600,
+      920
+    ],
+    "fps": 30,
+    "max_chapter_error_ms": 0.0,
+    "mean_dbfs": -29.3,
+    "true_peak_dbfs": -2.3,
+    "black_intervals_over_150ms": 0,
+    "low_motion_intervals_over_1s": []
+  }
+}

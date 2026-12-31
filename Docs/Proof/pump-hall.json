@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "checks": [
+    "Control and armed save copies are playable and break multiple facade sections"
+  ],
+  "measurements": {
+    "seconds_to_break": 3.933332681655884,
+    "damaged": {
+      "WeatheredBarrel_01": 0.0,
+      "Mill_7_N_Skirt": 19.772,
+      "Mill_6_N_Skirt": 0.0,
+      "Mill_6_N_Lites": 0.0,
+      "Mill_6_N_Glass": 0.0,
+      "Mill_5_N_Head": 28.891,
+      "Mill_5_N_Skirt": 0.0,
+      "Mill_5_N_Lites": 0.0,
+      "Mill_5_N_Glass": 0.0,
+      "Mill_Post_2_1": 87.754
+    },
+    "live_sets": 4
+  },
+  "views": [
+    "unarmed",
+    "armed",
+    "blast",
+    "active",
+    "debris"
+  ],
+  "error": null
+}

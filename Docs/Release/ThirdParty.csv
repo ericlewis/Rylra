@@ -1,0 +1,224 @@
+Unreal metadata,License evidence,Local reference,Publisher URL in metadata
+Engine/Content/Certificates/ThirdParty/cacert.pem.tps,Referenced file,Engine/Source/ThirdParty/Licenses/cacert.pem_License.txt,https://www.mozilla.org/en-US/MPL/2.0/
+Engine/Content/Editor/PIEPreviewDeviceSpecs/MobilePhoneBezelDoerNoc.tps,Review,,https://creativecommons.org/licenses/by-sa/3.0/
+Engine/Content/Editor/PIEPreviewDeviceSpecs/MobilePhoneBezelFmorrison.tps,Review,,https://creativecommons.org/licenses/by-sa/4.0
+Engine/Content/Editor/PIEPreviewDeviceSpecs/MobilePhoneBezelJustinhu12.tps,Review,,https://creativecommons.org/licenses/by-sa/4.0
+Engine/Content/Editor/PIEPreviewDeviceSpecs/MobilePhoneBezelRafaelFernandez.tps,Review,,https://creativecommons.org/licenses/by-sa/4.0
+Engine/Content/Editor/PIEPreviewDeviceSpecs/MobilePhoneBezelRayukk.tps,Review,,https://creativecommons.org/licenses/by-sa/3.0
+Engine/Content/Editor/PIEPreviewDeviceSpecs/MobilePhoneBezelTheWikiContributer.tps,Review,,https://creativecommons.org/licenses/by-sa/4.0
+Engine/Content/Editor/Slate/Fonts/FontAwesome4.5.tps,Referenced file,Engine/Source/ThirdParty/Licenses/FontAwesome_License.txt,http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL
+Engine/Content/Editor/Slate/Fonts/GenEi.tps,Referenced file,Engine/Source/ThirdParty/Licenses/GenEiGothicPro_v1.1_License.txt,http://okoneya.jp/font/
+Engine/Content/Editor/Slate/Fonts/NanumGothic.tps,Referenced file,Engine/Source/ThirdParty/Licenses/NanumGothic_License.txt,http://help.naver.com/ops/step2/faq.nhn?faqId=15879
+Engine/Content/Editor/Slate/Fonts/NotoFonts.tps,Review,,https://github.com/googlefonts/noto-fonts/blob/master/LICENSE
+Engine/Content/EngineMaterials/Substrate/GLints/real-time_geometric_glint.tps,Review,,https://github.com/ASTex-ICube/aa_real_time_glint/blob/main/LICENSE
+Engine/Content/Internationalization/UnicodeCommonLocaleDataRepository.tps,Review,,http://www.unicode.org/copyright.html
+Engine/Content/Slate/Fonts/DroidSans.tps,Review,,
+Engine/Content/Slate/Fonts/Noto.tps,Referenced file,Engine/Source/ThirdParty/Licenses/Noto_License.txt,https://github.com/googlei18n/noto-fonts/blob/master/LICENSE
+Engine/Content/Slate/Fonts/Roboto.tps,Referenced file,Engine/Source/ThirdParty/Licenses/ROBOTO_License.txt,http://www.fontsquirrel.com/license/roboto
+Engine/Content/SlateDebug/Fonts/LastResort.tps,Referenced file,Engine/Source/ThirdParty/Licenses/LastResortFont_License.txt,http://www.unicode.org/policies/lastresortfont_eula.html
+Engine/Plugins/Media/WebMMedia/Source/ThirdParty/webm/libwebm.tps,Review,,https://github.com/webmproject/libwebm/blob/master/LICENSE.TXT
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Boost_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Boost_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Caffe2_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Caffe2_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Caffe_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Caffe_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/DLPack_ Open In Memory Tensor Structure_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/DLPack_ Open In Memory Tensor Structure_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/DLPack_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/DLPack_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/DNNLibrary_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/DNNLibrary_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/DirectML_v1.15.4.tps,Filename match,Engine/Source/ThirdParty/Licenses/DirectML_v1.15.4.license,
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Distributed Machine Learning Common Codebase_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Distributed Machine Learning Common Codebase_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Eigen_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Eigen_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/FlashAttention_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/FlashAttention_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/FreeBSD_ getopt.c file_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/FreeBSD_ getopt.c file_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/G3log _ Asynchronous logger with Dynamic Sinks_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/G3log _ Asynchronous logger with Dynamic Sinks_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/HalideIR_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/HalideIR_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Intel Math Kernel Library (Intel MKL)_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Intel Math Kernel Library (Intel MKL)_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Intel neural-compressor_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Intel neural-compressor_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/KleidiAI_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/KleidiAI_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Microsoft Cognitive Toolkit (CNTK)_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Microsoft Cognitive Toolkit (CNTK)_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Microsoft GSL_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Microsoft GSL_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/MurmurHash3_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/MurmurHash3_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/NumPy License_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/NumPy License_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Onnxruntime_v1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Onnxruntime_v1.24.1.license,https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime.DirectML/1.24.1/License
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Open MPI_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Open MPI_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/SQLite_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/SQLite_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/SafeInt_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/SafeInt_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Scikit-learn_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Scikit-learn_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/TensorFlow.js_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/TensorFlow.js_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Tensorflow_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Tensorflow_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/The Android Open Source Project_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/The Android Open Source Project_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/The LLVM Compiler Infrastructure_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/The LLVM Compiler Infrastructure_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/The Python Imaging Library (PIL)_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/The Python Imaging Library (PIL)_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/Triton Inference Server & Client_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/Triton Inference Server & Client_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/XNNPACK_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/XNNPACK_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/abseil-cpp_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/abseil-cpp_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/benchmark_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/benchmark_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/cerberus_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/cerberus_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/coremltools_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/coremltools_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/cpuinfo_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/cpuinfo_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/curl_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/curl_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/cutlass_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/cutlass_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/date_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/date_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/dawn_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/dawn_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/dlfcn-win32_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/dlfcn-win32_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/dnnl_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/dnnl_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/emsdk_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/emsdk_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/flatbuffers_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/flatbuffers_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/glog_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/glog_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/googletest_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/googletest_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/gtest-ios-framework_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/gtest-ios-framework_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/json_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/json_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/libb64_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/libb64_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/libprotobuf-mutator_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/libprotobuf-mutator_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/mimalloc_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/mimalloc_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/mpi4py_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/mpi4py_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/msgpack-python_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/msgpack-python_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/neural-speed_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/neural-speed_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/onnx-tensorrt_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/onnx-tensorrt_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/onnx_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/onnx_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/openssl_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/openssl_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/posix pthread library_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/posix pthread library_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/protobuf_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/protobuf_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/pybind11_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/pybind11_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/rapidjson_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/rapidjson_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/re2_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/re2_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/react-native_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/react-native_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/sentencepiece_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/sentencepiece_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/tensorboardX_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/tensorboardX_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/tensorboard_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/tensorboard_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/transformers_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/transformers_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/ucx_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/ucx_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/wil_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/wil_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/xbyak_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/xbyak_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/NNE/NNERuntimeORT/Source/ThirdParty/Onnxruntime/zlib_vort.1.24.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/zlib_vort.1.24.1.license,https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime.DirectML/1.24.1
+Engine/Plugins/Runtime/Database/SQLiteCore/Source/SQLiteCore/SQLite_v3.47.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/SQLite_v3.47.1.license,https://www.sqlite.org/copyright.html
+Engine/Plugins/Runtime/GeometryProcessing/Source/GeometryAlgorithms/Private/ThirdParty/clipper/Clipper2.tps,Filename match,Engine/Source/ThirdParty/Licenses/Clipper2_LICENSE.txt,
+Engine/Plugins/Runtime/GeometryProcessing/Source/GeometryAlgorithms/Private/ThirdParty/fTetWild/fTetWild.tps,Filename match,Engine/Source/ThirdParty/Licenses/fTetWild_LICENSE.txt,
+Engine/Plugins/Runtime/GeometryProcessing/Source/GeometryAlgorithms/Private/ThirdParty/xatlas/Xatlas.tps,Review,,https://github.com/jpcy/xatlas/blob/master/LICENSE
+Engine/Shaders/Private/ACES/ACES_v1.3.tps,Filename match,Engine/Source/ThirdParty/Licenses/ACES_v1.3_LICENSE.txt,https://github.com/ampas/aces-dev/blob/v1.3/LICENSE.md
+Engine/Shaders/Private/ACES/Academy Color Encoding System Core Transforms_v2.0.tps,Filename match,Engine/Source/ThirdParty/Licenses/Academy Color Encoding System Core Transforms_v2.0.license,https://github.com/ampas/aces-core/blob/dev/LICENSE.md
+Engine/Shaders/Private/ColorMap.tps,Review,,https://creativecommons.org/share-your-work/public-domain/cc0/
+Engine/Shaders/Private/FXAAsource.tps,Review,,
+Engine/Shaders/Private/FastMathThirdParty.tps,Review,,https://github.com/michaldrobot/ShaderFastLibs/blob/master/LICENCE.txt
+Engine/Shaders/Private/MobileGGX.tps,Referenced file,Engine/Source/ThirdParty/Licenses/GGX_License.txt,https://www.apache.org/licenses/LICENSE-2.0
+Engine/Shaders/Private/ModelforSimofColorVisionDeficiency.tps,Review,,
+Engine/Shaders/Private/MotionBlur/MotionBlurApply.tps,Review,,
+Engine/Shaders/Private/PostProcessHMD.tps,Review,,
+Engine/Shaders/Private/PrintValue.tps,Review,,https://www.shadertoy.com/view/4sBSWW
+Engine/Shaders/Private/Random1.tps,Review,,
+Engine/Shaders/Private/Random2.tps,Review,,
+Engine/Shaders/Private/Random3.tps,Review,,
+Engine/Shaders/Private/Random4.tps,Review,,https://github.com/ashima/webgl-noise/blob/master/LICENSE
+Engine/Shaders/Private/SMAA/SubpixelMorphologicalAntialiasing.tps,Review,,https://github.com/iryoku/smaa/blob/master/LICENSE.txt
+Engine/Shaders/Private/Substrate/Glint/real-time_geometric_glint.tps,Review,,https://github.com/ASTex-ICube/aa_real_time_glint/blob/main/LICENSE
+Engine/Shaders/Private/TemporalAA.tps,Review,,
+Engine/Shaders/Private/bend_sss_gpu.tps,Review,,https://www.apache.org/licenses/LICENSE-2.0
+Engine/Shaders/Private/bend_sss_gpu_edit.tps,Review,,https://www.bendstudio.com/blog/inside-bend-screen-space-shadows/
+Engine/Shaders/Shared/ThirdParty/AMD/Agslib.tps,Review,,
+Engine/Shaders/Shared/ThirdParty/FastMinimumStorageRayTriangleIntersection.tps,Review,,
+Engine/Shaders/Shared/ThirdParty/Intel/IntelExtensionsFramework.tps,Review,,
+Engine/Shaders/Shared/ThirdParty/NVIDIA/NVAPI_v615 .tps,Review,,https://github.com/NVIDIA/nvapi/blob/main/License.txt
+Engine/Shaders/Shared/ThirdParty/WatertightRayTriangleIntersection.tps,Review,,https://creativecommons.org/licenses/by-nd/3.0/
+Engine/Source/Developer/MeshSimplifier/MeshSimplifier.tps,Review,,
+Engine/Source/Runtime/AudioCaptureImplementations/AudioCaptureRtAudio/Private/RtAudio.tps,Referenced file,Engine/Source/ThirdParty/Licenses/RtAudio_License.txt,https://www.music.mcgill.ca/~gary/rtaudio/license.html
+Engine/Source/Runtime/Core/Private/Compression/LZ4Lib.tps,Referenced file,Engine/Source/ThirdParty/Licenses/LZ4Lib_License.txt,https://github.com/lz4/lz4/blob/dev/lib/LICENSE
+Engine/Source/Runtime/Core/Private/HAL/LLM/LowLevelMemoryMap.tps,Review,,
+Engine/Source/Runtime/Core/Private/Hash/CityHash.tps,Referenced file,Engine/Source/ThirdParty/Licenses/CityHash_License.txt,https://github.com/google/cityhash/blob/master/COPYING
+Engine/Source/Runtime/Core/Private/MemPro/MemPro.tps,Review,,
+Engine/Source/Runtime/Core/Private/Misc/AES.tps,Review,,http://www.efgh.com/software/rijndael.htm
+Engine/Source/Runtime/Core/Private/Misc/Crc.tps,Review,,
+Engine/Source/Runtime/Core/Private/Misc/FNVHashAlgorithm.tps,Review,,http://trustee.ietf.org/trust-legal-provisions.html
+Engine/Source/Runtime/Core/Private/Misc/GuidGenerator.tps,Review,,https://tools.ietf.org/html/draft-leach-uuids-guids-00
+Engine/Source/Runtime/Core/Public/Algo/LevenshteinDistanceAlgorithm.tps,Review,,
+Engine/Source/Runtime/Core/Public/Async/Fundamental/WaitingQueue.tps,Review,,http://mozilla.org/MPL/2.0/
+Engine/Source/Runtime/Core/Public/Compression/LZ4Lib.tps,Referenced file,Engine/Source/ThirdParty/Licenses/LZ4Lib_License.txt,https://github.com/lz4/lz4/blob/dev/lib/LICENSE
+Engine/Source/Runtime/Core/Public/Experimental/Containers/FAAArrayQueue.tps,Review,,https://github.com/pramalhe/ConcurrencyFreaks/blob/master/CPP/queues/array/FAAArrayQueue.hpp
+Engine/Source/Runtime/Core/Public/Experimental/Containers/flat_hash_map.tps,Review,,https://github.com/skarupke/flat_hash_map/raw/master/flat_hash_map.hpp
+Engine/Source/Runtime/Core/Public/FramePro/FrameProLib.tps,Review,,http://www.puredevsoftware.com/framepro/License.htm
+Engine/Source/Runtime/Core/Public/GenericPlatform/Float-to-Half-Conversion.tps,Review,,https://creativecommons.org/publicdomain/zero/1.0/
+Engine/Source/Runtime/Core/Public/Hash/CityHash.tps,Referenced file,Engine/Source/ThirdParty/Licenses/CityHash_License.txt,https://github.com/google/cityhash/blob/master/COPYING
+Engine/Source/Runtime/Core/Public/Math/ApproximatingSine()CurvesSnippets.tps,Review,,http://forum.devmaster.net/tos
+Engine/Source/Runtime/Core/Public/Math/Float16.tps,Review,,https://gist.github.com/rygorous/2156668#file-gistfile1-cpp-L215-L221
+Engine/Source/Runtime/Core/Public/Math/UnrealMath.tps,Review,,http://www.gamasutra.com/features/19991018/Gomez_4.htm
+Engine/Source/Runtime/CoreUObject/Internal/UObject/CoreRedirects/pm4-bitap.c_V1.0.tps,Filename match,Engine/Source/ThirdParty/Licenses/pm4-bitap.c_V1.0.LICENSE,https://www.genivia.com/files/BSD-3.txt
+Engine/Source/Runtime/CoreUObject/Private/VerseVM/JavaScriptCore_verse.tps,Filename match,Engine/Source/ThirdParty/Licenses/JavaScriptCore_Verse.LICENSE,https://github.com/WebKit/webkit/blob/main/Source/JavaScriptCore/runtime/JSBigInt.cpp
+Engine/Source/Runtime/CoreUObject/Public/VerseVM/JavaScriptCore_verse.tps,Filename match,Engine/Source/ThirdParty/Licenses/JavaScriptCore_Verse.LICENSE,https://github.com/WebKit/webkit/blob/main/Source/JavaScriptCore/runtime/JSBigInt.cpp
+Engine/Source/Runtime/Engine/Classes/Kismet/KismetMathLibrary.tps,Review,,http://www.boost.org/doc/libs/1_49_0/LICENSE_1_0.txt
+Engine/Source/Runtime/Engine/Private/Animation/AnimPhysicsSolver.tps,Review,,
+Engine/Source/Runtime/Engine/Private/Components/ReflectionCaptureComponent.tps,Referenced file,Engine/Source/ThirdParty/Licenses/CUBEMAPGEN_License.txt,http://opensource.org/licenses/BSD-3-Clause
+Engine/Source/Runtime/Engine/Private/GPUSkinCache.tps,Review,,
+Engine/Source/Runtime/Engine/Private/KismetMathLibrary2.tps,Review,,http://www.geometrictools.com/Documentation/MinimumAreaRectangle.pdf
+Engine/Source/Runtime/Engine/Private/Rendering/SeparableSSS.tps,Referenced file,Engine/Source/ThirdParty/Licenses/SeparableSSS_License.txt,https://github.com/iryoku/separable-sss/blob/master/LICENSE.txt
+Engine/Source/Runtime/Engine/Private/ShaderCompiler/Distributed-shaders-compilation-FASTBuild.tps,Review,,
+Engine/Source/Runtime/Engine/Public/WeightedRandomSampler.tps,Review,,http://www.keithschwarz.com/darts-dice-coins/
+Engine/Source/Runtime/Experimental/Voronoi/Private/voro++/Voro++.tps,Review,,http://math.lbl.gov/voro++/download/
+Engine/Source/Runtime/GeometryCore/GTEngine.tps,Referenced file,Engine/Source/ThirdParty/Licenses/GTEngine_License.txt,https://www.geometrictools.com/License/Boost/LICENSE_1_0.txt
+Engine/Source/Runtime/GeometryCore/Predicates.tps,Review,,http://www.cs.cmu.edu/afs/cs/project/quake/public/code/predicates.c
+Engine/Source/Runtime/GeometryCore/geometry3Sharp.tps,Referenced file,Engine/Source/ThirdParty/Licenses/geometry3Sharp_License.txt,https://github.com/gradientspace/geometry3Sharp/blob/master/LICENSE
+Engine/Source/Runtime/GeometryCore/geometry3cpp.tps,Referenced file,Engine/Source/ThirdParty/Licenses/geometry3cpp_License.txt,https://github.com/gradientspace/geometry3cpp/blob/master/LICENSE
+Engine/Source/Runtime/InteractiveToolsFramework/Private/BaseGizmos/Geometry-Tools-Engine.tps,Review,,https://www.geometrictools.com/License/Boost/LICENSE_1_0.txt
+Engine/Source/Runtime/Navmesh/Recast.tps,Referenced file,Engine/Source/ThirdParty/Licenses/Recastv1.4.2_License.txt,https://github.com/recastnavigation/recastnavigation/blob/master/License.txt
+Engine/Source/Runtime/Navmesh/RecastDemo/Bin/DroidSans.tps,Review,,
+Engine/Source/Runtime/Renderer/Private/LeonhardGExampleSamplers.tps,Referenced file,Engine/Source/ThirdParty/Licenses/LeonhardGruenschlossExQMCSequences_License.txt,
+Engine/Source/Runtime/Renderer/Private/Shadows/bend_sss_cpu.tps,Review,,https://www.apache.org/licenses/LICENSE-2.0
+Engine/Source/Runtime/Renderer/Private/Shadows/bend_sss_cpu_edit.tps,Review,,https://www.bendstudio.com/blog/inside-bend-screen-space-shadows/
+Engine/Source/Runtime/Renderer/Private/Substrate/Glint/real-time_geometric_glint.tps,Review,,https://github.com/ASTex-ICube/aa_real_time_glint/blob/main/LICENSE
+Engine/Source/Runtime/Renderer/Private/ltc-sheen.tps,Filename match,Engine/Source/ThirdParty/Licenses/ltc-sheen.LICENSE,https://github.com/tizian/ltc-sheen/blob/master/LICENSE
+Engine/Source/Runtime/TraceLog/Private/Trace/LZ4/LZ4.tps,Referenced file,Engine/Source/ThirdParty/Licenses/LZ4_License.txt,https://github.com/lz4/lz4/blob/dev/lib/LICENSE
+Engine/Source/Runtime/XmlParser/FastXml.tps,Referenced file,Engine/Source/ThirdParty/Licenses/FastXML_License.txt,https://code.google.com/p/fastxml/
+Engine/Source/ThirdParty/AtomicQueue/AtomicQueue_vc4d2bba.tps,Review,,https://github.com/max0x7ba/atomic_queue/blob/master/LICENSE
+Engine/Source/ThirdParty/BLAKE3/Blake3.tps,Filename match,Engine/Source/ThirdParty/Licenses/Blake3_License.txt,https://github.com/BLAKE3-team/BLAKE3
+Engine/Source/ThirdParty/Eigen/Eigen-3.4.0.tps,Review,,https://eigen.tuxfamily.org/index.php?title=Main_Page
+Engine/Source/ThirdParty/Eigen/Eigen.tps,Filename match,Engine/Source/ThirdParty/Licenses/Eigen_License.txt,http://eigen.tuxfamily.org/index.php?title=Main_Page#License
+Engine/Source/ThirdParty/Eigen/Eigen_v3.4.0.tps,Filename match,Engine/Source/ThirdParty/Licenses/Eigen_v3.4.0.license,https://eigen.tuxfamily.org/index.php?title=Main_Page#License
+Engine/Source/ThirdParty/FreeType2/Freetype2.tps,Referenced file,Engine/Source/ThirdParty/Licenses/Freetype2.14.1_License.txt,http://git.savannah.gnu.org/cgit/freetype/freetype2.git/tree/docs/FTL.TXT
+Engine/Source/ThirdParty/GuidelinesSupportLibrary/GSL_Guidelines_Support_Library_v4.tps,Filename match,Engine/Source/ThirdParty/Licenses/GSL_Guidelines_Support_Library_v4.license,https://github.com/winsiderss/phnt/blob/master/LICENSE
+Engine/Source/ThirdParty/HarfBuzz/HarfBuzz.tps,Filename match,Engine/Source/ThirdParty/Licenses/HarfBuzz_License.txt,http://cgit.freedesktop.org/harfbuzz/tree/COPYING?id=9002c27b2f54bb5135db92045c0d770b47317577
+Engine/Source/ThirdParty/HarfBuzz/HarfBuzz_2-4-0.tps,Filename match,Engine/Source/ThirdParty/Licenses/HarfBuzz_2-4-0_License.txt,https://github.com/harfbuzz/harfbuzz/blob/master/COPYING
+Engine/Source/ThirdParty/HarfBuzz/Harfbuzz_v12.2.0.tps,Filename match,Engine/Source/ThirdParty/Licenses/Harfbuzz_v12.2.0.license,https://github.com/harfbuzz/uharfbuzz/blob/main/LICENSE
+Engine/Source/ThirdParty/ICU/ICU.tps,Referenced file,Engine/Source/ThirdParty/Licenses/ICU51.2_License.txt,http://www.unicode.org/copyright.html#License
+Engine/Source/ThirdParty/ICU/ICU_64-1.tps,Filename match,Engine/Source/ThirdParty/Licenses/ICU_64-1_License.txt,https://github.com/unicode-org/icu/blob/master/icu4c/LICENSE
+Engine/Source/ThirdParty/ICU/ICU_v78.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/ICU_v78.1.license,https://github.com/unicode-org/icu/tree/main?tab=License-1-ov-file#readme
+Engine/Source/ThirdParty/Imath/Imath.tps,Filename match,Engine/Source/ThirdParty/Licenses/Imath_LICENSE.txt,https://github.com/AcademySoftwareFoundation/Imath/blob/v3.2.2/LICENSE.md
+Engine/Source/ThirdParty/Intel/ExtensionsFramework/IntelExtensionsFramework.tps,Review,,
+Engine/Source/ThirdParty/Intel/ISPC/ISPC.tps,Referenced file,Engine/Source/ThirdParty/Licenses/ISPC_License.txt,https://github.com/ispc/ispc/blob/master/LICENSE.txt
+Engine/Source/ThirdParty/Intel/TBB/oneTBB.tps,Filename match,Engine/Source/ThirdParty/Licenses/oneTBB_LICENSE.txt,https://github.com/uxlfoundation/oneTBB/blob/v2022.3.0/LICENSE.txt
+Engine/Source/ThirdParty/LibTiff/libtiff.tps,Filename match,Engine/Source/ThirdParty/Licenses/LibTiff_License.txt,https://gitlab.com/libtiff/libtiff/-/blob/v4.2.0/COPYRIGHT
+Engine/Source/ThirdParty/MaterialX/MaterialX.tps,Filename match,Engine/Source/ThirdParty/Licenses/MaterialX_LICENSE.txt,https://github.com/AcademySoftwareFoundation/MaterialX/blob/v1.39.4/LICENSE
+Engine/Source/ThirdParty/MetalCPP/MetalCPP_vmetal-cpp_macOS15.2_iOS18.2.tps,Filename match,Engine/Source/ThirdParty/Licenses/MetalCPP_vmetal-cpp_macOS15.2_iOS18.2.license,https://developer.apple.com/metal/cpp/files/metal-cpp_macOS15.2_iOS18.2.zip
+Engine/Source/ThirdParty/MikkTSpace/ComputingTangentSpace.tps,Review,,
+Engine/Source/ThirdParty/MikkTSpace/MikkTSpace.tps,Filename match,Engine/Source/ThirdParty/Licenses/MikkTSpace_License.txt,https://github.com/tcoppex/ext-mikktspace/blob/master/mikktspace.h
+Engine/Source/ThirdParty/MsQuic/MsQuic.tps,Referenced file,Engine/Source/ThirdParty/Licenses/MsQuic_License.txt,
+Engine/Source/ThirdParty/NVIDIA/NVaftermath/NVIDIA Aftermath SDK_v2025.5.0.251114 (e2e87085-29ce-4eef-9a5c-7496689bcf5b).tps,Review,,https://developer.nvidia.com/nsight-aftermath
+Engine/Source/ThirdParty/Ogg/OggVorbis.tps,Referenced file,Engine/Source/ThirdParty/Licenses/OggVorbis1.2.0_License.txt,
+Engine/Source/ThirdParty/OpenAPV/OpenAPV_vv0.2.0.1.tps,Filename match,Engine/Source/ThirdParty/Licenses/OpenAPV_vv0.2.0.1.license,https://github.com/AcademySoftwareFoundation/openapv/blob/main/LICENSE
+Engine/Source/ThirdParty/OpenGL/OpenGL.tps,Referenced file,Engine/Source/ThirdParty/Licenses/OpenGL4.1_License.txt,
+Engine/Source/ThirdParty/OpenSSL/OpenSSL.tps,Referenced file,Engine/Source/ThirdParty/Licenses/OpenSSL_License.txt,https://www.openssl.org/source/license-openssl-ssleay.txt
+Engine/Source/ThirdParty/PLCrashReporter/PLCrashReporter_v1.12.0.tps,Filename match,Engine/Source/ThirdParty/Licenses/PLCrashReporter_v1.12.0.license,https://github.com/microsoft/plcrashreporter/blob/master/LICENSE
+Engine/Source/ThirdParty/RapidJSON/RapidJSON_v1.1.0.tps,Filename match,Engine/Source/ThirdParty/Licenses/RapidJSON_v1.1.0.LICENSE,https://github.com/Tencent/rapidjson/blob/master/license.txt
+Engine/Source/ThirdParty/SpeedTree/SpeedTreeSDK-v7.0/SpeedTree.tps,Review,,
+Engine/Source/ThirdParty/Steamworks/Steamworks.tps,Review,,http://store.steampowered.com/subscriber_agreement/
+Engine/Source/ThirdParty/Vorbis/VorbisQualityImprovements.tps,Referenced file,Engine/Source/ThirdParty/Licenses/VorbisQualityImprovements_License.txt,http://www.geocities.jp/aoyoume/aotuv/
+Engine/Source/ThirdParty/libOpus/LibOpus.tps,Review,,http://opus-codec.org/license/
+Engine/Source/ThirdParty/libOpus/opus-1.0.3/Opus.tps,Filename match,Engine/Source/ThirdParty/Licenses/Opus_License.txt,http://www.opus-codec.org/license/
+Engine/Source/ThirdParty/libPNG/LibPNG_v1.6.44.tps,Filename match,Engine/Source/ThirdParty/Licenses/libPNG_v1.6.44_License.txt,http://www.libpng.org/pub/png/src/libpng-LICENSE.txt
+Engine/Source/ThirdParty/libPNG/LibPNGv1.6.44.tps,Referenced file,Engine/Source/ThirdParty/Licenses/libPNG_v1.6.44_License.txt,http://www.libpng.org/pub/png/src/libpng-LICENSE.txt
+Engine/Source/ThirdParty/libPNG/libPNG_v1.6.44_Mac.tps,Filename match,Engine/Source/ThirdParty/Licenses/libPNG_v1.6.44_Mac.license,http://www.libpng.org/pub/png/src/libpng-LICENSE.txt
+Engine/Source/ThirdParty/libSampleRate/libsamplerate.tps,Referenced file,Engine/Source/ThirdParty/Licenses/Libsamplerate_License.txt,
+Engine/Source/ThirdParty/libWebSockets/libwebsockets.tps,Referenced file,Engine/Source/ThirdParty/Licenses/libwebsockets_notice.txt,https://github.com/warmcat/libwebsockets/blob/master/LICENSE
+Engine/Source/ThirdParty/libjpeg-turbo/libjpeg-turbo.tps,Filename match,Engine/Source/ThirdParty/Licenses/libjpeg-turbo_License.txt,https://github.com/libjpeg-turbo/libjpeg-turbo/blob/master/LICENSE.md
+Engine/Source/ThirdParty/libvpx/libvpx.tps,Review,,https://github.com/webmproject/libvpx/blob/master/LICENSE
+Engine/Source/ThirdParty/mimalloc/mimalloc_v2.0.0.tps,Review,,https://github.com/microsoft/mimalloc/blob/master/LICENSE
+Engine/Source/ThirdParty/mimalloc/mimalloc_v2.1.2.tps,Filename match,Engine/Source/ThirdParty/Licenses/mimalloc_v2.1.2.LICENSE,https://github.com/microsoft/mimalloc/blob/master/LICENSE
+Engine/Source/ThirdParty/mimalloc/mimalloc_v3.3.1.tps,Review,,https://github.com/microsoft/mimalloc/blob/main/LICENSE
+Engine/Source/ThirdParty/mimalloc/mimalloc_v3.3.2.tps,Review,,https://github.com/microsoft/mimalloc/blob/main/LICENSE
+Engine/Source/ThirdParty/nanoflann/nanoflann_v1.4.2.tps,Review,,https://github.com/jlblancoc/nanoflann/blob/master/COPYING
+Engine/Source/ThirdParty/nanoflann/nanoflann_v1.5.5.tps,Review,,https://github.com/jlblancoc/nanoflann?tab=License-1-ov-file#readme
+Engine/Source/ThirdParty/nanosvg/nanosvg.tps,Filename match,Engine/Source/ThirdParty/Licenses/nanosvg_License.txt,https://github.com/memononen/nanosvg/blob/master/LICENSE.txt
+Engine/Source/ThirdParty/nghttp2/nghttp2.tps,Filename match,Engine/Source/ThirdParty/Licenses/nghttp2_License.txt,https://github.com/nghttp2/nghttp2/blob/v1.47.0/COPYING
+Engine/Source/ThirdParty/nghttp2/nghttp2_v1.64.0.tps,Filename match,Engine/Source/ThirdParty/Licenses/nghttp2_v1.64.0.license,https://github.com/nghttp2/nghttp2/blob/v1.64.0/COPYING
+Engine/Source/ThirdParty/openexr/OpenEXR.tps,Filename match,Engine/Source/ThirdParty/Licenses/OpenEXR_License.txt,https://github.com/AcademySoftwareFoundation/openexr/blob/v3.4.3/LICENSE.md
+Engine/Source/ThirdParty/stb_image_resize/stb_image_resize2.h.tps,Review,,
+Engine/Source/ThirdParty/xxhash/xxHash.tps,Filename match,Engine/Source/ThirdParty/Licenses/xxHash_License.txt,https://github.com/Cyan4973/xxHash/blob/dev/LICENSE
+Engine/Source/ThirdParty/zlib/zlib.tps,Referenced file,Engine/Source/ThirdParty/Licenses/Zlib_License.txt,http://www.zlib.net/zlib_license.html
+Rylra/Content/UI/Foundation/Fonts/NotoSans/Noto.tps,Filename match,Engine/Source/ThirdParty/Licenses/Noto_License.txt,https://github.com/googlefonts/noto-fonts/blob/master/LICENSE
+Rylra/Content/UI/Foundation/Fonts/NotoSans/NotoColorEmoji.tps,Review,,https://github.com/googlefonts/noto-emoji/blob/main/LICENSE
+Rylra/Content/UI/Foundation/Fonts/Orbitron/Raw/Orbitron.tps,Referenced file,Rylra/Content/Legal/ThirdParty/Licenses/Orbitron_LICENSE.txt,https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL

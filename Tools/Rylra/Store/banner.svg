@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="560" viewBox="0 0 1920 560">
+  <title>Rylra · Salt Reach</title>
+  <defs>
+    <linearGradient id="shadow">
+      <stop stop-color="#11262b"/><stop offset=".55" stop-color="#11262b"/>
+      <stop offset=".62" stop-color="#11262b" stop-opacity=".65"/><stop offset=".69" stop-color="#11262b" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".49" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+    <pattern id="survey" width="82" height="82" patternUnits="userSpaceOnUse">
+      <path d="M0 6V0H6M76 0H82V6M0 76V82H6M76 82H82V76" stroke="#d7e5c2" fill="none" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="560" fill="#11262b"/>
+  <use xlink:href="cover.svg#intake" transform="translate(1038 -140) scale(.70)"/>
+  <rect width="1920" height="560" fill="url(#shadow)"/>
+  <rect x="0" y="0" width="1070" height="560" opacity=".16" fill="url(#survey)"/>
+  <g fill="#ffb15e" transform="translate(19 60)">
+    <path d="M84 67h23L90 108H67zm34 0h23l-17 41h-23zm34 0h23l-17 41h-23z"/>
+    <text x="200" y="108" font-family="Helvetica Neue" font-weight="bold" font-size="56" letter-spacing="16">RYLRA</text>
+    <path d="M482 87h567v3H482Z" opacity=".65"/>
+  </g>
+  <text x="77" y="397" font-size="211" font-family="Impact" letter-spacing="4" fill="#fff0d1">SALT REACH</text>
+  <path d="M0 0H1920V560H0Z" filter="url(#paper)" opacity=".1"/>
+</svg>

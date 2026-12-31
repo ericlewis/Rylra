@@ -1,0 +1,497 @@
+{
+  "source": "Poly Haven",
+  "license": "CC0",
+  "license_url": "https://polyhaven.com/license",
+  "api_terms_url": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+  "resolution": "4k",
+  "assets": [
+    {
+      "id": "coast_sand_rocks_02",
+      "type": "texture",
+      "name": "Coast Sand Rocks 02",
+      "description": "Free 8K texture of weathered coastal sand-rock: rough, uneven rock faces with scattered stones, brown sandy soil and patchy green moss coverage.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/coast_sand_rocks_02",
+      "api_files": "https://api.polyhaven.com/files/coast_sand_rocks_02",
+      "authors": {
+        "Rob Tuytel": "All"
+      }
+    },
+    {
+      "id": "wood_planks_dirt",
+      "type": "texture",
+      "name": "Wood Planks Dirt",
+      "description": "Free 8K wood planks texture: even, weathered boards with worn paint patches, dirt streaks, visible grain and subtle surface roughness.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/wood_planks_dirt",
+      "api_files": "https://api.polyhaven.com/files/wood_planks_dirt",
+      "authors": {
+        "Rob Tuytel": "All"
+      }
+    },
+    {
+      "id": "rusty_metal_02",
+      "type": "texture",
+      "name": "Rusty Metal 02",
+      "description": "Free 8K texture of weathered painted metal with orange-brown rust speckles, flaking paint, subtle pitting and a rough, slightly matte finish.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/rusty_metal_02",
+      "api_files": "https://api.polyhaven.com/files/rusty_metal_02",
+      "authors": {
+        "Rob Tuytel": "All"
+      }
+    },
+    {
+      "id": "wooden_crate_02",
+      "type": "model",
+      "name": "Wooden Crate 02",
+      "description": "Free 8K model of a vintage wooden crate with worn planks, dovetail joins, brass corner plates and rope handles - ideal for maritime, colonial or farmhouse props.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/wooden_crate_02",
+      "api_files": "https://api.polyhaven.com/files/wooden_crate_02",
+      "authors": {
+        "James Ray Cock": "modeling",
+        "Jurita Burger": "graphic design"
+      },
+      "polycount": 5176
+    },
+    {
+      "id": "ocean_buoy",
+      "type": "model",
+      "name": "Ocean Buoy",
+      "description": "Free 8K model of a weathered red ocean buoy with cage light, bell, and ring guard. Rust, chipped paint, and mossy marine growth on the hull and base.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/ocean_buoy",
+      "api_files": "https://api.polyhaven.com/files/ocean_buoy",
+      "authors": {
+        "Mateusz Sadek": "All"
+      },
+      "polycount": 12240
+    },
+    {
+      "id": "modular_wooden_pier",
+      "type": "model",
+      "name": "Modular Wooden Pier",
+      "description": "Free 8K model of a modular, weathered wooden pier: uneven planks, mossy pilings, tied ropes and scaffolded supports conveying a worn maritime character.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/modular_wooden_pier",
+      "api_files": "https://api.polyhaven.com/files/modular_wooden_pier",
+      "authors": {
+        "Rico Cilliers": "All"
+      },
+      "polycount": 84780
+    },
+    {
+      "id": "Barrel_01",
+      "type": "model",
+      "name": "Barrel_01",
+      "description": "Free worn red metal oil drum with explosive hazard marking - realistic, scratched, rusty industrial barrel ideal for games, VFX, and environment scenes.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/Barrel_01",
+      "api_files": "https://api.polyhaven.com/files/Barrel_01",
+      "authors": {
+        "Jorge Camacho": "All"
+      },
+      "polycount": 2682
+    },
+    {
+      "id": "concrete_road_barrier_02",
+      "type": "model",
+      "name": "Concrete Road Barrier 02",
+      "description": "Free 8K model of a weathered concrete road barrier with chipped edges, exposed rebar, rusted lifting hooks and a rough, gritty surface texture.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/concrete_road_barrier_02",
+      "api_files": "https://api.polyhaven.com/files/concrete_road_barrier_02",
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "polycount": 42578
+    },
+    {
+      "id": "rock_07",
+      "type": "model",
+      "name": "Rock 07",
+      "description": "Free 8K model: weathered boulder with rugged erosion-worn surfaces and rich earth tones, perfect for realistic landscapes and trail or geological scenes.",
+      "max_resolution": [
+        8192,
+        8192
+      ],
+      "page": "https://polyhaven.com/a/rock_07",
+      "api_files": "https://api.polyhaven.com/files/rock_07",
+      "authors": {
+        "Jenelle van Heerden": "All"
+      },
+      "polycount": 27830
+    }
+  ],
+  "files": [
+    {
+      "asset": "coast_sand_rocks_02",
+      "role": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/coast_sand_rocks_02/coast_sand_rocks_02_diff_4k.jpg",
+      "md5": "0e6d68d81c80e269a56cb429919a7bb8",
+      "size": 8089445,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/coast_sand_rocks_02/coast_sand_rocks_02_diff_4k.jpg"
+    },
+    {
+      "asset": "coast_sand_rocks_02",
+      "role": "nor_dx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_rocks_02/coast_sand_rocks_02_nor_dx_4k.png",
+      "md5": "a96e17a671b0737a252768f6fe71342e",
+      "size": 34423349,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/coast_sand_rocks_02/coast_sand_rocks_02_nor_dx_4k.png"
+    },
+    {
+      "asset": "coast_sand_rocks_02",
+      "role": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/coast_sand_rocks_02/coast_sand_rocks_02_arm_4k.jpg",
+      "md5": "fb195b2abb2ebff359be9ce4c68655ee",
+      "size": 11676519,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/coast_sand_rocks_02/coast_sand_rocks_02_arm_4k.jpg"
+    },
+    {
+      "asset": "wood_planks_dirt",
+      "role": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_planks_dirt/wood_planks_dirt_diff_4k.jpg",
+      "md5": "f25f73cb3185e50bd4dbb556a7d22793",
+      "size": 14364491,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/wood_planks_dirt/wood_planks_dirt_diff_4k.jpg"
+    },
+    {
+      "asset": "wood_planks_dirt",
+      "role": "nor_dx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/wood_planks_dirt/wood_planks_dirt_nor_dx_4k.png",
+      "md5": "8f85833244650848a2280da9ec446689",
+      "size": 16555698,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/wood_planks_dirt/wood_planks_dirt_nor_dx_4k.png"
+    },
+    {
+      "asset": "wood_planks_dirt",
+      "role": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_planks_dirt/wood_planks_dirt_arm_4k.jpg",
+      "md5": "1bc8f48a7a461d966414829a48602cd2",
+      "size": 9603044,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/wood_planks_dirt/wood_planks_dirt_arm_4k.jpg"
+    },
+    {
+      "asset": "rusty_metal_02",
+      "role": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rusty_metal_02/rusty_metal_02_diff_4k.jpg",
+      "md5": "6a91641fad92a869d9c262837169f84a",
+      "size": 6794718,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/rusty_metal_02/rusty_metal_02_diff_4k.jpg"
+    },
+    {
+      "asset": "rusty_metal_02",
+      "role": "nor_dx",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rusty_metal_02/rusty_metal_02_nor_dx_4k.png",
+      "md5": "c1875e103eb897c09bc2d09b36b91b84",
+      "size": 11242230,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/rusty_metal_02/rusty_metal_02_nor_dx_4k.png"
+    },
+    {
+      "asset": "rusty_metal_02",
+      "role": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rusty_metal_02/rusty_metal_02_arm_4k.jpg",
+      "md5": "f6dd623552e2ca66bd1618b86644b1a5",
+      "size": 3648302,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/textures/rusty_metal_02/rusty_metal_02_arm_4k.jpg"
+    },
+    {
+      "asset": "wooden_crate_02",
+      "role": "gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_crate_02/wooden_crate_02_4k.gltf",
+      "md5": "4f021893bf3ceb959d2fc520115c9c78",
+      "size": 4150,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/wooden_crate_02/wooden_crate_02_4k.gltf"
+    },
+    {
+      "asset": "wooden_crate_02",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_crate_02/wooden_crate_02_nor_gl_4k.jpg",
+      "md5": "fa42d514a6fbed8d617c4dd0a4931bc0",
+      "size": 9794191,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/wooden_crate_02/textures/wooden_crate_02_nor_gl_4k.jpg"
+    },
+    {
+      "asset": "wooden_crate_02",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_crate_02/wooden_crate_02_arm_4k.jpg",
+      "md5": "424382e22a0d52c4d0e3c7f26b37d1c0",
+      "size": 10767523,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/wooden_crate_02/textures/wooden_crate_02_arm_4k.jpg"
+    },
+    {
+      "asset": "wooden_crate_02",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_02/wooden_crate_02.bin",
+      "md5": "08d98507231cdeda1070d1a2d0646254",
+      "size": 150064,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/wooden_crate_02/wooden_crate_02.bin"
+    },
+    {
+      "asset": "wooden_crate_02",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_crate_02/wooden_crate_02_diff_4k.jpg",
+      "md5": "015af01085c0a8384162f6b84e220d0b",
+      "size": 10545103,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/wooden_crate_02/textures/wooden_crate_02_diff_4k.jpg"
+    },
+    {
+      "asset": "ocean_buoy",
+      "role": "gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/ocean_buoy/ocean_buoy_4k.gltf",
+      "md5": "05372b3bd5873fc69ef67bd03568bdfd",
+      "size": 3228,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/ocean_buoy/ocean_buoy_4k.gltf"
+    },
+    {
+      "asset": "ocean_buoy",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/ocean_buoy/ocean_buoy_emission_4k.jpg",
+      "md5": "fd8b5eaaeb9e1f95602e3e0e81715316",
+      "size": 410541,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/ocean_buoy/textures/ocean_buoy_emission_4k.jpg"
+    },
+    {
+      "asset": "ocean_buoy",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/ocean_buoy/ocean_buoy_nor_gl_4k.jpg",
+      "md5": "136a14047d6b333134c2a2dc91d160c8",
+      "size": 12194231,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/ocean_buoy/textures/ocean_buoy_nor_gl_4k.jpg"
+    },
+    {
+      "asset": "ocean_buoy",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/ocean_buoy/ocean_buoy_diff_4k.jpg",
+      "md5": "77d8bcc52cdbfc8a3b4f682b02514962",
+      "size": 13007157,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/ocean_buoy/textures/ocean_buoy_diff_4k.jpg"
+    },
+    {
+      "asset": "ocean_buoy",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/ocean_buoy/ocean_buoy_arm_4k.jpg",
+      "md5": "1dd13327685cebf4f6f260a6a0482a60",
+      "size": 14054090,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/ocean_buoy/textures/ocean_buoy_arm_4k.jpg"
+    },
+    {
+      "asset": "ocean_buoy",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/ocean_buoy/ocean_buoy.bin",
+      "md5": "fefe553dc26d2657aaea8d5b8455a137",
+      "size": 426240,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/ocean_buoy/ocean_buoy.bin"
+    },
+    {
+      "asset": "modular_wooden_pier",
+      "role": "gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_wooden_pier/modular_wooden_pier_4k.gltf",
+      "md5": "3e4e2fdea9c8123d3871333d4c7dd273",
+      "size": 21127,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/modular_wooden_pier/modular_wooden_pier_4k.gltf"
+    },
+    {
+      "asset": "modular_wooden_pier",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_wooden_pier/modular_wooden_pier_planks_arm_4k.jpg",
+      "md5": "76daf217370cd47066875dc630d35c31",
+      "size": 9335836,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/modular_wooden_pier/textures/modular_wooden_pier_planks_arm_4k.jpg"
+    },
+    {
+      "asset": "modular_wooden_pier",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_wooden_pier/modular_wooden_pier.bin",
+      "md5": "dbdbeca4676a3012a64b4daa75d1f97c",
+      "size": 2651092,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/modular_wooden_pier/modular_wooden_pier.bin"
+    },
+    {
+      "asset": "modular_wooden_pier",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_wooden_pier/modular_wooden_pier_poles_arm_4k.jpg",
+      "md5": "6ea53dec78aa9fe7be6c207999b88bd1",
+      "size": 12020755,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/modular_wooden_pier/textures/modular_wooden_pier_poles_arm_4k.jpg"
+    },
+    {
+      "asset": "modular_wooden_pier",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_wooden_pier/modular_wooden_pier_poles_diff_4k.jpg",
+      "md5": "78b5789bd1f211175abf60e479ca8b4c",
+      "size": 12707436,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/modular_wooden_pier/textures/modular_wooden_pier_poles_diff_4k.jpg"
+    },
+    {
+      "asset": "modular_wooden_pier",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_wooden_pier/modular_wooden_pier_planks_diff_4k.jpg",
+      "md5": "c0d7a333dbf9497f718feb9cd874069a",
+      "size": 10149154,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/modular_wooden_pier/textures/modular_wooden_pier_planks_diff_4k.jpg"
+    },
+    {
+      "asset": "modular_wooden_pier",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_wooden_pier/modular_wooden_pier_poles_nor_gl_4k.jpg",
+      "md5": "0e46f4cb892719a766e1aad4ee05c317",
+      "size": 15437993,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/modular_wooden_pier/textures/modular_wooden_pier_poles_nor_gl_4k.jpg"
+    },
+    {
+      "asset": "modular_wooden_pier",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_wooden_pier/modular_wooden_pier_planks_nor_gl_4k.jpg",
+      "md5": "4955f10937c1a85ceb78e53f61327299",
+      "size": 15336209,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/modular_wooden_pier/textures/modular_wooden_pier_planks_nor_gl_4k.jpg"
+    },
+    {
+      "asset": "Barrel_01",
+      "role": "gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Barrel_01/Barrel_01_4k.gltf",
+      "md5": "aabc40b134d8b11f11424fafea96b413",
+      "size": 2711,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/Barrel_01/Barrel_01_4k.gltf"
+    },
+    {
+      "asset": "Barrel_01",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/Barrel_01/Barrel_01.bin",
+      "md5": "e9f1036a183a1747aea6d40c556d7410",
+      "size": 81756,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/Barrel_01/Barrel_01.bin"
+    },
+    {
+      "asset": "Barrel_01",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/Barrel_01/Barrel_01_explosive_arm_4k.jpg",
+      "md5": "a29077af83cdfe6c6bbea81465a3c0bc",
+      "size": 2602892,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/Barrel_01/textures/Barrel_01_explosive_arm_4k.jpg"
+    },
+    {
+      "asset": "Barrel_01",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/Barrel_01/Barrel_01_explosive_nor_gl_4k.jpg",
+      "md5": "8611f85e3da2d79ed21c6cb840e8448f",
+      "size": 3622949,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/Barrel_01/textures/Barrel_01_explosive_nor_gl_4k.jpg"
+    },
+    {
+      "asset": "Barrel_01",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/Barrel_01/Barrel_01_explosive_diff_4k.jpg",
+      "md5": "1dee09fa6b66ac94eecddf6f82ecdfde",
+      "size": 2011055,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/Barrel_01/textures/Barrel_01_explosive_diff_4k.jpg"
+    },
+    {
+      "asset": "concrete_road_barrier_02",
+      "role": "gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/concrete_road_barrier_02/concrete_road_barrier_02_4k.gltf",
+      "md5": "327879845dc30f5e00bad7c117ef368a",
+      "size": 2910,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/concrete_road_barrier_02/concrete_road_barrier_02_4k.gltf"
+    },
+    {
+      "asset": "concrete_road_barrier_02",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/concrete_road_barrier_02/concrete_road_barrier_02.bin",
+      "md5": "205f6effdf30936bd1db4ea7d56e179c",
+      "size": 542900,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/concrete_road_barrier_02/concrete_road_barrier_02.bin"
+    },
+    {
+      "asset": "concrete_road_barrier_02",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/concrete_road_barrier_02/concrete_road_barrier_02_diff_4k.jpg",
+      "md5": "c279a133bec210f4387eeccbb2219d6a",
+      "size": 11720016,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/concrete_road_barrier_02/textures/concrete_road_barrier_02_diff_4k.jpg"
+    },
+    {
+      "asset": "concrete_road_barrier_02",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/concrete_road_barrier_02/concrete_road_barrier_02_nor_gl_4k.jpg",
+      "md5": "032cb86d2542d03c0b0ee7b4a820b6ee",
+      "size": 12493839,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/concrete_road_barrier_02/textures/concrete_road_barrier_02_nor_gl_4k.jpg"
+    },
+    {
+      "asset": "concrete_road_barrier_02",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/concrete_road_barrier_02/concrete_road_barrier_02_arm_4k.jpg",
+      "md5": "49637c7f185b3725aae3a42624cbaa71",
+      "size": 10637245,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/concrete_road_barrier_02/textures/concrete_road_barrier_02_arm_4k.jpg"
+    },
+    {
+      "asset": "rock_07",
+      "role": "gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rock_07/rock_07_4k.gltf",
+      "md5": "00c41fa453f9644021f5ec4ddf19742e",
+      "size": 2979,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/rock_07/rock_07_4k.gltf"
+    },
+    {
+      "asset": "rock_07",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_07/rock_07.bin",
+      "md5": "817b2cfd1626cb06f18a825f87f58ec3",
+      "size": 468936,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/rock_07/rock_07.bin"
+    },
+    {
+      "asset": "rock_07",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_arm_4k.jpg",
+      "md5": "2674759c048370ae200e9573f2dbd426",
+      "size": 2308060,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/rock_07/textures/rock_07_arm_4k.jpg"
+    },
+    {
+      "asset": "rock_07",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_nor_gl_4k.jpg",
+      "md5": "70835832d757ed97293565f573bf68b3",
+      "size": 9934279,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/rock_07/textures/rock_07_nor_gl_4k.jpg"
+    },
+    {
+      "asset": "rock_07",
+      "role": "gltf_dependency",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_diff_4k.jpg",
+      "md5": "f6ee75f0540e35919406483601b259aa",
+      "size": 7671132,
+      "path": "SourceAssets/CoastalTradeZone/PolyHaven/models/rock_07/textures/rock_07_diff_4k.jpg"
+    }
+  ]
+}

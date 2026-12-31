@@ -1,0 +1,29 @@
+RYLRA  ·  SALT REACH
+Playtest terms   /   0.1.0
+
+By using this playtest you agree to these terms. If you do not agree,
+do not run the game.
+
+The publisher grants you permission to install and play this build
+for personal use and to host private games for friends. You can share
+the itch.io page so others can get their own copy.
+
+The game incorporates Unreal Engine and third-party content. You may
+use that technology and content only as incorporated in the compiled
+game and only to the extent needed to play it. This permission does not
+allow you to extract, resell, redistribute or reuse those components
+in a separate product. Third-party components provided under separate
+licenses remain subject to those licenses. See the Notices folder.
+
+This is pre-release software. Features and save compatibility can change.
+Keep backups of worlds you care about. The publisher and its licensors,
+including Epic Games, provide this build as is. To the extent permitted
+by law, they expressly disclaim all representations, warranties, conditions
+and liabilities relating to the game, Unreal Engine, the licensed technology
+and the licensed content incorporated in the game. This includes implied
+warranties of merchantability, fitness for a particular purpose and
+non-infringement. These terms do not limit rights that cannot lawfully
+be excluded under applicable law.
+
+Only play with people you trust. The host saves progress on their Mac.
+Read Privacy.txt for the network and storage details.

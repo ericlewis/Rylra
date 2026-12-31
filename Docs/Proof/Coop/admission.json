@@ -1,0 +1,22 @@
+{
+  "method": "Count distinct player states registered on the first guest while a second process presents a copy of that guest\u2019s synthetic return key. Two more players then join with independent keys.",
+  "previous": {
+    "visible_to_first_visitor": {
+      "before_duplicate": 2,
+      "through_duplicate_refusal": 3,
+      "entire_test": 5
+    },
+    "actor_remapping_warnings": 1,
+    "returned_to_solo_with_reason": true
+  },
+  "revised": {
+    "visible_to_first_visitor": {
+      "before_duplicate": 2,
+      "through_duplicate_refusal": 2,
+      "entire_test": 4
+    },
+    "actor_remapping_warnings": 0,
+    "returned_to_solo_with_reason": true
+  },
+  "revised_development_uuid": "21CC16AA-95B9-39A5-B41A-56F965318984"
+}

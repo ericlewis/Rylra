@@ -1,0 +1,50 @@
+{
+  "version": "0.1.0",
+  "configuration": "Shipping",
+  "arch": "arm64",
+  "minimum_os_from_bundle": "14.00",
+  "bundle_id": "local.rylra.saltreach",
+  "build": "61469031.0.35",
+  "uuid": "A9F1ADD0-8060-34D6-BCB8-3811ECB1A317",
+  "entitlements": {
+    "com.apple.security.app-sandbox": true,
+    "com.apple.security.network.client": true,
+    "com.apple.security.network.server": true
+  },
+  "bytes": 8022029116,
+  "files": 46,
+  "packed_content": [
+    "global.ucas",
+    "global.utoc",
+    "pakchunk0-Mac.pak",
+    "pakchunk0-Mac.ucas",
+    "pakchunk0-Mac.utoc",
+    "pakchunk0optional-Mac.pak",
+    "pakchunk0optional-Mac.ucas",
+    "pakchunk0optional-Mac.utoc",
+    "pakchunk1-Mac.pak",
+    "pakchunk1-Mac.ucas",
+    "pakchunk1-Mac.utoc",
+    "pakchunk2-Mac.pak",
+    "pakchunk2-Mac.ucas",
+    "pakchunk2-Mac.utoc"
+  ],
+  "native_libraries": [
+    "MacOS/libsteam_api.dylib",
+    "UE/Engine/Binaries/ThirdParty/Apple/MetalShaderConverter/Mac/libmetalirconverter.dylib",
+    "UE/Engine/Binaries/ThirdParty/Ogg/Mac/libogg.dylib",
+    "UE/Engine/Binaries/ThirdParty/Vorbis/Mac/libvorbis.dylib",
+    "UE/Engine/Plugins/NNE/NNERuntimeORT/Binaries/ThirdParty/Onnxruntime/Mac/libonnxruntime.1.24.dylib",
+    "UE/Engine/Plugins/NNE/NNERuntimeORT/Binaries/ThirdParty/Onnxruntime/Mac/libonnxruntime.dylib",
+    "UE/Rylra/Binaries/Mac/libsteam_api.dylib",
+    "UE/Rylra/Binaries/Mac/libtbb.12.17.dylib",
+    "UE/Rylra/Binaries/Mac/libtbb.12.dylib",
+    "UE/Rylra/Binaries/Mac/libtbb.dylib",
+    "UE/Rylra/Binaries/Mac/libtbbmalloc.2.17.dylib",
+    "UE/Rylra/Binaries/Mac/libtbbmalloc.2.dylib",
+    "UE/Rylra/Binaries/Mac/libtbbmalloc.dylib"
+  ],
+  "signature": "ad hoc, local review only",
+  "notarized": false,
+  "published": false
+}

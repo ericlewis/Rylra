@@ -1,0 +1,43 @@
+{
+  "scenario": "Loopback listen host loaded the disposable camp after respawn at Intake 03. A separate game process joined.",
+  "generation": 36,
+  "host_save_sha256": "f289c09cfabb04c38d4eb55c6b23f3aeff1ae97736947ea4bfcdb0547fd0aea4",
+  "prior": {
+    "spawn_collisions": 184,
+    "guest_connected_after_host_movement": true
+  },
+  "revised": {
+    "spawn_collisions": 0,
+    "guest_connected_with_stationary_host": true,
+    "saves": [
+      {
+        "host_cm": [
+          -3700.0,
+          -2200.0,
+          95.05
+        ],
+        "new_guest_cm": [
+          -3733.74,
+          -2053.84,
+          95.05
+        ],
+        "separation_cm": 150.0,
+        "sha256": "bd298254a72e8b0a6e6ee4b28f1d314e4197f9d6c51b134393d737d6ee72bd45"
+      },
+      {
+        "host_cm": [
+          -3700.0,
+          -2200.0,
+          95.05
+        ],
+        "new_guest_cm": [
+          -3733.74,
+          -2053.84,
+          95.05
+        ],
+        "separation_cm": 150.0,
+        "sha256": "cefd26f832f1aa551b52b72dedec025670f50508d4aacdad53976e0c0a60b986"
+      }
+    ]
+  }
+}

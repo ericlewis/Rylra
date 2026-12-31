@@ -1,0 +1,120 @@
+{
+  "license": "Original generated project art; no third-party source assets",
+  "coordinate_space": "SK_Rifle bone-local cm, +X forward; glTF inverse UE ConvertVec3(x,z,y), scale 0.01",
+  "modules": [
+    {
+      "name": "SM_OutlandsOptic",
+      "triangles": 608,
+      "bounds_cm": [
+        [
+          -4.0,
+          -2.3,
+          -0.1
+        ],
+        [
+          4.0,
+          2.65,
+          5.05
+        ]
+      ],
+      "materials": [
+        "OD_EdgeMetal",
+        "OD_Anodized",
+        "OD_OpticGlass",
+        "OD_Recess",
+        "OD_Witness"
+      ]
+    },
+    {
+      "name": "SM_OutlandsMuzzle",
+      "triangles": 1792,
+      "bounds_cm": [
+        [
+          -0.7,
+          -1.62,
+          -1.62
+        ],
+        [
+          5.3,
+          1.62,
+          1.62
+        ]
+      ],
+      "materials": [
+        "OD_Anodized",
+        "OD_Recess",
+        "OD_EdgeMetal",
+        "OD_Witness"
+      ]
+    },
+    {
+      "name": "SM_OutlandsMagazine",
+      "triangles": 768,
+      "bounds_cm": [
+        [
+          -2.8,
+          -1.85,
+          -15.9
+        ],
+        [
+          4.1,
+          1.895,
+          1.2
+        ]
+      ],
+      "materials": [
+        "OD_Anodized",
+        "OD_Polymer",
+        "OD_EdgeMetal",
+        "OD_Recess",
+        "OD_Rubber",
+        "OD_Witness"
+      ]
+    },
+    {
+      "name": "SM_OutlandsStock",
+      "triangles": 640,
+      "bounds_cm": [
+        [
+          -27.0,
+          -1.7,
+          -4.2
+        ],
+        [
+          -8,
+          1.7,
+          6.95
+        ]
+      ],
+      "materials": [
+        "OD_EdgeMetal",
+        "OD_Anodized",
+        "OD_Polymer",
+        "OD_Rubber",
+        "OD_Recess"
+      ]
+    },
+    {
+      "name": "SM_OutlandsBarrel",
+      "triangles": 2240,
+      "bounds_cm": [
+        [
+          0,
+          -1.7,
+          -1.7
+        ],
+        [
+          20.6,
+          1.7,
+          1.7
+        ]
+      ],
+      "materials": [
+        "OD_Anodized",
+        "OD_EdgeMetal",
+        "OD_Recess",
+        "OD_Witness"
+      ]
+    }
+  ]
+}

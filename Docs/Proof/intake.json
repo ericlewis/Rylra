@@ -1,0 +1,93 @@
+{
+  "name": "Rylra_Automation_Render_54D087287B8145F8B29A49F4A0292E3E",
+  "seconds": 20.0,
+  "frames": 655,
+  "frame_ms": {
+    "avg": 30.543,
+    "p50": 30.093,
+    "p95": 39.46,
+    "p99": 46.207,
+    "max": 199.482
+  },
+  "game_ms": {
+    "avg": 4.577,
+    "p50": 4.175,
+    "p95": 6.868,
+    "p99": 10.136,
+    "max": 18.005
+  },
+  "render_ms": {
+    "avg": 30.182,
+    "p50": 29.424,
+    "p95": 37.975,
+    "p99": 45.291,
+    "max": 192.769
+  },
+  "gpu_ms": {
+    "avg": 25.804,
+    "p50": 25.139,
+    "p95": 31.437,
+    "p99": 34.304,
+    "max": 38.229
+  },
+  "context": {
+    "name": "Rylra_Automation_Render_54D087287B8145F8B29A49F4A0292E3E",
+    "back_buffer": [
+      1920,
+      1080
+    ],
+    "rhi": "Metal",
+    "feature_level": "SM6",
+    "scalability": {
+      "resolution": 0,
+      "view_distance": 3,
+      "anti_aliasing": 3,
+      "shadow": 3,
+      "gi": 3,
+      "reflection": 3,
+      "post_process": 3,
+      "texture": 3,
+      "effects": 3,
+      "foliage": 3,
+      "shading": 3
+    },
+    "cvars": {
+      "r.VSync": "0",
+      "t.MaxFPS": "0",
+      "r.AntiAliasingMethod": "4",
+      "r.ScreenPercentage": "0"
+    },
+    "camera": {
+      "location": [
+        -3991.5,
+        -2205.7,
+        172.6
+      ],
+      "rotation": [
+        -1.5,
+        13.0,
+        0.0
+      ]
+    },
+    "map": "L_MeadowReach",
+    "game_mode": "OutlandsGameMode",
+    "build": "5.9.0-61469031+++UE5+Release-5.9 Development",
+    "renderer_queries": {
+      "r.DynamicGlobalIlluminationMethod": "1",
+      "r.Lumen.DiffuseIndirect.Allow": "1",
+      "r.ReflectionMethod": "1",
+      "r.Lumen.Reflections.Allow": "1",
+      "r.Lumen.HardwareRayTracing": "1",
+      "r.RayTracing": "1",
+      "r.Nanite": "1",
+      "r.Shadow.Virtual.Enable": "1",
+      "r.AntiAliasingMethod": "4",
+      "r.Streaming.PoolSize": "12288"
+    },
+    "renderer_reports_ray_tracing": true,
+    "renderer_reports_ray_tracing_shaders": true
+  },
+  "hardware": "macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+  "average_fps": 32.75,
+  "condition": "intake"
+}

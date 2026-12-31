@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Meadow Reach · First day</title>
+  <link rel="icon" href="../../Tools/Rylra/meadow.svg">
+  <style>
+    :root { --ink:#f7f2e8; --muted:#cfcabe; --dim:#a7a39a; --line:#48483f; --orange:#ffa465; --blue:#9accec; --base:#222524; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#151715; color:var(--ink); font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { width:min(1460px,94%); margin:auto; padding:18px 0 28px; }
+    header,.row,nav button { display:flex; align-items:center; }
+    header,.row { justify-content:space-between; gap:16px; }
+    h1,h2,p,dl,dt,dd { margin:0; }
+    .brand { display:flex; gap:11px; align-items:center; }
+    .brand img { width:54px; margin:-4px; }
+    h1 { font-size:clamp(23px,2.1vw,34px); line-height:1.2; letter-spacing:-.035em; }
+    small,.micro,time,.counter,.number { font:500 12px/1.25 ui-monospace,"SF Mono",Menlo,monospace; font-variant-numeric:tabular-nums; }
+    small,.micro { text-transform:uppercase; letter-spacing:.115em; color:var(--muted); }
+    header .micro { font-size:11px; color:var(--orange); }
+    a { color:var(--ink); text-decoration-color:var(--line); text-underline-offset:4px; }
+    a:hover { color:var(--orange); }
+    a:focus-visible,button:focus-visible,.comparison:focus-within { outline:2px solid var(--orange); outline-offset:2px; }
+    .split { display:grid; grid-template-columns:minmax(0,1fr) clamp(292px,24vw,342px); gap:clamp(20px,2.45vw,40px); margin-top:22px; }
+    .stage { min-width:0; }
+    video { background:var(--base); width:100%; aspect-ratio:auto 40/23; display:block; object-fit:contain; }
+    .live { border-top:3px solid var(--blue); padding-top:14px; align-items:baseline; }
+    h2 { font-size:clamp(20px,1.6vw,26px); line-height:1.2; font-weight:600; letter-spacing:-.024em; }
+    .counter { white-space:nowrap; font-size:13px; color:var(--blue); }
+    .inventory { margin-top:21px; }
+    .counts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:10px; }
+    .counts>div { border-top:1px solid var(--line); padding-top:10px; }
+    dt { font-size:14px; color:var(--muted); }
+    dd { display:flex; align-items:center; gap:7px; margin-top:3px; font-variant-numeric:tabular-nums; }
+    .number { font-size:clamp(21px,1.9vw,29px); }
+    .delta { font:500 13px ui-monospace,Menlo,monospace; }
+    .gain { color:var(--blue); }
+    .spent { color:var(--orange); }
+    .rest { display:flex; flex-wrap:wrap; gap:3px 16px; margin-top:12px; font-size:14px; color:var(--muted); min-height:1.4em; }
+    nav { align-self:start; min-width:0; }
+    nav>.row { padding:1px 9px 14px; border-bottom:1px solid var(--line); }
+    nav>.row span { color:var(--dim); }
+    nav button { gap:14px; background:transparent; font:inherit; line-height:1.25; text-align:left; color:var(--muted); border:0; border-bottom:1px solid #353832; width:100%; padding:10px 9px; min-height:42px; cursor:pointer; }
+    time { color:var(--dim); font-size:12px; }
+    nav button:hover { background:#292d27; color:var(--ink); }
+    nav button[aria-current="step"] { background:#274858; color:var(--ink); box-shadow:inset 3px 0 var(--blue); font-weight:600; }
+    nav button[aria-current="step"] time { color:var(--orange); }
+    .note { color:var(--muted); max-width:44ch; font-size:13px; margin:18px 10px 0; }
+    .note strong { font-weight:500; color:var(--ink); }
+    .error { color:#ffcaad; margin-top:10px; }
+    footer { margin-top:24px; border-top:1px solid var(--line); padding-top:16px; font-size:13px; color:var(--muted); }
+    footer.row { flex-wrap:wrap; }
+    footer a { margin-right:20px; }
+    .counts>div { display:grid; grid-template-columns:min-content auto; align-items:center; column-gap:10px; }
+    .counts i { width:45px; height:45px; grid-row:1 / 3; background:#363832 url("../../Tools/Rylra/Inventory/T_Resources.png") no-repeat; background-size:400% 400%; }
+    .counts>div:nth-child(2) i { background-position:33.333% 0; }
+    .counts>div:nth-child(3) i { background-position:66.667% 0; }
+    .counts>div:nth-child(4) i { background-position:100% 0; }
+    .gallery { margin-top:30px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .gallery a { display:grid; grid-template-rows:auto 1fr; gap:8px; font-size:14px; font-weight:600; text-decoration:none; }
+    .gallery img { width:100%; background:var(--base); aspect-ratio:16/9; object-fit:cover; }
+    .gallery a:hover img { outline:2px solid var(--orange); }
+    .damage { border-top:1px solid var(--line); padding-top:28px; margin-top:30px; }
+    .damage h2 { margin:8px 0 15px; }
+    .damage p { margin:0 0 14px; color:var(--muted); max-width:57ch; }
+    .damage small { color:var(--orange); }
+    .comparison { --cut:55%; position:relative; margin:0; aspect-ratio:16/9; overflow:hidden; background:var(--base); }
+    .comparison img,.comparison input { position:absolute; width:100%; height:100%; inset:0; margin:0; object-fit:cover; object-position:bottom; }
+    .comparison img { user-select:none; pointer-events:none; }
+    .comparison img:first-of-type { clip-path:inset(0 0 0 var(--cut)); }
+    .comparison img:last-of-type { clip-path:inset(0 calc(100% - var(--cut)) 0 0); }
+    .comparison input { cursor:ew-resize; opacity:0; z-index:1; touch-action:pan-y; }
+    .divider { position:absolute; top:0; bottom:0; width:2px; background:var(--ink); left:var(--cut); transform:translateX(-50%); box-shadow:0 0 5px #1119; }
+    .divider::after { content:"‹  ›"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#161917; background:var(--ink); padding:3px 7px 6px; font:600 21px/1 sans-serif; white-space:pre; }
+    .compare-labels { display:flex; justify-content:space-between; color:var(--muted); font-size:13px; margin-top:9px; }
+    .compare-labels button { border:0; font:inherit; background:none; padding:3px 0 10px; color:var(--blue); cursor:pointer; }
+    .compare-labels button:hover { color:var(--orange); }
+    @media(max-width:1150px) {
+      .counts>div { display:block; }
+      .counts i { display:block; width:38px; height:38px; margin-bottom:7px; }
+    }
+    @media(max-width:930px) {
+      .split { grid-template-columns:1fr; gap:26px; }
+      .stops { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 13px; }
+      .note { max-width:65ch; }
+      .damage { gap:12px; }
+    }
+    @media(max-width:550px) {
+      main { width:100%; padding:15px 0 20px; }
+      header,.live,.inventory,nav,footer { margin-inline:15px; }
+      header { gap:8px; }
+      .brand { gap:6px; }
+      .brand img { width:43px; }
+      .brand .micro { font-size:10px; }
+      header a { font-size:13px; }
+      .split { margin-top:17px; }
+      .live,.counts { gap:6px; }
+      .live { flex-wrap:wrap; }
+      .counter,.delta { font-size:12px; }
+      .counts>div { padding-top:7px; }
+      dt { font-size:13px; }
+      .stops { grid-template-columns:1fr; }
+      .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); margin-inline:15px; }
+      .damage { padding-top:15px; }
+      .damage article,.compare-labels { margin-inline:15px; }
+      .brand img { flex-shrink:0; }
+      .number { font-size:19px; }
+      header a { white-space:nowrap; }
+      h1 { font-size:21px; }
+    }
+    @media(max-width:360px) {
+      .brand img { display:none; }
+      header a { font-size:12px; }
+      .counts>div { min-width:0; }
+      dt, .delta { font-size:11px; }
+      dd { flex-wrap:wrap; }
+      .gallery a { font-size:13px; }
+      nav button { min-height:45px; }
+      dd { gap:4px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <img src="../../Tools/Rylra/meadow.svg" alt="">
+        <div><div class="micro">Rylra &nbsp; / &nbsp; 0.1</div><h1>Meadow Reach</h1></div>
+      </div>
+      <a href="Salt-Reach.mp4">Watch highlights ↗</a>
+    </header>
+    <div class="split">
+      <section class="stage" aria-label="Uninterrupted first day in the game">
+        <video id="game" controls playsinline preload="metadata" poster="arrival.png" src="First-Day.mp4" aria-label="First day in Meadow Reach, recorded in Unreal Engine"></video>
+        <p id="problem" class="error" role="alert" hidden>Keep the movie and replay in the same folder. You can also open the MP4 directly.</p>
+        <div class="live row" aria-live="polite">
+          <h2 id="action">Wake at the intake</h2>
+          <span class="counter" id="distance">0 m walked</span>
+        </div>
+        <section class="inventory" aria-label="Inventory at the selected step">
+          <small>Pack at this step</small>
+          <dl class="counts" id="pack"></dl>
+          <p class="rest" id="extra"></p>
+        </section>
+      </section>
+      <nav aria-label="Jump to a checkpoint">
+        <div class="row"><small>First day</small><span id="duration" class="counter"></span></div>
+        <div class="stops" id="stops"></div>
+        <p class="note"><strong>One continuous take.</strong> A scripted player travels from the intake to a camp using game controls. All building materials come from the world. Pack totals update at each checkpoint.</p>
+      </nav>
+    </div>
+    <section class="gallery" aria-label="More game views">
+      <a href="inventory.png"><img src="inventory.png" alt="Soldier, item grid and recipes">Stocked test inventory</a>
+      <a href="shelter.png"><img src="shelter.png" alt="Built timber hut with exterior stairs">Construction test</a>
+      <a href="aftermath.png"><img src="aftermath.png" alt="Smoke and debris after both drums rupture">Chain reaction</a>
+      <a href="forest.png"><img src="forest.png" alt="Meadow trail in the morning light">MAWI forest</a>
+    </section>
+    <section class="split damage" id="damage" aria-labelledby="mill">
+      <div>
+        <figure class="comparison" id="mill-view">
+          <img loading="lazy" src="mac-aftermath.jpg" alt="Two open bays with smoke and sparks around the central post">
+          <img loading="lazy" src="mac-armed.jpg" alt="The same wall with green steel siding, glazed windows and an armed breaker">
+          <div class="divider" aria-hidden="true"></div>
+          <input type="range" min="0" max="100" value="55" aria-label="Amount of the intact wall visible" aria-describedby="compare-help">
+        </figure>
+        <div class="compare-labels">
+          <button type="button" data-cut="100">Before</button>
+          <button type="button" data-cut="55">Compare</button>
+          <button type="button" data-cut="0">After</button>
+        </div>
+      </div>
+      <article>
+        <small>Mac build &nbsp; / &nbsp; Destruction test</small>
+        <h2 id="mill">Pump Hall 02</h2>
+        <p id="compare-help">Drag across the picture or use the arrow keys to compare the wall before and after a pulse breaker goes off.</p>
+        <p>Two steel panels, two window frames and both panes came down. The post between them stayed up. The next panel took damage and held.</p>
+        <p>The game reloaded a staged save with the timer running. These are two frames from the same window.</p>
+        <a href="mac-blast.jpg">See the moment of impact ↗</a>
+      </article>
+    </section>
+    <footer class="row">
+      <div><a href="First-Day.mp4">First day MP4</a><a href="rain.png">Squall</a><a href="chart.png">Chart</a></div>
+      <span>Unreal Engine 5.9 &nbsp; / &nbsp; Play in Editor &nbsp; / &nbsp; 30 fps capture</span>
+    </footer>
+  </main>
+  <script src="checkpoints.js"></script>
+  <script>
+    const movie = document.getElementById('game');
+    const chapters = document.getElementById('stops');
+    const contents = document.getElementById('pack');
+    const comparison = document.getElementById('mill-view');
+    const slider = comparison.querySelector('input');
+    function showCut(value) {
+      slider.value = value;
+      comparison.style.setProperty('--cut',slider.value+'%');
+      slider.setAttribute('aria-valuetext',slider.value+'% before, '+(100-slider.value)+'% after');
+    }
+    slider.addEventListener('input',()=>showCut(slider.value));
+    for(const button of document.querySelectorAll('[data-cut]')) {
+      button.addEventListener('click',()=>showCut(button.dataset.cut));
+    }
+    showCut(slider.value);
+    const format = s => Math.floor(s/60)+':'+(s%60).toFixed(1).padStart(4,'0');
+    const parts = {Timber:'Timber', Stone:'Stone', Scrap:'Scrap', Components:'Parts'};
+    const names = {Fire:'Hearth',Locker:'Locker',Fiber:'Fibre'};
+    const points = saltReachRecording.stops;
+    function node(kind, text, cls) {
+      const item=document.createElement(kind);
+      item.textContent=text;
+      if(cls) item.className=cls;
+      return item;
+    }
+    let current=-1;
+    const links=points.map((stop,i)=>{
+      const button=node('button','');
+      button.type='button';
+      button.append(node('time', format(stop.frame/30)),node('span',stop.step));
+      button.addEventListener('click',()=>{
+        movie.currentTime=stop.frame/30;
+        update(i);
+        if(movie.getBoundingClientRect().top < -32) movie.scrollIntoView({block:'start'});
+      });
+      chapters.append(button);
+      return button;
+    });
+    function update(i) {
+      if(i===current) return;
+      current=i;
+      const {step,metres,pack}=points[i];
+      const before=i?points[i-1].pack:pack;
+      document.getElementById('action').textContent=step;
+      document.getElementById('distance').textContent=Math.round(metres)+' m walked';
+      links.forEach((b,j)=>j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));
+      contents.replaceChildren();
+      Object.entries(parts).forEach(([k,name])=>{
+        const have=pack[k]||0, delta=have-(before[k]||0);
+        const col=node('div',''), row=node('dd','');
+        row.append(node('span',String(have),'number'));
+        if(delta) row.append(node('span',(delta>0?'+':'')+delta,delta>0?'delta gain':'delta spent'));
+        const icon=node('i','');
+        icon.setAttribute('aria-hidden','true');
+        col.append(icon,node('dt',name),row);
+        contents.append(col);
+      });
+      document.getElementById('extra').replaceChildren(...Object.keys(pack).filter(k=>!(k in parts)).map(k=>node('span',(names[k]||k)+' × '+pack[k])));
+    }
+    function sync() {
+      const frame = Math.floor(movie.currentTime*30+.01);
+      let i=0;
+      while(i+1<points.length && points[i+1].frame<=frame) i++;
+      update(i);
+    }
+    document.getElementById('duration').textContent=format(saltReachRecording.frames/30);
+    movie.addEventListener('timeupdate',sync);
+    movie.addEventListener('seeked',sync);
+    const playbackError=()=>{ document.getElementById('problem').hidden=false; };
+    movie.addEventListener('error',playbackError);
+    if(movie.error) playbackError();
+    sync();
+  </script>
+</body>
+</html>

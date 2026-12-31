@@ -121,6 +121,17 @@ class CampLauncherTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 camp.wait_ready(owner, marker, 7777, timeout=.01)
 
+    def test_restart_waits_for_a_new_marker_even_when_pid_and_port_repeat(self):
+        marker = self.access.with_suffix(".ready")
+        marker.parent.mkdir()
+        marker.write_text("7:7777")
+        proc = Mock(pid=7)
+        proc.poll.side_effect = [None, 1, 1]
+        with patch.object(camp.subprocess, "Popen", return_value=proc), patch.object(camp.signal, "signal"), \
+                patch.object(camp.time, "sleep"), self.assertRaisesRegex(RuntimeError, "stopped during startup"):
+            camp.run_server(["/server/RylraServer-Linux-Shipping"], self.saved, self.name, 7777)
+        self.assertEqual(marker.read_text(), "7:7777")
+
     def test_linux_only_publishes_udp_to_loopback(self):
         stage, state = self.saved / "LinuxServer", self.saved / "data"
         args = local.command(stage, state, self.name, 7777, "local-build", "launch")

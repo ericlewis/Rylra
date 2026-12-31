@@ -125,14 +125,16 @@ def server_command(name, port, bind="127.0.0.1", app=None, *, linux_server=None,
     ]
 
 
-def wait_ready(process, ready, port, timeout=180):
+def wait_ready(process, ready, port, timeout=180, *, previous_write=None):
     until = time.monotonic() + timeout
     while time.monotonic() < until:
         if process.poll() is not None:
             raise RuntimeError("Camp stopped during startup. Check its access file, saves and running copies.")
         try:
-            if ready.read_bytes() == f"{process.pid}:{port}".encode("ascii"):
-                return
+            with ready.open("rb") as marker:
+                if (os.fstat(marker.fileno()).st_mtime_ns != previous_write and
+                        marker.read() == f"{process.pid}:{port}".encode("ascii")):
+                    return
         except FileNotFoundError:
             pass
         time.sleep(.25)
@@ -165,15 +167,21 @@ def play_client(host, app, name):
 
 
 def run_server(command, saved, name, port, play=None):
+    # A replacement container can reuse both the PID and port of a crashed
+    # server. Only the engine holding the world lock may replace its marker.
+    ready = saved / "OnlineCamps" / (name + ".ready")
+    try:
+        previous_write = ready.stat().st_mtime_ns
+    except FileNotFoundError:
+        previous_write = None
     # Keep the host separate from the terminal's interrupt and the playable app.
     host = subprocess.Popen(command, cwd=Path(command[0]).parent if sys.platform == "linux" else ROOT,
                             start_new_session=True)
     signal.signal(signal.SIGTERM, request_stop)
     signal.signal(signal.SIGHUP, request_stop)
-    ready = saved / "OnlineCamps" / (name + ".ready")
     started = stopped = False
     try:
-        wait_ready(host, ready, port)
+        wait_ready(host, ready, port, previous_write=previous_write)
         started = True
         print("Camp ready. Keep this window open. Press Control-C to save and stop.", flush=True)
         if not play:

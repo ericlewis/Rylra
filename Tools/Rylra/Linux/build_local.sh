@@ -36,13 +36,15 @@ while IFS= read -r -d '' content; do
 done < <(find Plugins -type d \( -name Binaries -o -name Intermediate -o -name Saved \) -prune \
     -o -type d -name Content -print0 -prune)
 
+# MSBuild workers from the tool bootstrap cannot be reused after this
+# container exits. Release them before the much larger C++ build and cook.
 docker run --rm -i --pull=never --platform=linux/amd64 --user=1000:1000 \
     --cap-drop=ALL --security-opt=no-new-privileges "${mounts[@]}" \
     -e HOME=/build/home -e NUGET_PACKAGES=/build/home/.nuget/packages \
     -e UE_ROOT=/build/engine -e LINUX_MULTIARCH_ROOT=/sdk \
     -e DOTNET_EnableWriteXorExecute=0 -e DOTNET_EnableHWIntrinsic=0 -e COMPlus_EnableHWIntrinsic=0 \
     -e DOTNET_CLI_TELEMETRY_OPTOUT=1 -e DOTNET_NOLOGO=1 -e DOTNET_SKIP_FIRST_TIME_EXPERIENCE=1 \
-    -e DOTNET_PROCESSOR_COUNT="$jobs" -e RYLRA_BUILD_JOBS="$jobs" \
+    -e MSBUILDDISABLENODEREUSE=1 -e DOTNET_PROCESSOR_COUNT="$jobs" -e RYLRA_BUILD_JOBS="$jobs" \
     -w /build/Rylra rylra-ue-build:5.9 bash -euo pipefail <<'BUILD'
 ulimit -c 0
 test -f /build/engine/Engine/Build/OneTimeSetupPerformed

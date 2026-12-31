@@ -6,7 +6,9 @@ ue="/Users/Shared/Epic Games/UE_5.9/Engine"
 project="$PWD/Rylra.uproject"
 slot="Rylra_Automation_$(uuidgen | tr -d -)"
 # The tests read the local viewport and have no use for a streaming server.
-extra=("-ExecCmds=PixelStreaming2.Editor.AutoStreamPIE 0" "-ini:Engine:[/Script/RemoteSession.RemoteSessionSettings]:bAutoHostWithPIE=False")
+extra=("-ExecCmds=PixelStreaming2.Editor.AutoStreamPIE 0"
+       "-ini:Engine:[/Script/RemoteSession.RemoteSessionSettings]:bAutoHostWithPIE=False"
+       "-ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False")
 case "${1:-test}" in
   test) script=test_field ;;
   destruction) script=test_destruction; extra+=(-UseFixedTimeStep -fps=30 -DeterministicAudio) ;;
@@ -20,10 +22,11 @@ case "${1:-test}" in
   *) echo 'Usage: Tools/Rylra/verify.sh [test|destruction|review|route|film|highlights]' >&2; exit 2 ;;
 esac
 mkdir -p Saved/Logs
-"$ue/Build/BatchFiles/Mac/Build.sh" RylraEditor Mac Development -Project="$project" -WaitMutex
+"$ue/Build/BatchFiles/Mac/Build.sh" RylraEditor Mac Development -Project="$project" -WaitMutex -UBADisableRemote
 "$ue/Binaries/Mac/UnrealEditor.app/Contents/MacOS/UnrealEditor" "$project" \
   "-ExecutePythonScript=$PWD/Tools/Rylra/$script.py" -EnablePlugins=PythonScriptPlugin \
-  "-OutlandsSaveSlot=$slot" -unattended -nop4 -nosplash -NoLiveCoding -NoMCP -sm6 -NoAudioOutput \
+  "-OutlandsSaveSlot=$slot" -unattended -nop4 -nosplash -NoLiveCoding -sm6 -NoAudioOutput \
+  -NoWrite -NoTrace -NoTraceServer -NoUDPTransport -NoMessaging -NoRemoteSession \
   "-abslog=$PWD/Saved/Logs/$slot.log" "${extra[@]}"
 python3 - "$slot" "$script" <<'PY'
 import json,sys

@@ -76,6 +76,12 @@ def run(stage, app, image):
     try:
         for iteration in (1,2):
             log = report / f"server-{iteration}.log"
+            if iteration == 2:
+                # Recreate the leftover readiness file from an interrupted host.
+                # The original server has already stopped and this state is isolated.
+                with ready.open("xb") as stale:
+                    stale.write(marker)
+                previous_write = ready.stat().st_mtime_ns
             with local_linux_camp.running(stage, state, name, port, image, log) as proc:
                 generation, world, _ = max(read_world(p) for p in pair if p.exists())
                 current = saves / ("Rylra_Visitor_"+world+".sav")
@@ -88,6 +94,7 @@ def run(stage, app, image):
                     require(ready.read_bytes() == marker and proc.poll() is None, "Competing writer displaced this host")
                     require(initial == {p: p.read_bytes() for p in pair if p.exists()}, "Duplicate startup changed the camp")
                 else:
+                    require(ready.stat().st_mtime_ns != previous_write, "Restart trusted a stale marker")
                     require(guest==current and current.exists() and generation==history[-1]["saved"],
                             "Cold restart failed to load the saved world and visitor")
                 with local_linux_camp.local_invitation(state, name) as alias:
@@ -114,7 +121,8 @@ def run(stage, app, image):
             require(not any(key in body for key in tokens),"A private key reached a server or client log")
         result = {"passed":True,"target":"RylraServer","platform":"Linux x86-64","bind":"Mac loopback",
                   "server_sha256":digest.hexdigest(),"clock_paused_while_empty":True,
-                  "no_invite_keys_in_logs":True,"single_writer":True,"runs":history,"recovery":recovery}
+                  "no_invite_keys_in_logs":True,"single_writer":True,"replaced_stale_marker":True,
+                  "runs":history,"recovery":recovery}
         (report/"linux-server.json").write_text(json.dumps(result,indent=2)+"\n")
         print("Linux and Mac passed two launches, a cold restore, duplicate host refusal and save recovery.")
     finally:

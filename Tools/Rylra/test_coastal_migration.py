@@ -51,7 +51,9 @@ def run(options):
             with log.open("xb") as output:
                 proc = subprocess.Popen(args, cwd=ROOT, stdout=output, stderr=output)
             try:
-                until = time.monotonic() + 300
+                # A cold editor under build load can spend several minutes
+                # loading modules before it even starts reading the map.
+                until = time.monotonic() + 900
                 match = None
                 while time.monotonic() < until:
                     text = log.read_text(errors="replace")
@@ -64,7 +66,13 @@ def run(options):
             finally:
                 if proc.poll() is None:
                     host_camp.stop_game(proc)
-                proc.wait(timeout=120)
+                try:
+                    proc.wait(timeout=180)
+                except subprocess.TimeoutExpired:
+                    # Never move the disposable slot while its writer is alive.
+                    proc.kill()
+                    proc.wait()
+                    raise
             text = log.read_text(errors="replace")
             require(proc.returncode == 0 and not FAILURES.search(text), "Editor failed during save or exit")
             imported = "Imported previous OutlandsSaveGame" in text

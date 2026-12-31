@@ -199,6 +199,19 @@ class Trial:
         if snapshots.is_dir() and not snapshots.is_symlink() and not any(snapshots.iterdir()):
             snapshots.rmdir()
 
+    def replace_builder_invitation(self, saved):
+        previous = self.keys
+        self.retired = previous[0]
+        host_camp.rotate(saved, self.id, 1)
+        self.keys = host_camp.provision(saved, self.id)
+        require(self.keys[0] != self.retired and self.keys[1:] == previous[1:], "Unexpected key rotation")
+        self.secrets.append(self.keys[0].split(".")[1])
+
+    def check_admission(self):
+        for role in ("OnlineRejectPlain", "OnlineRejectToken", "OnlineRejectKey"):
+            self.finish_client(self.launch(role, 6))
+        self.results["reissued_invite_restored_kit_and_retired_invite_refused"] = True
+
     def run(self):
         server = self.server(True)
         self.finish_client(self.launch("OnlineBuild", render=self.args.render))
@@ -210,26 +223,25 @@ class Trial:
         self.results["save_hashes"] = [hashlib.sha256(p.read_bytes()).hexdigest() for p in self.pair]
         if self.args.admission:
             # The same visitor must recover their saved pack with a replacement invite.
-            previous = self.keys
-            self.retired = previous[0]
-            host_camp.rotate(self.saved, self.id, 1)
-            self.keys = host_camp.provision(self.saved, self.id)
-            require(self.keys[0] != self.retired and self.keys[1:] == previous[1:], "Unexpected key rotation")
-            self.secrets.append(self.keys[0].split(".")[1])
+            self.replace_builder_invitation(self.saved)
         again = self.server(False)
         self.finish_client(self.launch("OnlineReturn", render=self.args.render))
         self.finish_client(self.launch("OnlineReturnPeer", 1))
         if self.args.admission:
-            for role in ("OnlineRejectPlain", "OnlineRejectToken", "OnlineRejectKey"):
-                self.finish_client(self.launch(role, 6))
-            self.results["reissued_invite_restored_kit_and_retired_invite_refused"] = True
+            self.check_admission()
         if self.args.crew:
             self.check_crew(lambda: self.sample(again, "four_visitors"))
         again.finish(server=True)
         self.results["passed"] = True
 
     def check_crew(self, sample):
-        crew = [self.launch("OnlineCrew" + str(i), i) for i in range(4)]
+        # Stagger AppKit startup but let the four maps load in parallel. The
+        # first player has a limited time to wait for the other three.
+        crew = []
+        for i in range(4):
+            client = self.launch("OnlineCrew" + str(i), i)
+            crew.append(client)
+            client.wait_for("LogInit: Object subsystem initialized")
         for client in crew:
             client.wait_for("All four remote survivors visible")
         sample()
@@ -240,9 +252,17 @@ class Trial:
             self.finish_client(client)
 
     def cleanup(self):
+        failures = []
         for process in reversed(self.processes):
-            process.stop()
-        for file in [self.private / (self.id + ".access"), *self.private.glob(self.slot + "_*.invite"),
+            try:
+                process.stop()
+            except (OSError, RuntimeError, subprocess.SubprocessError) as exc:
+                self.results["passed"] = False
+                failures.append(f"{process.role}: {exc}")
+        if any(p.proc.poll() is None for p in self.processes):
+            raise RuntimeError("A test process is still using its isolated camp. Preserved the test files.")
+        for file in [self.private / (self.id + ".access"), self.private / (self.id + ".ready"),
+                     *self.private.glob(self.slot + "_*.invite"),
                      *self.private.glob(self.slot + "_*.leave")]:
             if file.is_file() and not file.is_symlink():
                 file.unlink()
@@ -256,6 +276,8 @@ class Trial:
                 raise RuntimeError(f"An invitation secret reached {log.name}")
         self.results["no_invite_keys_in_logs"] = True
         (self.report / "online.json").write_text(json.dumps(self.results, indent=2)+"\n")
+        if failures:
+            raise RuntimeError("Test shutdown failed. " + ", ".join(failures))
 
 
 if __name__ == "__main__":

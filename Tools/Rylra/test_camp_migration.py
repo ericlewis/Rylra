@@ -100,9 +100,15 @@ def run_migration(trial, folder):
         require(restored == world and latest > generation, "World identity or generation changed unexpectedly")
         require(all(current + b"RylraCoopSave" in p.read_bytes() for p in trial.pair), "Camp generations were not upgraded")
         if trial.args.extend:
+            if trial.args.linux_server:
+                # Rotate only the test server's copy while it is stopped. The
+                # returning builder must retain the same visitor pass and kit.
+                trial.replace_builder_invitation(state / "Saved")
             with open_camp(trial, "restarted-server", state) as sample:
                 trial.finish_client(trial.launch("OnlineWallReturn", render=trial.args.render))
                 trial.finish_client(trial.launch("OnlineWallPeer", 1))
+                if trial.args.linux_server:
+                    trial.check_admission()
                 if trial.args.crew:
                     trial.check_crew(lambda: sample("four_visitors"))
             final, restored, _ = max(read_world(p) for p in trial.pair)

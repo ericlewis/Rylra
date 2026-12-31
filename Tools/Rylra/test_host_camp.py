@@ -1,14 +1,17 @@
 """Unit tests for the private camp launcher. No game process or network access."""
 
 from pathlib import Path
+import json
 import plistlib
 import signal
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock, patch
 
 import host_camp as camp
 import local_linux_camp as local
+import test_online
 
 
 class CampLauncherTests(unittest.TestCase):
@@ -163,6 +166,30 @@ class CampLauncherTests(unittest.TestCase):
         self.assertFalse(access.with_suffix(".ready").exists())
         self.assertEqual(original, camp.provision(self.saved, self.name))
         self.assertEqual(keys, camp.provision(state / "Saved", self.name))
+
+    def test_failed_visitor_shutdown_still_stops_host_and_retires_test_access(self):
+        with patch.object(test_online, "ROOT", self.saved), patch.object(test_online, "port_number", return_value=7777), \
+                patch.object(test_online, "saved_folder", return_value=self.saved):
+            trial = test_online.Trial(SimpleNamespace(app=None, emulate=False))
+        host, guest = Mock(role="host"), Mock(role="guest")
+        host.proc.poll.return_value = 0
+        guest.proc.poll.return_value = -9
+        guest.stop.side_effect = RuntimeError("did not stop cleanly")
+        trial.processes = [host, guest]
+        trial.results["passed"] = True
+        access = trial.private / (trial.id + ".access")
+        invite = trial.private / (trial.slot + "_0.invite")
+        marker = access.with_suffix(".ready")
+        invite.touch()
+        marker.write_text("7:7777")
+        self.assertTrue(access.is_file())
+        with self.assertRaisesRegex(RuntimeError, "guest: did not stop cleanly"):
+            trial.cleanup()
+        host.stop.assert_called_once()
+        self.assertFalse(access.exists())
+        self.assertFalse(invite.exists())
+        self.assertFalse(marker.exists())
+        self.assertFalse(json.loads((trial.report / "online.json").read_text())["passed"])
 
     def test_graceful_shutdown_signal_depends_on_executable(self):
         editor = Mock(args=[str(camp.EDITOR)])

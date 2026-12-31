@@ -78,5 +78,14 @@ if route.exists():
     data=dict(frames=len(images),stops=[
         dict(step=labels.get(s['step'],s['step']),frame=s['frame'],metres=s['metres'],pack=s['pack'])
         for s in stops])
+    # The checked-in viewer can show each exact checkpoint without the movie.
+    frames=out.parent/'Frames'
+    frames.mkdir(exist_ok=True)
+    selection='+'.join(f"eq(n,{s['frame']})" for s in stops)
+    subprocess.run(['ffmpeg','-v','error','-n','-i',str(out),'-vf',f"select='{selection}'",
+                    '-fps_mode','passthrough','-frame_pts','1','-q:v','3','-an',
+                    str(frames/'%05d.jpg')],check=True)
+    for stop in stops:
+        assert (frames/f"{stop['frame']:05d}.jpg").stat().st_size
     (out.parent/'checkpoints.js').write_text('const saltReachRecording = '+json.dumps(data,indent=2)+';\n')
 print('Verified',len(images),'frames and',len(shots),'chapters')

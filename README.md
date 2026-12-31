@@ -40,6 +40,8 @@ This is direct IPv4 co-op. There is no account service, public server browser or
 
 ## First day
 
+[Follow a first day in 13 captured frames](Docs/Proof/README.md#first-day-checkpoints) or open [Replay.html](Docs/Proof/Replay.html) from a checkout to inspect the pack at each stop.
+
 1. Walk under the intake gantry and press **E** beside the lit supply case. Gather scrap in the yard. Turn back toward the trees west of the road. Hold the left mouse button on a nearby trunk with the hatchet equipped. Press **M** then **S** to mark stone on the map. Close the map with **M**, take the opening by the West Trail sign and follow the bearing. Use the pick on a boulder.
 2. Open the field book with **Tab**. Press **3** for camp equipment. Make the stone hearth. When the order finishes, select it again to place it. A level spot a couple of metres ahead works well. Stand near it, face it and press **E** to feed it timber.
 3. Head east to the water. Use **E** on the shore for brine and shellfish. Back at the burning hearth, make drinking water and smoked catch. Keep provisions in your pack for the return journey.
@@ -107,6 +109,8 @@ In construction mode, **Support** shows the strength of the proposed joint. A fo
 ## Development
 
 This private repository includes source, configuration, tools, tests and gameplay screenshots. To build the game, restore the licensed content at the paths in [UnrealAssets.sha256](UnrealAssets.sha256) and run `python3 Tools/Rylra/verify_assets.py`. The engine, packaged apps, player data and full recordings stay local.
+
+Run `python3 -B Tools/Rylra/test_docs.py` to check the documentation and replay images in a source-only checkout. It checks paths against Git, so an untracked screenshot on the development Mac cannot hide a broken link.
 
 ### Saved worlds
 

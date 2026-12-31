@@ -25,7 +25,10 @@
     a:focus-visible,button:focus-visible,.comparison:focus-within { outline:2px solid var(--orange); outline-offset:2px; }
     .split { display:grid; grid-template-columns:minmax(0,1fr) clamp(292px,24vw,342px); gap:clamp(20px,2.45vw,40px); margin-top:22px; }
     .stage { min-width:0; }
-    video { background:var(--base); width:100%; aspect-ratio:auto 40/23; display:block; object-fit:contain; }
+    [hidden] { display:none !important; }
+    video,#still { background:var(--base); width:100%; aspect-ratio:40/23; display:block; object-fit:contain; }
+    #recording { font:inherit; color:var(--ink); background:#2a302e; border:1px solid var(--line); padding:9px 14px; cursor:pointer; }
+    #recording:hover { color:var(--orange); border-color:currentColor; }
     .live { border-top:3px solid var(--blue); padding-top:14px; align-items:baseline; }
     h2 { font-size:clamp(20px,1.6vw,26px); line-height:1.2; font-weight:600; letter-spacing:-.024em; }
     .counter { white-space:nowrap; font-size:13px; color:var(--blue); }
@@ -54,10 +57,8 @@
     footer.row { flex-wrap:wrap; }
     footer a { margin-right:20px; }
     .counts>div { display:grid; grid-template-columns:min-content auto; align-items:center; column-gap:10px; }
-    .counts i { width:45px; height:45px; grid-row:1 / 3; background:#363832 url("../../Tools/Rylra/Inventory/T_Resources.png") no-repeat; background-size:400% 400%; }
-    .counts>div:nth-child(2) i { background-position:33.333% 0; }
-    .counts>div:nth-child(3) i { background-position:66.667% 0; }
-    .counts>div:nth-child(4) i { background-position:100% 0; }
+    .counts i { width:45px; height:45px; grid-row:1 / 3; background:#363832; color:#e4ded1; }
+    .counts svg { width:100%; height:100%; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round; stroke-linecap:round; }
     .gallery { margin-top:30px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
     .gallery a { display:grid; grid-template-rows:auto 1fr; gap:8px; font-size:14px; font-weight:600; text-decoration:none; }
     .gallery img { width:100%; background:var(--base); aspect-ratio:16/9; object-fit:cover; }
@@ -94,7 +95,7 @@
       .brand { gap:6px; }
       .brand img { width:43px; }
       .brand .micro { font-size:10px; }
-      header a { font-size:13px; }
+      #recording { font-size:13px; padding:8px; white-space:nowrap; }
       .split { margin-top:17px; }
       .live,.counts { gap:6px; }
       .live { flex-wrap:wrap; }
@@ -107,12 +108,11 @@
       .damage article,.compare-labels { margin-inline:15px; }
       .brand img { flex-shrink:0; }
       .number { font-size:19px; }
-      header a { white-space:nowrap; }
       h1 { font-size:21px; }
     }
     @media(max-width:360px) {
       .brand img { display:none; }
-      header a { font-size:12px; }
+      #recording { font-size:12px; }
       .counts>div { min-width:0; }
       dt, .delta { font-size:11px; }
       dd { flex-wrap:wrap; }
@@ -123,18 +123,36 @@
   </style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="Timber" viewBox="0 0 44 44">
+      <ellipse cx="14" cy="27" rx="6" ry="8" transform="rotate(-30 14 27)"/>
+      <path d="M10 20 25 10c6-4 16 10 9 15L18 34M18 20l10-7M22 28l9-6M13 25l2 4"/>
+    </symbol>
+    <symbol id="Stone" viewBox="0 0 44 44">
+      <path d="m6 27 6-12 10-5 11 4 5 13-9 6H14zM6 27l11-3 6-10 10 0M17 24l12 9 1-13-7-6M14 33l3-9"/>
+    </symbol>
+    <symbol id="Scrap" viewBox="0 0 44 44">
+      <path d="m8 13 18-4 4 11-16 5-5-7zM14 25l4 9 18-6-4-9-2 1M14 29l-4 1 3 6 5-2M14 19l9-3M21 28l9-3"/>
+    </symbol>
+    <symbol id="Components" viewBox="0 0 44 44">
+      <path d="m21 8 10 6v12l-10 6-11-6V14zM31 14l4 5v11l-11 6-3-4M31 26l4 4"/>
+      <circle cx="20.5" cy="20" r="5.5"/>
+    </symbol>
+  </svg>
   <main>
     <header>
       <div class="brand">
         <img src="../../Tools/Rylra/meadow.svg" alt="">
         <div><div class="micro">Rylra &nbsp; / &nbsp; 0.1</div><h1>Meadow Reach</h1></div>
       </div>
-      <a href="Salt-Reach.mp4">Watch highlights ↗</a>
+      <button id="recording" type="button" aria-describedby="movie-note">Open local MP4</button>
+      <input id="pick" type="file" accept="video/mp4,.mp4" hidden>
     </header>
     <div class="split">
-      <section class="stage" aria-label="Uninterrupted first day in the game">
-        <video id="game" controls playsinline preload="metadata" poster="arrival.png" src="First-Day.mp4" aria-label="First day in Meadow Reach, recorded in Unreal Engine"></video>
-        <p id="problem" class="error" role="alert" hidden>Keep the movie and replay in the same folder. You can also open the MP4 directly.</p>
+      <section class="stage" aria-label="First day in Meadow Reach">
+        <img id="still" src="Frames/00000.jpg" width="1600" height="920" style="height:auto" alt="Wake at the intake">
+        <video id="game" controls playsinline hidden aria-label="First day in Meadow Reach, recorded in Unreal Engine"></video>
+        <p id="problem" class="error" role="alert" hidden>Choose the 78.1-second First-Day.mp4 recording. The checkpoint images are still available.</p>
         <div class="live row" aria-live="polite">
           <h2 id="action">Wake at the intake</h2>
           <span class="counter" id="distance">0 m walked</span>
@@ -148,7 +166,7 @@
       <nav aria-label="Jump to a checkpoint">
         <div class="row"><small>First day</small><span id="duration" class="counter"></span></div>
         <div class="stops" id="stops"></div>
-        <p class="note"><strong>One continuous take.</strong> A scripted player travels from the intake to a camp using game controls. All building materials come from the world. Pack totals update at each checkpoint.</p>
+        <p class="note" id="movie-note"><strong>One continuous take.</strong> Select a checkpoint to see the recorded frame and pack totals. For full playback, open your local copy of <b>First-Day.mp4</b>. The file stays on your computer.</p>
       </nav>
     </div>
     <section class="gallery" aria-label="More game views">
@@ -181,13 +199,17 @@
       </article>
     </section>
     <footer class="row">
-      <div><a href="First-Day.mp4">First day MP4</a><a href="rain.png">Squall</a><a href="chart.png">Chart</a></div>
+      <div><a href="Frames/02283.jpg">Saved camp</a><a href="rain.png">Squall</a><a href="chart.png">Chart</a></div>
       <span>Unreal Engine 5.9 &nbsp; / &nbsp; Play in Editor &nbsp; / &nbsp; 30 fps capture</span>
     </footer>
   </main>
   <script src="checkpoints.js"></script>
   <script>
     const movie = document.getElementById('game');
+    const still = document.getElementById('still');
+    const picker = document.getElementById('pick');
+    const recording = document.getElementById('recording');
+    const problem = document.getElementById('problem');
     const chapters = document.getElementById('stops');
     const contents = document.getElementById('pack');
     const comparison = document.getElementById('mill-view');
@@ -218,9 +240,10 @@
       button.type='button';
       button.append(node('time', format(stop.frame/30)),node('span',stop.step));
       button.addEventListener('click',()=>{
-        movie.currentTime=stop.frame/30;
+        if (!movie.hidden) movie.currentTime=stop.frame/30;
         update(i);
-        if(movie.getBoundingClientRect().top < -32) movie.scrollIntoView({block:'start'});
+        const view=movie.hidden ? still : movie;
+        if(view.getBoundingClientRect().top < -32) view.scrollIntoView({block:'start'});
       });
       chapters.append(button);
       return button;
@@ -228,7 +251,9 @@
     function update(i) {
       if(i===current) return;
       current=i;
-      const {step,metres,pack}=points[i];
+      const {step,metres,pack,frame}=points[i];
+      still.src='Frames/'+String(frame).padStart(5,'0')+'.jpg';
+      still.alt=step+' · '+format(frame/30);
       const before=i?points[i-1].pack:pack;
       document.getElementById('action').textContent=step;
       document.getElementById('distance').textContent=Math.round(metres)+' m walked';
@@ -241,12 +266,18 @@
         if(delta) row.append(node('span',(delta>0?'+':'')+delta,delta>0?'delta gain':'delta spent'));
         const icon=node('i','');
         icon.setAttribute('aria-hidden','true');
+        const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+        const use=document.createElementNS(svg.namespaceURI,'use');
+        use.setAttribute('href','#'+k);
+        svg.appendChild(use);
+        icon.appendChild(svg);
         col.append(icon,node('dt',name),row);
         contents.append(col);
       });
       document.getElementById('extra').replaceChildren(...Object.keys(pack).filter(k=>!(k in parts)).map(k=>node('span',(names[k]||k)+' × '+pack[k])));
     }
     function sync() {
+      if (movie.hidden) return;
       const frame = Math.floor(movie.currentTime*30+.01);
       let i=0;
       while(i+1<points.length && points[i+1].frame<=frame) i++;
@@ -255,10 +286,35 @@
     document.getElementById('duration').textContent=format(saltReachRecording.frames/30);
     movie.addEventListener('timeupdate',sync);
     movie.addEventListener('seeked',sync);
-    const playbackError=()=>{ document.getElementById('problem').hidden=false; };
+    function showFrames() {
+      movie.pause();
+      movie.hidden=true;
+      still.hidden=false;
+      recording.textContent='Open local MP4';
+      if (movie.src) URL.revokeObjectURL(movie.src);
+      movie.removeAttribute('src');
+      movie.load();
+      picker.value='';
+    }
+    recording.addEventListener('click',()=>movie.hidden ? picker.click() : showFrames());
+    picker.addEventListener('change',()=>{
+      if (!picker.files.length) return;
+      problem.hidden=true;
+      movie.src=URL.createObjectURL(picker.files[0]);
+    });
+    function playbackError() {
+      showFrames();
+      problem.hidden=false;
+    }
     movie.addEventListener('error',playbackError);
-    if(movie.error) playbackError();
-    sync();
+    movie.addEventListener('loadedmetadata',()=>{
+      if (Math.abs(movie.duration-saltReachRecording.frames/30)>.2) return playbackError();
+      movie.currentTime=points[current].frame/30;
+      movie.hidden=false;
+      still.hidden=true;
+      recording.textContent='Show stills';
+    });
+    update(0);
   </script>
 </body>
 </html>

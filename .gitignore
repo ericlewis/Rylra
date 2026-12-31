@@ -24,7 +24,8 @@ __pycache__/
 *.log
 *.jsonl
 
-# Local licensed content, source media, replays and review captures.
+# Keep licensed content, source media, recordings and new captures local.
+# Reviewed screenshots linked in the docs are tracked individually.
 Content/
 *.uasset
 *.umap

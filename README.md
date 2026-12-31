@@ -1,12 +1,14 @@
 # Rylra • Salt Reach
 
-This private repository tracks the game source, project settings, build tools, tests and written documentation. [UnrealAssets.sha256](UnrealAssets.sha256) identifies the matching local content. Restore the licensed asset files at their original relative paths, then run `python3 Tools/Rylra/verify_assets.py` from the checkout. The engine, player data, packaged games and large media stay on the development machine. Links into `Saved` and local media require that checkout.
-
 The sun is coming up over an abandoned pumping station in Meadow Reach. An inspection drone patrols the gantry, and the remaining supplies are behind a chain-link fence. Gather supplies, build a camp above the flood line and bring the supply radio back online. Salt Reach is a persistent survival game built with Unreal Engine 5.9. Play solo or invite up to three friends to a shared camp.
+
+![The player approaching Intake 03 at sunrise in Meadow Reach](Docs/Proof/arrival.png)
 
 **[Download the free Mac playtest on itch.io](https://ericlewis.itch.io/rylra-salt-reach)** · 0.1.0 · Apple silicon · macOS 14 or later · 6.9 GB
 
 The itch.io page has an 18+ content check. Allow 17 GB for the ZIP and extracted game. Unzip the download, move **Rylra.app** to Applications and open it. The signed, notarized game runs without Unreal Editor. Friends should all download the same release. See the [quick start](Tools/Rylra/Store/Start%20Here.txt) and [release verification](Docs/Release/PublicPlaytest.md).
+
+[First day](#first-day) · [Controls](#controls) · [Gameplay gallery](Docs/Proof/README.md) · [Multiplayer tests](Docs/Proof/Server/README.md) · [Project setup](#development)
 
 ## Hosted camp preview · 0.2.1
 
@@ -14,15 +16,11 @@ Double-click **[Play Linux Camp.command](Play%20Linux%20Camp.command)** in Finde
 
 Quit the game and leave Terminal open to keep the camp running. Press **Return** there to rejoin or **Q** then **Return** to save and stop. Reopening the same launcher resumes the same camp. See [Linux server setup and saves](Docs/LinuxServer.md) before moving a world between hosts.
 
-This preview costs $0 and uses loopback. Only this Mac can reach it. The [local 0.2.1 app](Saved/OnlineCamp/Builds/Rylra.app) also accepts encrypted server invitations under **Escape → Play with friends → Paste invitation → Join camp**. A reachable host and matching 0.2.1 clients are required to play remotely. No cloud instance is running. See [hosted camps](Docs/HostedCamps.md) for access, saves, tests and limitations.
+This preview costs $0 and uses loopback. Only this Mac can reach it. The local 0.2.1 app in `Saved/OnlineCamp/Builds` also accepts encrypted server invitations under **Escape → Play with friends → Paste invitation → Join camp**. A reachable host and matching 0.2.1 clients are required to play remotely. No cloud instance is running. See [hosted camps](Docs/HostedCamps.md) for access, saves, tests and limitations.
 
 ## Play on this Mac
 
-The **[Rylra.app](Rylra.app)** at the root of this checkout is the local 0.2.1 Development build. The game starts in third person. Press **P** to switch to first person, **H** for help, **F5** to save or **Escape** for the menu. Solo play pauses while the menu is open.
-
-[First-day replay with inventory](Docs/Proof/Replay.html) · [Watch the continuous take](Docs/Proof/First-Day.mp4) · [Gameplay highlights](Docs/Proof/Salt-Reach.mp4) · [Build and playtest results](Docs/Proof/README.md)
-
-![The intake road at the start of the game](Docs/Proof/arrival.png)
+The development Mac has a local 0.2.1 build at `Rylra.app` in the project root. The game starts in third person. Press **P** to switch to first person, **H** for help, **F5** to save or **Escape** for the menu. Solo play pauses while the menu is open.
 
 Use **Play Rylra.command** to run from source or **Edit Rylra.command** to open the editor and press Play. Both use the UE 5.9 installation in `/Users/Shared/Epic Games/UE_5.9`. The first editor launch can take several minutes while Metal compiles shaders. The development game uses Metal SM6.
 
@@ -57,6 +55,10 @@ Click a stack or recipe to inspect it. The center panel shows what you own, what
 ![Equipment and crafting with supplies in a test world](Docs/Proof/inventory.png)
 
 ## Construction and destruction
+
+| Timber shelter at the forest edge | Breaching the pump hall |
+| --- | --- |
+| ![A raised timber shelter with exterior stairs](Docs/Proof/shelter.png) | ![A pulse breaker tears through the lower steel wall of Pump Hall 02](Docs/Proof/Server/pump-hall.png) |
 
 Open **F** to see all eight parts. The preview shows the strength available from the best connection to the ground. Use the wheel or **1–8** to select a piece, **R** to turn it and left-click or **Enter** to place it. Set stairs with the high end against the outside wall below a landing.
 
@@ -104,6 +106,8 @@ In construction mode, **Support** shows the strength of the proposed joint. A fo
 
 ## Development
 
+This private repository includes source, configuration, tools, tests and gameplay screenshots. To build the game, restore the licensed content at the paths in [UnrealAssets.sha256](UnrealAssets.sha256) and run `python3 Tools/Rylra/verify_assets.py`. The engine, packaged apps, player data and full recordings stay local.
+
 ### Saved worlds
 
 The standalone app keeps its own world under `~/Library/Containers/local.rylra.saltreach/Data/Library/Application Support/Epic/Rylra/Saved/SaveGames`. The editor and source game share `Saved/SaveGames` in this project. Close one before opening the other to avoid concurrent saves. Meadow Reach uses `Rylra_L_MeadowReach_v01`. The original map and its slot `Rylra_L_CoastalSurvival_v01` remain separate. The game saves periodically and on normal exit. Broken panels, structural breaches and uncollected salvage persist. Temporary smoke and loose debris clear on reload. The pause menu also has **Save world** and **Save and quit**.
@@ -112,7 +116,7 @@ The host alternates two co-op saves, `Rylra_L_MeadowReach_Friends.sav` and `Rylr
 
 ### Project layout
 
-The project contains the required assets in Unreal format. See [build and packaging instructions](Docs/Production.md), [asset provenance](Docs/ArtSources.md), [optional Fab candidates](Docs/FabShortlist.md) and [project setup](Docs/ProjectSetup.md). Rylra’s simulation, camp actors, camera and field book are in the runtime module’s `Rylra` directory under [Source](Source). The adapted Outlands code supplies construction, the experience, trade, world persistence, gathering, audio and NPCs.
+See [build and packaging instructions](Docs/Production.md), [asset provenance](Docs/ArtSources.md), [optional Fab candidates](Docs/FabShortlist.md) and [project setup](Docs/ProjectSetup.md). Rylra’s simulation, camp actors, camera and field book are in the [runtime module](Source/SaltGame/Rylra). The adapted Outlands code supplies construction, the experience, trade, world persistence, gathering, audio and NPCs.
 
 Run these commands in the project directory with the editor closed.
 

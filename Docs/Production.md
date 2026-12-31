@@ -47,7 +47,7 @@ The two packaged launch checks and the frame timing tool pass `-NoWrite` to prev
 
 ## Hosted camps in 0.2.1
 
-The [Linux build guide](LinuxServer.md) covers the x86-64 dedicated server. The [hosted camp guide](HostedCamps.md) covers the Mac host, DTLS access and tests. The game mode owns the shared save and field components. A human player never needs to stay connected. Online camp slots are separate from solo and LAN saves.
+The [Linux build guide](LinuxServer.md) covers the x86-64 dedicated server. The [hosted camp guide](HostedCamps.md) covers the Mac host, DTLS access and tests. The [0.2.1 test results](Proof/Server/README.md) include save migration and restart checks. The game mode owns the shared save and field components. A human player never needs to stay connected. Online camp slots are separate from solo and LAN saves.
 
 ### Project identifiers and save compatibility
 

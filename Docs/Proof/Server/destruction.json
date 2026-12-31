@@ -1,0 +1,128 @@
+{
+  "status": "pass",
+  "checks": [
+    "Distinct environment IDs, intact cover and no live fracture actors on arrival",
+    "The pulse breaks two steel bays and their windows, leaves the third partially damaged and restores cleanly",
+    "Rifle rounds consume ammo, damage concrete on contact and reload exact partial damage",
+    "Pick contact removes panel and top rail, simulated concrete separates, F9 restores collision and clears transient debris",
+    "Rifle fire ruptures the first drum, chains to a second and clears the barrier across save and reload",
+    "Glazing separates into independently moving Chaos shards and leaves the steel casement standing",
+    "Corrugated siding comes apart in eight rigid sections, opening a gap below an intact window",
+    "A single hatchet contact cuts the aimed bay and one timber repairs the opening",
+    "Two neighbouring bays stay open after reload and admit the walking player",
+    "A second support keeps the upper deck intact when a wall is lost",
+    "Loss of a footing collapses its frame, door and roof, drops the lamp and leaves independent stairs intact",
+    "A locked reinforced crate spills its inventory once and excess cargo survives a full pack and reload",
+    "Pulse breaker arms, disarms, resumes its saved timer and takes out the workbench",
+    "A distant MAWI tree takes individual rifle hits, falls and awards no harvesting resources",
+    "A fresh world restores the felled tree as depleted outside normal harvesting range",
+    "Independent fresh world retains broken cover, remaining structures and consumed salvage"
+  ],
+  "measurements": {
+    "interactive_pieces": 491,
+    "initial_collections": 87,
+    "pump_hall": {
+      "seconds_to_break": 3.933,
+      "damaged": {
+        "WeatheredBarrel_01": 0.0,
+        "Mill_7_N_Skirt": 19.772,
+        "Mill_6_N_Skirt": 0.0,
+        "Mill_6_N_Lites": 0.0,
+        "Mill_6_N_Glass": 0.0,
+        "Mill_5_N_Head": 28.891,
+        "Mill_5_N_Skirt": 0.0,
+        "Mill_5_N_Lites": 0.0,
+        "Mill_5_N_Glass": 0.0,
+        "Mill_Post_2_1": 87.754
+      },
+      "live_sets": 4
+    },
+    "concrete": {
+      "moved_cm": [
+        0.45,
+        60.77,
+        74.87,
+        0.34,
+        25.41,
+        61.68,
+        3.22,
+        64.22,
+        36.03,
+        0.87,
+        39.24,
+        63.46,
+        1.33,
+        72.01,
+        73.27,
+        0.0
+      ],
+      "max_change_in_spacing_cm": 89.47
+    },
+    "niagara": [
+      "/Game/M5VFXVOL2/Niagara/Explosion/NFire_Exp_01.NFire_Exp_01",
+      "/Game/M5VFXVOL2/Niagara/Fire/NFire_04.NFire_04"
+    ],
+    "chain": [
+      "Drum_Gate_A",
+      "Drum_Gate_B",
+      "Exchange_Sign",
+      "Gate_Cap",
+      "Gate_Feet",
+      "Gate_Slab",
+      "SR_compost_bags_0207",
+      "SR_hand_truck_0076",
+      "SR_industrial_pastic_container_0081",
+      "SR_metal_tool_chest_0077",
+      "SR_metal_tool_chest_0116",
+      "SR_metal_toolbox_0078",
+      "SR_plastic_bottle_gallon_0079",
+      "SR_rusted_spade_01_0210",
+      "SR_rusted_wheel_rim_01_0080",
+      "SR_shrub_02_0224",
+      "SR_shrub_02_0225"
+    ],
+    "glass": {
+      "moved_cm": [
+        6.81,
+        165.23,
+        122.32,
+        0.27,
+        36.6,
+        111.47,
+        26.15,
+        27.03,
+        46.84,
+        7.75,
+        51.56,
+        30.77,
+        1.37,
+        26.46,
+        64.18,
+        0.0
+      ],
+      "max_change_in_spacing_cm": 149.15
+    },
+    "mill_siding": {
+      "moved_cm": [
+        1.22,
+        61.36,
+        9.93,
+        81.29,
+        7.36,
+        83.92,
+        15.61,
+        70.77,
+        0.0
+      ],
+      "max_change_in_spacing_cm": 82.27
+    },
+    "forest": {
+      "first_contact": 41,
+      "first_hit_round": 1,
+      "rounds": 15,
+      "timber_gained": 0
+    },
+    "remaining_structures": 2
+  },
+  "error": null
+}

@@ -1,0 +1,44 @@
+# Rylra 0.2.1 local test results
+
+These checks ran on one Apple silicon Mac. A separate game process played each survivor. All hosted connections used loopback. The [public download](../../Release/PublicPlaytest.md) remains on 0.1.0. Its network version cannot join this preview.
+
+## Current Mac packages
+
+The [rebuilt applications](mac-current.json) use Shipping build `61469031.0.53` and Development build `61469031.0.54`. Both use project version 0.2.1. Each Mac cook completed 8,131 packages with zero errors. The two warnings were fallbacks for the gamepad speaker and vibration endpoints. The Android file server plugin was absent from both target receipts and packaging manifests. The retired token was absent from all 126 Shipping and 128 Development configuration files extracted from the archives.
+
+The [Shipping solo test](mac-current-solo.json) started the normal game twice in a new slot. The clock continued and food and water decreased on the second launch. Neither run showed a network socket during sampling. The [Shipping host test](mac-current-host.json) opened the world twice and exercised the single-writer lock and save recovery. The [Mac launcher](mac-launcher.json) also started two successive headless visitors through Launch Services and saved the camp on exit.
+
+The [Development solo test](mac-current-development.json) used a temporary copy signed without network entitlements. It kept the same executable UUID and packaged world. Both the first launch and the reload found the forest, sky, soldier, rifle and three traders. The installed Development app retains its multiplayer entitlements.
+
+The [editor multiplayer test](editor-admission.json) ran a server, restarted it and checked real game connections with four simultaneous clients. Every client saw all four survivors. A fifth received the full-crew message. A replacement invitation restored the builder's kit. The server rejected a retired invitation, a wrong key and a plain connection.
+
+In an earlier run one editor client reported 10.16 seconds without receiving packets while loading the world. The repeat staggered client startup, reduced competing compilation work and passed the same network assertions. The test restricted editor TCP listeners and used a loopback-only asset cache. These results do not establish frame rates or server capacity on other hardware.
+
+## Earlier 0.2.1 gameplay and access checks
+
+| Test | Observation |
+| --- | --- |
+| [Builds](mac-builds.json), [Development](mac-development.json) and [Shipping](mac-solo.json) | The first pair of arm64 apps passed signature and game data checks. Each saved a new solo game and loaded it on the next launch. |
+| [Launcher](mac-launcher.json) and [server recovery](mac-host.json) | Two headless clients opened in succession through macOS Launch Services. Quitting the first left the host running. A separate restart test restored generation 4, saved 7, recovered from 6 when 7 was incompatible and left two incompatible files untouched. |
+| [Joining a private camp](mac-admission.json) | The crew accepted four visitors. A fifth was turned away. Plain connections, a retired invitation and a wrong key were refused. A replacement invitation restored the returning survivor's kit. |
+| [Simulated network delay](mac-emulated.json) | The local Development processes ran with 35–55 ms of outgoing delay and 1% packet loss at each endpoint. This test does not measure an internet route. |
+| [Hosted world migration](mac-migration.json) | A previous four-player camp reopened with the same identity. The builder added a wall and deposited timber. A second player collected it after the builder left. A cold restart restored the foundation, storage, wall and separate inventories. All ten original files kept their hashes. |
+| [LAN migration](lan-migration.json), [crew](lan-crew.json) and [recovery](lan-recovery.json) | The peer-hosted path retained its separate saves. Five original files were unchanged. A damaged test world recovered from its earlier generation. |
+
+## Project and save migration
+
+The [asset audit](assets.json) read 3,048,592 serialized names in 26,898 packages. It found no previous identifiers in those name tables. The stored hashes for names containing `Salt` matched. The migration also checked 4,947 World Partition records and repaired 121. The [asset manifest](../../../UnrealAssets.sha256) covers those packages and 188 other local inputs. Both copies of the 0.1.0 playtest still matched their original file receipts.
+
+The [save reader test](upgrade.json) covered the previous settings format, a coastal save with a 15-minute clock and the editor host. We [repeated the coastal test](mac-coastal.json) after rebuilding the editor in the active checkout. Only the first load of the copy needed an import. A second load retained the clock and building count. Raw saves, visitor passes and invitations stay on the development Mac.
+
+The [50 field checks](field.json) exercised the cameras, menus, survival systems and construction tools. The [first-day route](route.json) covered 171.57 m and 13 checkpoints, including a reload. The [16 destruction checks](destruction.json) exercised collision, Chaos fragments, Niagara effects, collapse, repair and persistent damage. These editor tests stage positions and supplies and use disposable slots.
+
+From the project root on the development Mac, run the following checks with the licensed local content installed. Set `coastal_save` to a previous 15-minute coastal world. The test copies it before opening the game.
+
+```sh
+python3 -B Tools/Rylra/test_coastal_migration.py "$coastal_save"
+bash Tools/Rylra/verify.sh test
+bash Tools/Rylra/verify.sh destruction
+```
+
+See [Mac host tests](../../HostedCamps.md#reproduce-the-local-tests) and [Linux setup](../../LinuxServer.md) for reproduction steps.

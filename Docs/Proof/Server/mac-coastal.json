@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "map": "L_CoastalSurvival",
+  "original_unchanged": true,
+  "runs": [
+    {
+      "loaded": true,
+      "imported": true,
+      "buildings": 0,
+      "saved": true,
+      "elapsed_seconds": 3.3,
+      "clock_delta_minutes": 3.3,
+      "exit": 0
+    },
+    {
+      "loaded": true,
+      "imported": false,
+      "buildings": 0,
+      "saved": true,
+      "elapsed_seconds": 3.17,
+      "clock_delta_minutes": 3.17,
+      "exit": 0
+    }
+  ]
+}

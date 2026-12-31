@@ -59,7 +59,7 @@ This command defaults to loopback. Keep the state directory private and outside 
 
 ## Verify a migrated camp
 
-The migration test accepts a passing, isolated 0.2.0 four-player test report. It copies the original fixtures to fresh test slots and uses a Development client so it can drive real in-game interactions. The Linux host remains the Shipping executable.
+The migration test accepts a passing, isolated 0.2.0 four-player test report. Set `previous_report` to the directory containing its `online.json` and test saves. The test copies the original fixtures to fresh slots and drives a Development client against the Shipping server. It replaces the builder's invitation in the test copy while the host is stopped, checks that the returning builder still owns the same kit and tries the retired invitation, a wrong key and a plain connection.
 
 ```sh
 python3 -B Tools/Rylra/test_camp_migration.py "$previous_report" \

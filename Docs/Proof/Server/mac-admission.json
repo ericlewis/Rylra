@@ -1,0 +1,182 @@
+{
+  "host": "packaged game",
+  "transport": "DTLS",
+  "network": "loopback",
+  "processes": [
+    {
+      "role": "OnlineBuild",
+      "exit": 0,
+      "elapsed_s": 35.6,
+      "checks": [
+        "Invitation field is masked",
+        "OnlineBuild 0 Escape, pause, Friends menu and travel button",
+        "Shared world menu kept simulation running",
+        "OnlineBuild 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineBuild 2 Remote player requested foundation and storage",
+        "OnlineBuild 3 Server charged construction and builder deposited two timber",
+        "PASS OnlineBuild step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineVisit",
+      "exit": 0,
+      "elapsed_s": 19.4,
+      "checks": [
+        "OnlineVisit 0 Solo saved, travel requested",
+        "OnlineVisit 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineVisit 2 New visitor withdrew timber with the builder offline",
+        "PASS OnlineVisit step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "seed-server",
+      "exit": 0,
+      "elapsed_s": 63.6,
+      "checks": [
+        "OnlineSeed 0 First remote builder equipped at the meadow",
+        "OnlineSeed 1 Second remote visitor reached the crate"
+      ]
+    },
+    {
+      "role": "OnlineReturn",
+      "exit": 0,
+      "elapsed_s": 34.7,
+      "checks": [
+        "Invitation field is masked",
+        "OnlineReturn 0 Escape, pause, Friends menu and travel button",
+        "Shared world menu kept simulation running",
+        "OnlineReturn 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineReturn 2 Restored the shared base, crate and separate kit after process restart",
+        "PASS OnlineReturn step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineReturnPeer",
+      "exit": 0,
+      "elapsed_s": 17.9,
+      "checks": [
+        "OnlineReturnPeer 0 Solo saved, travel requested",
+        "OnlineReturnPeer 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineReturnPeer 2 Restored the shared base, crate and separate kit after process restart",
+        "PASS OnlineReturnPeer step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineRejectPlain",
+      "exit": 0,
+      "elapsed_s": 12.4,
+      "checks": [
+        "OnlineRejectPlain 0 Solo saved, travel requested",
+        "PASS OnlineRejectPlain step=1 Incorrect invitation refused"
+      ]
+    },
+    {
+      "role": "OnlineRejectToken",
+      "exit": 0,
+      "elapsed_s": 11.9,
+      "checks": [
+        "OnlineRejectToken 0 Solo saved, travel requested",
+        "PASS OnlineRejectToken step=1 Incorrect invitation refused"
+      ]
+    },
+    {
+      "role": "OnlineRejectKey",
+      "exit": 0,
+      "elapsed_s": 23.8,
+      "checks": [
+        "OnlineRejectKey 0 Solo saved, travel requested",
+        "PASS OnlineRejectKey step=1 Incorrect invitation refused"
+      ]
+    },
+    {
+      "role": "OnlineFull",
+      "exit": 0,
+      "elapsed_s": 13.4,
+      "checks": [
+        "OnlineFull 0 Solo saved, travel requested",
+        "PASS OnlineFull step=1 Fifth player refused"
+      ]
+    },
+    {
+      "role": "OnlineCrew0",
+      "exit": 0,
+      "elapsed_s": 36.8,
+      "checks": [
+        "OnlineCrew0 0 Solo saved, travel requested",
+        "OnlineCrew0 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew0 2 All four remote survivors visible",
+        "PASS OnlineCrew0 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew1",
+      "exit": 0,
+      "elapsed_s": 37.0,
+      "checks": [
+        "OnlineCrew1 0 Solo saved, travel requested",
+        "OnlineCrew1 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew1 2 All four remote survivors visible",
+        "PASS OnlineCrew1 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew2",
+      "exit": 0,
+      "elapsed_s": 37.0,
+      "checks": [
+        "OnlineCrew2 0 Solo saved, travel requested",
+        "OnlineCrew2 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew2 2 All four remote survivors visible",
+        "PASS OnlineCrew2 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "OnlineCrew3",
+      "exit": 0,
+      "elapsed_s": 37.0,
+      "checks": [
+        "OnlineCrew3 0 Solo saved, travel requested",
+        "OnlineCrew3 1 DTLS connected and crew replicated without a local host pawn",
+        "OnlineCrew3 2 All four remote survivors visible",
+        "PASS OnlineCrew3 step=99 Solo restored independently"
+      ]
+    },
+    {
+      "role": "restarted-server",
+      "exit": 0,
+      "elapsed_s": 144.5,
+      "checks": []
+    }
+  ],
+  "samples": [
+    {
+      "state": "empty",
+      "rss_MiB": 2131.3,
+      "cpu_percent": 41.6
+    },
+    {
+      "state": "builder_left",
+      "rss_MiB": 2240.5,
+      "cpu_percent": 2.5
+    },
+    {
+      "state": "empty",
+      "rss_MiB": 2127.2,
+      "cpu_percent": 38.9
+    },
+    {
+      "state": "four_visitors",
+      "rss_MiB": 2249.9,
+      "cpu_percent": 9.5
+    }
+  ],
+  "passed": true,
+  "uuid": "B29751E8-1CD9-37B1-B2EA-F4C25DE0C419",
+  "save_hashes": [
+    "d6dd4001f4b975da4efe1030b5d5bd655776cd440efad4d5c4ce8a5c60a8c7f5",
+    "adc188895354ce17fc1fb920a27a37bd095c7023a321b78bd620be0e221ca381"
+  ],
+  "failed_handshake_seconds": 12.009,
+  "reissued_invite_restored_kit_and_retired_invite_refused": true,
+  "no_invite_keys_in_logs": true
+}

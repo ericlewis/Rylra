@@ -59,6 +59,10 @@ The Mac preview is locally signed for development. Its game data is cooked from 
 
 ## Reproduce the local tests
 
+See the [0.2.1 results](Proof/Server/README.md) for the current packages, save migration and connection checks. The older results below describe the previous network version.
+
+Use the Shipping game for ordinary play. Development and editor runs can open a separate Unreal tracing listener even with the game bound to loopback. Run instrumentation on an isolated development machine. Both local launchers use Shipping clients.
+
 Run from the project root. The Shipping check uses the same local join path as the launcher. The Development checks use separate Gauntlet processes and disposable save slots. They launch local game windows when requested. The last command uses Unreal Editor as a dedicated server and editor game clients.
 
 ```sh

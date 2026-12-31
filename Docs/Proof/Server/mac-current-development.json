@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "version": "0.2.1",
+  "target": "Rylra",
+  "uuid": "9960010C-CBEA-3442-AD40-976F0AF3E21C",
+  "test_copy": "Same executable UUID and cooked data, signed locally with network entitlements removed for this solo test only",
+  "runs": [
+    {
+      "traders": [
+        "Mara",
+        "Rook",
+        "Vale"
+      ],
+      "run": "fresh",
+      "sky": true,
+      "station": true,
+      "forest": true,
+      "soldier": true,
+      "rifle": true,
+      "saved": true,
+      "restored": false,
+      "errors": [],
+      "gpu": "LogInit: OS: macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+      "pass": true
+    },
+    {
+      "traders": [
+        "Mara",
+        "Rook",
+        "Vale"
+      ],
+      "run": "reload",
+      "sky": true,
+      "station": true,
+      "forest": true,
+      "soldier": true,
+      "rifle": true,
+      "saved": true,
+      "restored": true,
+      "errors": [],
+      "gpu": "LogInit: OS: macOS 27.3 (26C60), CPU: Apple M5 Max, GPU: Apple M5 Max",
+      "pass": true
+    }
+  ]
+}

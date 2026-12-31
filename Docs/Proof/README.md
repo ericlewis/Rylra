@@ -1,5 +1,7 @@
 # Meadow Reach · Mac playtest
 
+For the current local build, see the [0.2.1 hosted camp, migration and gameplay checks](Server/README.md). The recordings and earlier playtest results below are retained for comparison.
+
 [Play Rylra](../../Rylra.app) · [Shared camps](Coop.md) · [Interactive replay](Replay.html) · [First day](First-Day.mp4) · [Highlights](Salt-Reach.mp4) · [Controls](../../README.md#controls)
 
 The game starts on the intake road in MAWI’s Meadow Forest. Press **Tab** to craft, **F** to build, **P** to switch cameras and **F5** to save. The current local Development build runs on Apple silicon. Press **Escape → Play with friends** to host or join a separate shared camp. The recordings and measurements below document the earlier solo build. Current network and regression results are in the [co-op report](Coop.md).
@@ -66,7 +68,7 @@ A temporary timing run with `-nosound` completed at 20.34 fps after wake. Additi
 
 ## Build record and other views
 
-[Build record](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Proof/build.json) · [Checksums](SHA256SUMS) · [Reproduction steps](../Production.md) · [Asset sources](../ArtSources.md) · [Fab comparison and V6 tests](../FabShortlist.md)
+[Build record](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Proof/build.json) · [Original checksums](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Proof/SHA256SUMS) · [Reproduction steps](../Production.md) · [Asset sources](../ArtSources.md) · [Fab comparison and V6 tests](../FabShortlist.md)
 
 UE 5.9.0 cooked 8,135 packages with zero errors and two gamepad-audio endpoint warnings. Both the game and editor compiled. UnrealBuildTool reported the installed Fab toolset’s undeclared ToolsetRegistry dependency during the editor rebuild. The installed engine plugins were left unchanged. The project’s Mac workspace resolved all 12 project references.
 

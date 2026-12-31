@@ -1,6 +1,6 @@
 # Hosted camps · 0.2.1 local preview
 
-Use [Play Linux Camp.command](../Play%20Linux%20Camp.command) for the [Linux dedicated server](LinuxServer.md) or [Play Local Camp.command](../Play%20Local%20Camp.command) for the independent Mac host. Both launch the [Shipping game](../Saved/OnlineCamp/Builds/Rylra.app) as a visitor. They keep separate worlds. There is no hosting bill. The public [itch.io build](https://ericlewis.itch.io/rylra-salt-reach) is still 0.1.0 and supports private LAN camps.
+Use [Play Linux Camp.command](../Play%20Linux%20Camp.command) for the [Linux dedicated server](LinuxServer.md) or [Play Local Camp.command](../Play%20Local%20Camp.command) for the independent Mac host. Both launch the Shipping game (`Saved/OnlineCamp/Builds/Rylra.app`) as a visitor. They keep separate worlds. There is no hosting bill. The public [itch.io build](https://ericlewis.itch.io/rylra-salt-reach) is still 0.1.0 and supports private LAN camps.
 
 ## Play on this Mac
 
@@ -90,7 +90,7 @@ All tests ran on one Apple silicon Mac. These were separate game processes. Ther
 | [Editor dedicated server](Proof/Hosted/dedicated.json) | The world loaded without a local player. Remote construction, storage, departure, a cold restart and both returns passed. Invalid credentials and a plain join were refused. |
 | [Development game](Proof/Hosted/development-package.json) and [online tests](Proof/Hosted/online.json) | The first player built a foundation and storage, spending 13 of 60 timber. They stored 2 and left. A second player took 1. After restart the builder had 45, the second player had 1 and the crate held 1. The replacement invitation restored the original visitor. The retired one failed. |
 | [Network emulation](Proof/Hosted/emulation.json) | Both ends confirmed [Unreal's packet settings](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-network-emulation-in-unreal-engine) of 35–55 ms outgoing delay and 1% packet loss. Four survivors saw each other and a fifth received the full-crew message. |
-| [LAN recovery](../Saved/PlaytestHistory/Pre-0.2.1/Docs/Proof/Hosted/lan-recovery.json) and [LAN crew](Proof/Hosted/lan-crew.json) | The original LAN flow retained its separate inventory, construction, duplicate refusal and server shutdown behavior. |
+| LAN recovery (`lan-recovery.json` in the local 0.2.0 archive) and [LAN crew](Proof/Hosted/lan-crew.json) | The original LAN flow retained its separate inventory, construction, duplicate refusal and server shutdown behavior. |
 
 Two idle Shipping server samples were 2,020 and 2,044 MiB resident memory, with 1.4% and 1.6% CPU reported by macOS. These are point samples on the development Mac. They do not set a minimum machine specification.
 

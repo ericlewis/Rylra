@@ -4,7 +4,7 @@
 
 The Mac icon depicts Intake 03, the radio mast and the forest at sunrise. Its vector source is [meadow.svg](../Tools/Rylra/meadow.svg). [app_icon.py](../Tools/Rylra/app_icon.py) uses rsvg-convert to regenerate the included Xcode asset catalog.
 
-The [loading screen background](../Tools/Rylra/Inventory/T_MeadowApproach.png) is an unedited 3024 × 1820 viewport capture from Meadow Reach. It shows the modular soldier at Intake 03. The [review tool](../Tools/Rylra/review.py) used its `approach` position with `-RylraHideHUD`. The [Field UI importer](../Tools/Rylra/Inventory/import_field.py) stores it as a nonstreaming BC7 texture. The game draws the title, activity indicator and session hint separately.
+The [loading screen](Proof/Coop/loading.jpeg) uses an unedited 3024 × 1820 viewport capture of the modular soldier at Intake 03. The [review tool](../Tools/Rylra/review.py) used its `approach` position with `-RylraHideHUD`. The [Field UI importer](../Tools/Rylra/Inventory/import_field.py) stores the local `Tools/Rylra/Inventory/T_MeadowApproach.png` source as a nonstreaming BC7 texture. The game draws the title, activity indicator and session hint separately.
 
 [foley.py](../Tools/Rylra/foley.py) synthesizes the field book, metal latch and fire sounds at 48 kHz. The book and latch mix cloth noise with damped resonances. The fire uses a loop of filtered noise and short pops. The three inline Sound Waves live under `Content/Rylra/Audio`. [weather_materials.py](../Tools/Rylra/weather_materials.py) builds the corresponding fire shader with upward-moving turbulence.
 
@@ -14,7 +14,7 @@ The pump, overhead pipe crossing, separators, corrugated pump house, return mast
 
 The [Horizon recipes](../Tools/Rylra/Horizon) are the source of the inspection drone, the health gauge, the illuminated supply cases and the depot decks. The original art study included a planetary sky, a ring, towers and raised transit. Those scenes are excluded from the playable layout. The ground tools in both cameras use the wooden axe and pick scans.
 
-The four transparent icon sheets are original built-in image generation outputs. [Resources](../Tools/Rylra/Inventory/T_Resources.png), [workshop](../Tools/Rylra/Inventory/T_Workshop.png), [gear](../Tools/Rylra/Inventory/T_Gear.png) and [construction](../Tools/Rylra/Inventory/T_Construction.png) each have a four-by-four UV grid. [Art.md](../Tools/Rylra/Inventory/Art.md) records the prompts. The character preview is a separate live Unreal scene capture.
+The [inventory](Proof/inventory.png) and [construction menu](Proof/build.png) use four original, generated icon sheets. Each contains a four-by-four UV grid. Their sources live under `Tools/Rylra/Inventory` as `T_Resources.png`, `T_Workshop.png`, `T_Gear.png` and `T_Construction.png`. [Art.md](../Tools/Rylra/Inventory/Art.md) records the prompts. The [asset manifest](../UnrealAssets.sha256) identifies the local originals. The character preview is a separate live Unreal scene capture.
 
 ## Fab content in the project
 

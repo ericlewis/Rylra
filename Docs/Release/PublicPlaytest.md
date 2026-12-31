@@ -1,6 +1,6 @@
 # Salt Reach for Apple silicon
 
-The original release receipts are preserved byte for byte under [local playtest history](../../Saved/PlaytestHistory/Pre-0.2.1/SHA256SUMS). Verification uses the names and hashes recorded at publication.
+The original release receipts are preserved byte for byte under `Saved/PlaytestHistory/Pre-0.2.1`. The archive contains the original `SHA256SUMS` and the release receipts under `Docs/Release`, including `Arm64Code.json`. Verification uses the names and hashes recorded at publication.
 
 ## Mac playtest 0.1.0
 
@@ -12,21 +12,21 @@ Published December 25, 2026 at 09:50 UTC by **ericlewis**. The project is public
 | --- | --- | --- | --- | --- |
 | 5748865 | `mac-arm64` | 21905047 | 2874223 | 0.1.0 |
 
-**Browser download** · [Published ZIP](../../Saved/Distribution/Browser/rylra-salt-reach-mac-arm64.zip) · [ZIP SHA-256](rylra-salt-reach-mac-arm64.zip.sha256)
+**Browser download** · [Get the published ZIP](https://ericlewis.itch.io/rylra-salt-reach) · `Saved/Distribution/Browser/rylra-salt-reach-mac-arm64.zip` · [ZIP SHA-256](rylra-salt-reach-mac-arm64.zip.sha256)
 
 Chrome downloaded 7,497,477,311 bytes from the published page while signed in as the publisher. The ZIP contained 54 files in 43 directories. Every file passed its CRC check and matched the size, SHA-256 and executable flag of the retrieved build. macOS libarchive also read the full 8,022,538,598 bytes. The ZIP retains Chrome’s quarantine attribute. The launch tests below used the Butler download. No date of birth was entered during the separate signed-out check.
 
-**Distribution copy** · [Game and player files](../../Saved/Distribution/Rylra-0.1.0-mac-arm64) · [Signed file manifest](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Release/MacDistribution.json) · [Signed app launch test](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Release/SignedSmoke.json) · [Co-op evidence](../Proof/Coop.md)
+**Distribution copy** · `Saved/Distribution/Rylra-0.1.0-mac-arm64` · `MacDistribution.json` · `SignedSmoke.json` · [Co-op evidence](../Proof/Coop.md)
 
 Apple accepted the Developer ID submission for build `61469031.0.35`. Xcode exported the notarized app. The 13 native libraries and application use hardened runtime and secure timestamps. The stapled ticket, Gatekeeper and macOS distribution checks passed. The 54-file distribution folder is 8,022,538,598 bytes.
 
-**Retrieved build** · [itch.io manifest](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Release/ItchDownload.json) · [Fresh launch and reload](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Release/DownloadedSmoke.json)
+**Retrieved build** · `ItchDownload.json` · `DownloadedSmoke.json`
 
 The authenticated Butler download matched all 54 source file hashes, including the stapled ticket and 14 cooked game files. Butler added executable permissions to five native libraries as shown in the upload preview. The two manifests record those flags separately. The retrieved app passed the same signature, ticket and distribution checks. It created a save, quit, reopened and continued the clock, hunger and thirst on an M5 Max. The test used its own save slot.
 
 The game runs without Unreal Editor. One to four players can use the same version on a trusted LAN or encrypted private VPN. The host saves the camp between sessions. There is no public matchmaking or hosted world service.
 
-The [Shipping co-op test](../Proof/Coop.md#shipping-playtest) used separate processes on one Mac. It covered guest return, duplicate refusal and persistence of the door state and inventory after restarting both apps. The retrieved build matches that candidate's executable UUID, [arm64 code sections](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Release/Arm64Code.json) (`__TEXT,__text` in the executable and 13 libraries) and [cooked game data](ShippingPaks.json). Running on separate physical Macs and connecting across a private VPN still need testing.
+The [Shipping co-op test](../Proof/Coop.md#shipping-playtest) used separate processes on one Mac. It covered guest return, duplicate refusal and persistence of the door state and inventory after restarting both apps. The retrieved build matches that candidate's executable UUID, arm64 code sections (`__TEXT,__text` in the executable and 13 libraries) and [cooked game data](ShippingPaks.json). Running on separate physical Macs and connecting across a private VPN still need testing.
 
 ### Distribution files
 
@@ -60,7 +60,9 @@ Add `--zip /path/to/download.zip` to the last command to verify a browser downlo
 
 ## Local review build
 
-[Shipping app](../../Saved/Playtest/0.1.0-rc5/Rylra.app) · [Review ZIP](../../Saved/Playtest/0.1.0-rc5/Rylra-0.1.0-mac-arm64-local.zip) · [SHA-256](Rylra-0.1.0-mac-arm64-local.zip.sha256) · [Bundle inventory](MacCandidate.json) · [Cooked file hashes](ShippingPaks.json)
+The app and review ZIP are local files in `Saved/Playtest/0.1.0-rc5`.
+
+`Rylra.app` · `Rylra-0.1.0-mac-arm64-local.zip` · [SHA-256](Rylra-0.1.0-mac-arm64-local.zip.sha256) · [Bundle inventory](MacCandidate.json) · [Cooked file hashes](ShippingPaks.json)
 
 The December 25 build targets Apple silicon and identifies itself as Rylra 0.1.0, build `61469031.0.35`. The archive contains one app. The minimum OS recorded in the bundle is macOS 14. Hardware and OS support still need to be qualified on other Macs.
 
@@ -73,7 +75,7 @@ The December 25 build targets Apple silicon and identifies itself as Rylra 0.1.0
 | macOS signature | Ad hoc. The app passed strict verification before and after extraction. The executable and 13 native libraries also passed individual signature checks. |
 | Sandbox | Client and server networking enabled, debugger access omitted |
 | Extracted contents | All 46 files match the reviewed bundle. The arm64 deployment targets are macOS 14 or earlier. |
-| Solo | [Fresh launch and reload](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Proof/Coop/shipping.json) continued the saved clock, food and water. |
+| Solo | Fresh launch and reload (`Docs/Proof/Coop/shipping.json` in the local archive) continued the saved clock, food and water. |
 | Co-op | [Shipping playtest](../Proof/Coop.md#shipping-playtest) verified a host, a returning guest, duplicate refusal, coordinated shutdown and a cold restart on one Mac. |
 | Use | Local development reference only. The distribution folder above contains the notarized game. |
 
@@ -102,7 +104,7 @@ The [notice inventory](ThirdParty.csv) records 35 direct references, 110 filenam
 
 ### Notice review priorities
 
-Start with dependencies that loaded in the [two Shipping sessions](../../Saved/PlaytestHistory/Pre-0.2.1/Docs/Proof/Coop/shipping.json). The [inventory](ThirdParty.csv) also includes statically linked code and assets that need separate review.
+Start with dependencies that loaded in the two Shipping sessions recorded in `Docs/Proof/Coop/shipping.json` in the local archive. The [inventory](ThirdParty.csv) also includes statically linked code and assets that need separate review.
 
 | Component | What to check |
 | --- | --- |

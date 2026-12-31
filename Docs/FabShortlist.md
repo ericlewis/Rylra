@@ -15,15 +15,15 @@ Fab’s signed-in Unreal Engine format panel listed the following on December 18
 
 ### What the owned V6 project showed
 
-I created a separate [V6 project](../Saved/FabReview/RylraV6/RylraV6.uproject) from the licensed library. Unreal 5.9.0 on Apple silicon compiled 363 Blueprints, including animation and widget Blueprints. There were zero compile errors, zero failed loads and one warning. The lobby control button's hover animation references a missing text widget. The [local review](../Saved/PlaytestHistory/Pre-0.2.1/Docs/FabReview/v6.json) records the checks and dependency counts. The [compiler excerpt](FabReview/v6-compile.log) includes the warning.
+I created a separate V6 project at `Saved/FabReview/RylraV6/RylraV6.uproject` from the licensed library. Unreal 5.9.0 on Apple silicon compiled 363 Blueprints, including animation and widget Blueprints. There were zero compile errors, zero failed loads and one warning. The lobby control button's hover animation references a missing text widget. The local review in `Saved/PlaytestHistory/Pre-0.2.1/Docs/FabReview/v6.json` records the checks and dependency counts. The compiler excerpt in `Docs/FabReview/v6-compile.log` includes the warning.
 
-The [offline play and network logs](FabReview/v6-local.log) cover V6's demo map on this Mac. I launched the installed editor in game mode without graphics, Steam or voice. The solo map reached its own survival game mode. It warned about a missing level actor, a duplicate animation slot and an empty completed-quests array.
+The offline play and network logs in `Docs/FabReview/v6-local.log` cover V6's demo map on this Mac. I launched the installed editor in game mode without graphics, Steam or voice. The solo map reached its own survival game mode. It warned about a missing level actor, a duplicate animation slot and an empty completed-quests array.
 
 I ran a listen server bound to loopback and joined it with another game process. The client joined, rejoined and joined again after restarting the host. In all three attempts the host reported an actor-channel failure for `BP_CarManager_C`. Each client also logged a failed actor spawn and a rejected weather change. The first host reported one connection timeout after the returning client had requested exit. All processes exited normally. These checks cover local connection setup. They leave driving, shared construction, permission enforcement, save restoration, dedicated servers and online matchmaking unproven. They cannot establish whether UMSE shares any of V6's issues.
 
 The V6 building component has 26 direct project dependencies, including its game instance, player inventory, game mode and server save. Following hard package references under `/Game` reaches 1,291 packages including the component, with 291 Blueprint packages. The cupboard, chest, mission component and buggy reach the same number. This counts references in the supplied editor project. It cannot predict RAM usage or how many assets ship in a cooked game. V6 and UMSE are different products. UMSE’s dependency graph is unknown.
 
-The [V6 engine configuration](../Saved/FabReview/RylraV6/Config/DefaultEngine.ini) also assigns different meanings to the same collision slots used in [Rylra](../Config/DefaultEngine.ini).
+The V6 engine configuration in `Saved/FabReview/RylraV6/Config/DefaultEngine.ini` also assigns different meanings to the same collision slots used in [Rylra](../Config/DefaultEngine.ini).
 
 | Custom channel | Rylra | V6 |
 | --- | --- | --- |

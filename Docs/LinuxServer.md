@@ -12,7 +12,7 @@ The Mac and Linux launchers each have a separate camp called `meadow`. Both defa
 ./Play\ Linux\ Camp.command --camp north --port 7781
 ```
 
-The launcher uses the [local Shipping client](../Saved/OnlineCamp/Builds/Rylra.app), [LinuxServer package](../Saved/LinuxCamp/Builds/LinuxServer) and local Docker image `rylra-ue-build:5.9`. It never pulls an image, rents a machine or opens a router port. The 0.1.0 public playtest uses an earlier network version.
+The launcher uses the local Shipping client (`Saved/OnlineCamp/Builds/Rylra.app`), server package (`Saved/LinuxCamp/Builds/LinuxServer`) and local Docker image `rylra-ue-build:5.9`. It never pulls an image, rents a machine or opens a router port. The 0.1.0 public playtest uses an earlier network version.
 
 ## Back up a world
 

@@ -4,6 +4,10 @@ These checks ran on one Apple silicon Mac. A separate game process played each s
 
 ## Current Mac packages
 
+| Pause menu | Join a camp |
+| --- | --- |
+| ![Salt Reach pause menu with Play with friends](pause.png) | ![Host a LAN camp or paste a private invitation to join a server](friends.png) |
+
 The [rebuilt applications](mac-current.json) use Shipping build `61469031.0.53` and Development build `61469031.0.54`. Both use project version 0.2.1. Each Mac cook completed 8,131 packages with zero errors. The two warnings were fallbacks for the gamepad speaker and vibration endpoints. The Android file server plugin was absent from both target receipts and packaging manifests. The retired token was absent from all 126 Shipping and 128 Development configuration files extracted from the archives.
 
 The [Shipping solo test](mac-current-solo.json) started the normal game twice in a new slot. The clock continued and food and water decreased on the second launch. Neither run showed a network socket during sampling. The [Shipping host test](mac-current-host.json) opened the world twice and exercised the single-writer lock and save recovery. The [Mac launcher](mac-launcher.json) also started two successive headless visitors through Launch Services and saved the camp on exit.

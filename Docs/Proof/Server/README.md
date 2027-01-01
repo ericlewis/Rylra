@@ -2,6 +2,12 @@
 
 These checks ran on one Apple silicon Mac. A separate game process played each survivor. All hosted connections used loopback. The [public download](../../Release/PublicPlaytest.md) remains on 0.1.0. Its network version cannot join this preview.
 
+## Linux save recovery
+
+The first Linux build mistook nonexistent files for damaged saves. A [Unix file size fix](../../../Tools/Rylra/Linux/ue-5.9-unix-file-size.patch) corrected all three failed lookups in seven file checks. A second test uncovered a cached game object that still used the previous reader. The build now compares source bytes and timestamps changed files when it copies them to Linux. The clean build's compiled call sites reference the current reader.
+
+The [eight recovery tests](linux-recovery.json) used the rebuilt server executable with the previous Linux cook. Intact snapshots loaded generation 7. Removing 1, 4, 12 or 64 bytes from that snapshot made the host load generation 6 with the visitor intact. In each case it replaced only the damaged file. Two truncated snapshots, two empty files and two solo saves all blocked startup and stayed byte-identical.
+
 ## Current Mac packages
 
 | Pause menu | Join a camp |

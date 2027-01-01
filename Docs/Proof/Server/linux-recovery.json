@@ -1,0 +1,90 @@
+{
+  "status": "pass",
+  "target": "RylraServer Linux Shipping",
+  "executable_sha256": "a1082496bf1ee65951759de606d036a9a71f794ee00023fb0a1b3fcabd450a17",
+  "scope": "Rebuilt executable with the preceding Linux cook, isolated generation 6 and 7 snapshots with one visitor",
+  "object_check": {
+    "checked": [
+      "OutlandsSurvivalComponent",
+      "RylraSaveReader"
+    ],
+    "uses_typed_reader": true,
+    "obsolete_reader_present": false,
+    "diagnostic_tracing_present": false,
+    "caller_sha256": "26460bfbbbed321335d536ed4d41656de85084cd1caa0f34580c448e4a820aee",
+    "reader_sha256": "0e4a81d6af90a44d5db19992e30d34e395e2e1e4c99c5979003b15bb13c57674",
+    "patched_engine_source_sha256": "788f05f408a2ce11fe0b7535386e86d7b91f55781e5175ff144e5d0e528feec9"
+  },
+  "translated_file_queries": {
+    "compiler": "Linux v26 clang 20.1.8",
+    "checks": 7,
+    "before_failures": 3,
+    "after_failures": 0
+  },
+  "trials": [
+    {
+      "input": "Newest snapshot missing 1 byte",
+      "loaded_generation": 6,
+      "generation_7_file_unchanged": false,
+      "generation_6_file_unchanged": true,
+      "visitor_restored": true,
+      "writes_blocked": false
+    },
+    {
+      "input": "Newest snapshot missing 4 bytes",
+      "loaded_generation": 6,
+      "generation_7_file_unchanged": false,
+      "generation_6_file_unchanged": true,
+      "visitor_restored": true,
+      "writes_blocked": false
+    },
+    {
+      "input": "Newest snapshot missing 12 bytes",
+      "loaded_generation": 6,
+      "generation_7_file_unchanged": false,
+      "generation_6_file_unchanged": true,
+      "visitor_restored": true,
+      "writes_blocked": false
+    },
+    {
+      "input": "Newest snapshot missing 64 bytes",
+      "loaded_generation": 6,
+      "generation_7_file_unchanged": false,
+      "generation_6_file_unchanged": true,
+      "visitor_restored": true,
+      "writes_blocked": false
+    },
+    {
+      "input": "Two empty files",
+      "loaded_generation": null,
+      "generation_7_file_unchanged": true,
+      "generation_6_file_unchanged": true,
+      "visitor_restored": null,
+      "writes_blocked": true
+    },
+    {
+      "input": "Two solo saves",
+      "loaded_generation": null,
+      "generation_7_file_unchanged": true,
+      "generation_6_file_unchanged": true,
+      "visitor_restored": null,
+      "writes_blocked": true
+    },
+    {
+      "input": "Both snapshots missing their last byte",
+      "loaded_generation": null,
+      "generation_7_file_unchanged": true,
+      "generation_6_file_unchanged": true,
+      "visitor_restored": null,
+      "writes_blocked": true
+    },
+    {
+      "input": "Two complete snapshots",
+      "loaded_generation": 7,
+      "generation_7_file_unchanged": true,
+      "generation_6_file_unchanged": false,
+      "visitor_restored": true,
+      "writes_blocked": false
+    }
+  ]
+}

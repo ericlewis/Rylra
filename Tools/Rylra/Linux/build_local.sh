@@ -53,9 +53,10 @@ mkdir -p /build/artifacts
 exec 9>/build/artifacts/rylra-build.lock
 flock -n 9 || { echo 'Another local build owns this volume.' >&2; exit 1; }
 build="$(mktemp -d /build/artifacts/local-XXXXXXXX)"
-# Both trees below are confined to the disposable build volume. Keep replaced
-# files with this run so a removed source cannot linger in the next build.
-rsync -a --no-owner --no-group --delete --backup --backup-dir="$build/previous" \
+# Compare actual source bytes. Give changed files a fresh timestamp on Linux
+# so an older checkout cannot leave a newer but stale object in the server.
+# Keep replaced files with this run inside the disposable build volume.
+rsync -a --checksum --no-times --no-owner --no-group --delete --backup --backup-dir="$build/previous" \
     --exclude='*.csproj.props' --exclude=Content/ --exclude=Intermediate/ --exclude=Saved/ \
     --exclude=Binaries/ --exclude=DerivedDataCache/ --exclude=__pycache__/ \
     --exclude='Build/Scripts/obj/' --exclude='Build/Scripts/uatobj/' \

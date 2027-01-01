@@ -1,0 +1,25 @@
+Rylra - Salt Reach @VERSION@
+Linux x86-64 dedicated camp
+
+Extract this entire folder. Keep it private. Use a normal user account with
+Python 3.10 or later. From this folder run
+
+    sha256sum --check --quiet SHA256SUMS
+    python3 -B Tools/Rylra/host_camp.py start --linux-server LinuxServer --camp meadow
+
+The server defaults to 127.0.0.1 on UDP port 7777. No VPN or cloud service
+is configured. A remote machine cannot reach this loopback address.
+Only matching @VERSION@ clients can join.
+
+Press Ctrl-C once and wait for a clean shutdown. Keep the same user, camp
+name and state directory across upgrades. State is stored outside the game.
+
+    ~/.local/share/Rylra/Saved/SaveGames/
+    ~/.local/share/Rylra/Saved/OnlineCamps/
+
+With the server stopped, back up both world snapshots and the private
+.access file together. Never put them in this archive or in source control.
+A visitor also needs the original visitor pass on their own computer.
+
+See Docs/LinuxServer.md and Docs/HostedCamps.md in the private project
+for migration, private invitations, replacement keys and hosting limits.

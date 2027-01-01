@@ -50,8 +50,11 @@ The [build script](../Tools/Rylra/Linux/build_local.sh) uses the licensed engine
 out="$PWD/Saved/LinuxCamp/Builds/$(date -u +%Y%m%d-%H%M%S)"
 bash Tools/Rylra/Linux/build_local.sh "$out"
 python3 -B Tools/Rylra/test_linux_server.py "$out/LinuxServer"
+python3 -B Tools/Rylra/Linux/archive_server.py "$out/LinuxServer"
 ./Play\ Linux\ Camp.command --stage "$out/LinuxServer"
 ```
+
+The [transfer tool](../Tools/Rylra/Linux/archive_server.py) checks Unreal's manifests, rejects stray files and links, then reads back every archive member. It places the archive and checksum beside the stage. Use `--output` with a fresh directory to keep an earlier copy. Run `python3 -B Tools/Rylra/Linux/test_archive_server.py` to exercise the packer without a game build.
 
 The host mounts game assets read-only. C++ and generated files live on the case-sensitive Linux volume. The build runs as the unprivileged builder account. The image contains the [Ubuntu build prerequisites](../Tools/Rylra/Linux/Dockerfile). It can be rebuilt locally with `docker build --platform linux/amd64 -t rylra-ue-build:5.9 Tools/Rylra/Linux`.
 

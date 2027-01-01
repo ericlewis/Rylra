@@ -12,44 +12,34 @@ import uuid
 
 import host_camp
 import local_linux_camp
-from smoke_online import check_join, read_world, require
+from smoke_online import check_join, read_world, require, verify_snapshots
 from smoke_shipping import read_float
 from test_coop import port_number
 
 
-def expect_refusal(stage, state, name, image, log):
+def expect_refusal(stage, state, name, image, log, reason):
     """Require an engine startup rejection, excluding Docker and port binding failures."""
     try:
         with local_linux_camp.running(stage, state, name, port_number(), image, log):
             raise AssertionError("A second writer or an invalid world reached readiness")
     except RuntimeError:
         output = log.read_text(errors="replace")
-        require("Camp stopped during startup." in output and "Camp ready." not in output,
+        require(reason in output and "Camp stopped during startup." in output and "Camp ready." not in output,
                 f"Unexpected startup failure. Inspect {log}")
 
 
 def check_recovery(stage, state, name, image, pair, solo, ready, report):
-    # The test owns both generations and the solo save. Keep the unmodified
-    # snapshots for inspection before simulating an interrupted final write.
-    originals = {p: p.read_bytes() for p in pair}
-    for path, data in originals.items():
-        (report / ("original-" + path.name)).write_bytes(data)
-    last, previous = sorted(pair, key=lambda p: read_world(p)[0], reverse=True)
-    generation, identity, _ = read_world(previous)
-    last.write_bytes(originals[last][:-1])
-    with local_linux_camp.running(stage, state, name, port_number(), image, report / "fallback.log"):
-        require(ready.is_file(), "Fallback world did not reach readiness")
-    recovered, restored, data = read_world(last)
-    require(restored == identity and recovered == generation + 1 and data.count(b"Inventory\0") == 1,
-            "Failed to recover the last intact world and visitor")
-    require(previous.read_bytes() == originals[previous], "The surviving snapshot changed during recovery")
-    wrong_class = solo.read_bytes()
-    require(b".OutlandsSaveGame\0" in wrong_class, "Expected an isolated solo save")
-    for path in pair:
-        path.write_bytes(wrong_class)
-    expect_refusal(stage, state, name, image, report / "wrong-class.log")
-    require(not ready.exists() and all(p.read_bytes() == wrong_class for p in pair), "Unreadable snapshots were overwritten")
-    return {"recovered_from": generation, "saved": recovered, "kept_previous": True, "incompatible_pair_blocked": True}
+    def restart(label):
+        with local_linux_camp.running(stage, state, name, port_number(), image, report / (label + ".log")):
+            require(ready.is_file(), "Fallback world did not reach readiness")
+
+    def refuse(label):
+        expect_refusal(stage, state, name, image, report / (label + ".log"), "are unreadable. Writes blocked.")
+
+    generation, recovered = verify_snapshots(pair, solo, ready, report, restart, refuse)
+    return {"recovered_from": generation, "saved": recovered, "kept_previous": True,
+            "replaced_truncated": True, "truncated_pair_blocked": True,
+            "incompatible_pair_blocked": True, "empty_pair_blocked": True}
 
 
 def run(stage, app, image):
@@ -86,11 +76,12 @@ def run(stage, app, image):
                 generation, world, _ = max(read_world(p) for p in pair if p.exists())
                 current = saves / ("Rylra_Visitor_"+world+".sav")
                 if iteration==1:
+                    require(generation == 1, "A blank camp must start at generation one")
                     require(not current.exists() and not current.is_symlink(), "Test visitor already exists")
                     guest = current
                     marker = ready.read_bytes()
                     initial = {p: p.read_bytes() for p in pair if p.exists()}
-                    expect_refusal(stage, state, name, image, report / "duplicate.log")
+                    expect_refusal(stage, state, name, image, report / "duplicate.log", "[Rylra online] Start refused.")
                     require(ready.read_bytes() == marker and proc.poll() is None, "Competing writer displaced this host")
                     require(initial == {p: p.read_bytes() for p in pair if p.exists()}, "Duplicate startup changed the camp")
                 else:
@@ -104,21 +95,24 @@ def run(stage, app, image):
                 before = max(read_world(p) for p in pair if p.exists())
                 time.sleep(4)
             require(not ready.exists(), "Stale server readiness marker")
+            require("Handshaking completed" in log.read_text(errors="replace"), "Missing Linux DTLS handshake")
             saved, restored, data = max(read_world(p) for p in pair)
             require(saved>generation and world==restored and data.count(b"Inventory\0")==1, "Camp or pack changed identity")
             hour = read_float(data,"TimeOfDayHours")
             require(abs(hour-read_float(before[2],"TimeOfDayHours"))<.001, "Clock advanced while empty")
             require(not history or hour>history[-1]["hour"], "Clock failed to resume")
-            history.append({"loaded":generation,"saved":saved,"hour":hour,"visitor_packs":1})
+            history.append({"loaded":generation,"saved":saved,"hour":hour,"visitor_packs":1,"dtls_connected":True})
         recovery = check_recovery(stage, state, name, image, pair, solo, ready, report)
         digest = hashlib.sha256()
         with server.open("rb") as f:
             for block in iter(lambda: f.read(1024**2), b""):
                 digest.update(block)
         tokens = [k.split(b".")[1] for k in access.read_bytes().splitlines()]
-        for path in report.glob("*.log"):
+        for path in report.rglob("*.log"):
             body=path.read_bytes().upper()
             require(not any(key in body for key in tokens),"A private key reached a server or client log")
+            require(b"FATAL ERROR:" not in body and b"ENSURE CONDITION FAILED" not in body,
+                    f"Runtime failure in {path.name}")
         result = {"passed":True,"target":"RylraServer","platform":"Linux x86-64","bind":"Mac loopback",
                   "server_sha256":digest.hexdigest(),"clock_paused_while_empty":True,
                   "no_invite_keys_in_logs":True,"single_writer":True,"replaced_stale_marker":True,

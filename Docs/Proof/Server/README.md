@@ -10,7 +10,9 @@ These checks ran on one Apple silicon Mac. A separate game process played each s
 
 The [rebuilt applications](mac-current.json) use Shipping build `61469031.0.53` and Development build `61469031.0.54`. Both use project version 0.2.1. Each Mac cook completed 8,131 packages with zero errors. The two warnings were fallbacks for the gamepad speaker and vibration endpoints. The Android file server plugin was absent from both target receipts and packaging manifests. The retired token was absent from all 126 Shipping and 128 Development configuration files extracted from the archives.
 
-The [Shipping solo test](mac-current-solo.json) started the normal game twice in a new slot. The clock continued and food and water decreased on the second launch. Neither run showed a network socket during sampling. The [Shipping host test](mac-current-host.json) opened the world twice and exercised the single-writer lock and save recovery. The [Mac launcher](mac-launcher.json) also started two successive headless visitors through Launch Services and saved the camp on exit.
+The [Shipping solo test](mac-current-solo.json) started the normal game twice in a new slot. The clock continued and food and water decreased on the second launch. Neither run showed a network socket during sampling. The [Mac launcher](mac-launcher.json) started two successive headless visitors through Launch Services and saved the camp on exit.
+
+The [Shipping host test](mac-current-host.json) refused a second writer. It recovered from a newer snapshot missing its last byte and from a newer snapshot containing a solo world. The intact generation stayed byte-identical in both cases. Three pairs of unusable snapshots were tested separately. Two truncated files, two solo worlds and two empty files all blocked startup without a write.
 
 The [Development solo test](mac-current-development.json) used a temporary copy signed without network entitlements. It kept the same executable UUID and packaged world. Both the first launch and the reload found the forest, sky, soldier, rifle and three traders. The installed Development app retains its multiplayer entitlements.
 

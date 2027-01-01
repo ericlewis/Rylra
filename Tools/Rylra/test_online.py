@@ -269,7 +269,7 @@ class Trial:
         for path in self.pair + list((self.saved / "SaveGames").glob(self.slot + "*.sav")):
             if path.is_file() and not path.is_symlink():
                 path.rename(self.report / path.name)
-        for log in self.report.glob("*.log"):
+        for log in self.report.rglob("*.log"):
             data = log.read_text(errors="replace").upper()
             if any(secret in data for secret in self.secrets):
                 self.results["passed"] = False

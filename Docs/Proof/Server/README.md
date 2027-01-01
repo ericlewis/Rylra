@@ -2,7 +2,20 @@
 
 These checks ran on one Apple silicon Mac. A separate game process played each survivor. All hosted connections used loopback. The [public download](../../Release/PublicPlaytest.md) remains on 0.1.0. Its network version cannot join this preview.
 
-## Linux save recovery
+## Linux dedicated server
+
+The [x86-64 Shipping build](linux-build.json) cooked 8,130 packages for Meadow Reach with zero errors. The three warnings concerned the read-only developer directory and two gamepad audio endpoints. The staged executable matched the linked target. The packaging check verified all three pak archives and read 136 configuration files. The installed package contains 28 files and occupies 1,425,003,238 bytes.
+
+| Check | Observed result |
+| --- | --- |
+| [Shipping Mac client](linux-host.json) | Both DTLS handshakes completed. The first run saved generation 4. The next process loaded 4 and saved 7 with the same world and one visitor pack. Time stopped while nobody was connected. |
+| [Restart and recovery](linux-host.json) | A duplicate host was refused, a stale readiness file was replaced and an intact generation 6 survived recovery. Two truncated files, two empty files and two solo saves each blocked writes. |
+| [Mac launcher](linux-launcher.json) | Launch Services opened two headless game clients in succession with a disposable slot. Both joined the same Linux host. The visitor returned with their kit, and the server saved and stopped. |
+| [Transfer copy](linux-transfer.json) | All 31 archive members were read back. In a separate Linux container with external networking disabled and no project or engine mount, the extracted server kept its four access keys and reopened the same camp on its second start. |
+
+See [playing locally and moving the server](../../LinuxServer.md) for the launcher, save paths and archive checksum.
+
+### Recovery regression
 
 The first Linux build mistook nonexistent files for damaged saves. A [Unix file size fix](../../../Tools/Rylra/Linux/ue-5.9-unix-file-size.patch) corrected all three failed lookups in seven file checks. A second test uncovered a cached game object that still used the previous reader. The build now compares source bytes and timestamps changed files when it copies them to Linux. The clean build's compiled call sites reference the current reader.
 

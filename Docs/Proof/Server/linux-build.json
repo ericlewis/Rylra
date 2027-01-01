@@ -1,0 +1,76 @@
+{
+  "target": {
+    "TargetName": "RylraServer",
+    "TargetType": "Server",
+    "Platform": "Linux",
+    "Architecture": "x64",
+    "Configuration": "Shipping",
+    "Version": {
+      "MajorVersion": 5,
+      "MinorVersion": 9,
+      "PatchVersion": 0,
+      "Changelist": 61469031,
+      "CompatibleChangelist": 0,
+      "IsLicenseeVersion": 0,
+      "IsPromotedBuild": 1,
+      "BranchName": "UE5",
+      "BuildId": "61469031"
+    },
+    "bytes": 397259624,
+    "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=0377a8bf8465b7fffd6433d107b152da110c3a8b, with debug_info, not stripped",
+    "raw_binary_sha256": "a1082496bf1ee65951759de606d036a9a71f794ee00023fb0a1b3fcabd450a17",
+    "dtls_compiled": true,
+    "android_file_server_in_target": false,
+    "dependencies_resolved_in_builder": true
+  },
+  "engine_revision": "3eff67728f3af055923319b71972e86b39cc77bd",
+  "source_inputs_checked": 940,
+  "source_differences": 0,
+  "platform": "Linux x86-64",
+  "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=0377a8bf8465b7fffd6433d107b152da110c3a8b, with debug_info, not stripped",
+  "executable_sha256": "a1082496bf1ee65951759de606d036a9a71f794ee00023fb0a1b3fcabd450a17",
+  "linked_build_id_matches": true,
+  "staged_dependencies_resolved": true,
+  "ufs_manifest_entries": 13327,
+  "files": 28,
+  "bytes": 1425003238,
+  "config_readback": {
+    "package": "linux-07",
+    "config_files": 136,
+    "project_configs": 14,
+    "archives_tested": 3,
+    "previous_names_in_paths_or_config": 0,
+    "project_version": "0.2.1",
+    "dtls_handler": true,
+    "meadow_reach": true
+  },
+  "android_file_server_in_manifest": false,
+  "containers": {
+    "global.ucas": "7448c301d610ff05d5e810a9b6ef7353c5e6f5378c202d2bd96a44e8b041c2bf",
+    "global.utoc": "6921aa7d39a961898ae7eaf9d53ab4aa59933e67e8fc1317d0bc1eeaaff8b4d8",
+    "pakchunk0-LinuxServer.pak": "5936e24ad843bd44cbc445086581ec46698df51dacf30e9d1374fd6229914d17",
+    "pakchunk0-LinuxServer.ucas": "5a729e9d93c6cdecfe04647be69cea9aef295013990955ee782714942a3c5e7d",
+    "pakchunk0-LinuxServer.utoc": "0c32fcfbe63433f2a40b8c38fcb72257ef9b365af88912d1d7a5e296a3ebb036",
+    "pakchunk1-LinuxServer.pak": "e4d586ed575d5e5bce08e1f9f56352c827343bb132ac622b870f1d29801405c8",
+    "pakchunk1-LinuxServer.ucas": "64a34a2f18098c5ec170fd2cb30238f4d3fb3645a00fc6ed28a5f65c97cd8d6a",
+    "pakchunk1-LinuxServer.utoc": "b2247ed9fb7ac9934aad277deba5155ccb808677ba74b9be1e463210f445be68",
+    "pakchunk2-LinuxServer.pak": "8740854b3f8984cafd156bad24922bdce14e4ab79533c888a4f5544bb9bc0622",
+    "pakchunk2-LinuxServer.ucas": "320038386873ca1d56727f12003712cfc8dfd670df3468bd5fa699c48b659d9b",
+    "pakchunk2-LinuxServer.utoc": "70c2e79f74e43e3eff75b2b888726269e8ac2d95e0a60112b7f4160471644428"
+  },
+  "engine_patch": "Tools/Rylra/Linux/ue-5.9-unix-file-size.patch",
+  "engine_patch_sha256": "5919451ed5232a5a1e324ecfef89565f2cfe4c3a24893c5a74ac204f3ab9cdc5",
+  "cook": {
+    "map": "L_MeadowReach",
+    "packages": 8130,
+    "errors": 0,
+    "warnings": [
+      "Read-only developer folder",
+      "Gamepad speaker fallback",
+      "Gamepad vibration fallback"
+    ]
+  },
+  "asset_manifest_sha256": "4a193d8d6dcea21305f7c76431960168c67da6606b06eb23bfb8fcfbacc4d1c4",
+  "retired_android_token_in_extracted_settings": false,
+  "status": "pass"
+}

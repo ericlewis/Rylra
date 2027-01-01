@@ -1,0 +1,31 @@
+{
+  "archive": {
+    "name": "Rylra-0.2.1-server-linux-x86_64.tar.gz",
+    "bytes": 1105548998,
+    "sha256": "36c7b9646491ca0d8fca71487995637c8728c3fed73b350e82a44eb6ad997e58",
+    "regular_files_verified": 31,
+    "bundled_host_sha256": "69a974f3462f2ed412fa7af045322d022cb9260032e92ba9994e5890827e8389"
+  },
+  "extracted": {
+    "passed": true,
+    "checked_payload_hashes": true,
+    "no_project_or_engine_mount": true,
+    "network": "isolated container, loopback UDP 7777",
+    "uid": 1000,
+    "default_save_path": true,
+    "same_world": true,
+    "private_invites_preserved": true,
+    "runs": [
+      {
+        "loaded": 1,
+        "saved": 2,
+        "exit": 0
+      },
+      {
+        "loaded": 2,
+        "saved": 3,
+        "exit": 0
+      }
+    ]
+  }
+}

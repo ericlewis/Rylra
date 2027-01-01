@@ -14,6 +14,8 @@ The itch.io page has an 18+ content check. Allow 17 GB for the ZIP and extracted
 
 Double-click **[Play Linux Camp.command](Play%20Linux%20Camp.command)** in Finder to play on the dedicated server with the local Docker engine running. **[Play Local Camp.command](Play%20Local%20Camp.command)** starts the Mac host. Each has its own world. Both launchers open the game and join automatically. Use one at a time on the default port.
 
+The [Linux server tests](Docs/Proof/Server/README.md#linux-dedicated-server) cover encrypted Mac connections, cold restarts and damaged saves. The [private transfer copy](Docs/LinuxServer.md#private-linux-transfer-copy) includes the server and launcher for a separate Linux machine.
+
 Quit the game and leave Terminal open to keep the camp running. Press **Return** there to rejoin or **Q** then **Return** to save and stop. Reopening the same launcher resumes the same camp. See [Linux server setup and saves](Docs/LinuxServer.md) before moving a world between hosts.
 
 This preview costs $0 and uses loopback. Only this Mac can reach it. The local 0.2.1 app in `Saved/OnlineCamp/Builds` also accepts encrypted server invitations under **Escape → Play with friends → Paste invitation → Join camp**. A reachable host and matching 0.2.1 clients are required to play remotely. No cloud instance is running. See [hosted camps](Docs/HostedCamps.md) for access, saves, tests and limitations.

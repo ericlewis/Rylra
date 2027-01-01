@@ -1,0 +1,21 @@
+{
+  "launcher": "linux",
+  "version": "0.2.1",
+  "passed": true,
+  "mac_launch_services": true,
+  "headless": true,
+  "runs": [
+    {
+      "connected": true,
+      "saved_generation": 2,
+      "one_visitor_pack": true
+    },
+    {
+      "connected": true,
+      "saved_generation": 4,
+      "one_visitor_pack": true
+    }
+  ],
+  "preserved_guest": true,
+  "server_stopped": true
+}

@@ -14,6 +14,22 @@ The Mac and Linux launchers each have a separate camp called `meadow`. Both defa
 
 The launcher uses the local Shipping client (`Saved/OnlineCamp/Builds/Rylra.app`), server package (`Saved/LinuxCamp/Builds/LinuxServer`) and local Docker image `rylra-ue-build:5.9`. It never pulls an image, rents a machine or opens a router port. The 0.1.0 public playtest uses an earlier network version.
 
+## Private Linux transfer copy
+
+The development Mac keeps the verified archive and its checksum under `Saved/LinuxCamp/Builds`. The [archive check](Proof/Server/linux-transfer.json) covers a clean extraction, two Linux starts and a cold restore. The game, launcher and notices are included. The host's world and invitation keys live separately.
+
+For a local x86-64 Linux test, put the archive and [checksum file](Proof/Server/Rylra-0.2.1-server-linux-x86_64.tar.gz.sha256) in a new directory. As an ordinary user with Python 3.10 or later, run the following there.
+
+```sh
+sha256sum --check Rylra-0.2.1-server-linux-x86_64.tar.gz.sha256
+tar -xzf Rylra-0.2.1-server-linux-x86_64.tar.gz
+cd Rylra-0.2.1-server
+sha256sum --check --quiet SHA256SUMS
+python3 -B Tools/Rylra/host_camp.py start --linux-server LinuxServer --camp meadow
+```
+
+This uses `127.0.0.1:7777` on the Linux machine and saves to `~/.local/share/Rylra/Saved`. Stop with **Control-C**. The [Mac launcher](../Play%20Linux%20Camp.command) handles the local container's port mapping when playing on this Mac.
+
 ## Back up a world
 
 Stop the server first. Open the following location with Finder's **Go to Folder**.

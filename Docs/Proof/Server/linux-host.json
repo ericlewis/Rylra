@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "target": "RylraServer",
+  "platform": "Linux x86-64",
+  "bind": "Mac loopback",
+  "server_sha256": "a1082496bf1ee65951759de606d036a9a71f794ee00023fb0a1b3fcabd450a17",
+  "clock_paused_while_empty": true,
+  "no_invite_keys_in_logs": true,
+  "single_writer": true,
+  "replaced_stale_marker": true,
+  "runs": [
+    {
+      "loaded": 1,
+      "saved": 4,
+      "hour": 7.324361324310303,
+      "visitor_packs": 1,
+      "dtls_connected": true
+    },
+    {
+      "loaded": 4,
+      "saved": 7,
+      "hour": 7.399184226989746,
+      "visitor_packs": 1,
+      "dtls_connected": true
+    }
+  ],
+  "recovery": {
+    "recovered_from": 6,
+    "saved": 7,
+    "kept_previous": true,
+    "replaced_truncated": true,
+    "truncated_pair_blocked": true,
+    "incompatible_pair_blocked": true,
+    "empty_pair_blocked": true
+  }
+}

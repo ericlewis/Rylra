@@ -15,6 +15,20 @@ The [x86-64 Shipping build](linux-build.json) cooked 8,130 packages for Meadow R
 
 See [playing locally and moving the server](../../LinuxServer.md) for the launcher, save paths and archive checksum.
 
+### A four-player camp after migration
+
+The [migration run](linux-migration.json) used four returning characters from a 0.2.0 Mac test camp. The Linux Shipping server read both older snapshots. The clients ran on the Mac in editor game mode so the test could drive the normal menu, construction and inventory actions. These images came from that run.
+
+| Returning to the existing camp | After building a wall and restarting Linux |
+| --- | --- |
+| ![Original timber foundation and shared storage at the pumping station](linux-before.png) | ![The returning builder sees the new wall on the original foundation, with their inventory restored](linux-return.png) |
+
+The builder spent six timber on the wall and deposited one in the crate. A second player withdrew it while the builder was offline. After the server restarted, the builder had 38 timber, the second player had 2 and the crate held 1. The foundation, wall and storage persisted. The world advanced from save generation 14 to 23, then to 34. All ten original files kept their hashes.
+
+Each of the four clients saw all four survivors. The server refused a fifth player, an unencrypted connection, the retired invitation and a wrong key. The replacement invitation restored the builder's original pack.
+
+The Linux process used 1,543.4 MiB of resident memory at the four-player sample. The highest recorded usage was 1,860.6 MiB. These measurements came from the x86-64 process under translation on Apple silicon. They exclude the rest of the virtual machine and do not establish a minimum cloud specification.
+
 ### Recovery regression
 
 The first Linux build mistook nonexistent files for damaged saves. A [Unix file size fix](../../../Tools/Rylra/Linux/ue-5.9-unix-file-size.patch) corrected all three failed lookups in seven file checks. A second test uncovered a cached game object that still used the previous reader. The build now compares source bytes and timestamps changed files when it copies them to Linux. The clean build's compiled call sites reference the current reader.

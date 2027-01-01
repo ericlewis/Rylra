@@ -84,11 +84,13 @@ This command defaults to loopback. Keep the state directory private and outside 
 
 ## Verify a migrated camp
 
-The migration test accepts a passing, isolated 0.2.0 four-player test report. Set `previous_report` to the directory containing its `online.json` and test saves. The test copies the original fixtures to fresh slots and drives a Development client against the Shipping server. It replaces the builder's invitation in the test copy while the host is stopped, checks that the returning builder still owns the same kit and tries the retired invitation, a wrong key and a plain connection.
+The [migration test](Proof/Server/README.md#a-four-player-camp-after-migration) accepts a passing, isolated 0.2.0 four-player test report. Set `previous_report` to the directory containing its `online.json` and test saves. The test copies the original fixtures to fresh slots and drives Mac editor clients against the Linux Shipping server. It replaces the builder's invitation in the test copy while the host is stopped, checks that the returning builder still owns the same kit and tries the retired invitation, a wrong key and a plain connection.
 
 ```sh
 python3 -B Tools/Rylra/test_camp_migration.py "$previous_report" \
-  --app "$PWD/Rylra.app" --linux-server "$PWD/Saved/LinuxCamp/Builds/LinuxServer" --crew --render
+  --linux-server "$PWD/Saved/LinuxCamp/Builds/LinuxServer" --crew --render
 ```
+
+Use `--app "$PWD/Rylra.app"` for the packaged Development client on an isolated test machine. The recorded editor run restricted TCP listeners for Unreal's diagnostics and used an existing loopback asset cache. The ordinary [Shipping client tests](Proof/Server/linux-host.json) use the installed app.
 
 Keep the raw reports private. They contain game logs and disposable visitor passes. For a future public endpoint, first check a matching client from a second physical network, back up the state, verify recovery and approve the monthly cost. This local setup has no public endpoint.

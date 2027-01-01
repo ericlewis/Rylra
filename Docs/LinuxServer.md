@@ -6,6 +6,10 @@ Start OrbStack and double-click [Play Linux Camp.command](../Play%20Linux%20Camp
 
 Build with **F**. Quit the game, leave Terminal open and press **Return** to reconnect. To test a cold restart, quit the game and press **Q** then **Return** in Terminal. Wait for the server to finish saving before launching it again. The world remains available while the server and Mac stay awake. If the Mac goes offline, players lose access until the host is back.
 
+![The packaged Mac game at Intake 03 after rejoining the local Linux server](Proof/Server/linux-shipping.png)
+
+The [rendered launcher check](Proof/Server/linux-rendered.json) used the installed Mac Shipping app twice. This is the game window from the second connection.
+
 The Mac and Linux launchers each have a separate camp called `meadow`. Both default to port 7777. To use another camp or port, run the following from the project directory.
 
 ```sh

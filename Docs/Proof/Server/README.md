@@ -10,7 +10,7 @@ The [x86-64 Shipping build](linux-build.json) cooked 8,130 packages for Meadow R
 | --- | --- |
 | [Shipping Mac client](linux-host.json) | Both DTLS handshakes completed. The first run saved generation 4. The next process loaded 4 and saved 7 with the same world and one visitor pack. Time stopped while nobody was connected. |
 | [Restart and recovery](linux-host.json) | A duplicate host was refused, a stale readiness file was replaced and an intact generation 6 survived recovery. Two truncated files, two empty files and two solo saves each blocked writes. |
-| [Mac launcher](linux-launcher.json) | Launch Services opened two headless game clients in succession with a disposable slot. Both joined the same Linux host. The visitor returned with their kit, and the server saved and stopped. |
+| [Mac launcher](linux-launcher.json) and [rendered repeat](linux-rendered.json) | Launch Services opened the Shipping app twice without rendering and twice with a [visible game window](linux-shipping.png). Each pair connected to its own disposable camp. The same visitor returned, both handshakes completed, and each server saved and stopped. |
 | [Transfer copy](linux-transfer.json) | All 31 archive members were read back. In a separate Linux container with external networking disabled and no project or engine mount, the extracted server kept its four access keys and reopened the same camp on its second start. |
 
 See [playing locally and moving the server](../../LinuxServer.md) for the launcher, save paths and archive checksum.

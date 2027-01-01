@@ -60,6 +60,14 @@ rsync -a --no-owner --no-group --delete --backup --backup-dir="$build/previous" 
     --exclude=Binaries/ --exclude=DerivedDataCache/ --exclude=__pycache__/ \
     --exclude='Build/Scripts/obj/' --exclude='Build/Scripts/uatobj/' \
     /source/{Source,Plugins,Config,Build,Platforms,Tools,Rylra.uproject} ./
+# Use only the isolated engine volume. A failed stat can modify its output
+# under x86 translation and make a missing save look like a damaged one.
+fix="$PWD/Tools/Rylra/Linux/ue-5.9-unix-file-size.patch"
+if ! git -C /build/engine apply --reverse --check "$fix" 2>/dev/null; then
+    git -C /build/engine apply --check "$fix"
+    cp /build/engine/Engine/Source/Runtime/Core/Private/Unix/UnixPlatformFile.cpp "$build/UnixPlatformFile.cpp.original"
+    git -C /build/engine apply "$fix"
+fi
 bash Tools/Rylra/package_linux_server.sh "$build/packaged"
 rsync -a --no-owner --no-group --safe-links "$build/packaged/LinuxServer" /export/
 BUILD

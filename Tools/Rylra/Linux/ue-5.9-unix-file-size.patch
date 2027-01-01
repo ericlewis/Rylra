@@ -1,0 +1,25 @@
+diff --git a/Engine/Source/Runtime/Core/Private/Unix/UnixPlatformFile.cpp b/Engine/Source/Runtime/Core/Private/Unix/UnixPlatformFile.cpp
+--- a/Engine/Source/Runtime/Core/Private/Unix/UnixPlatformFile.cpp
++++ b/Engine/Source/Runtime/Core/Private/Unix/UnixPlatformFile.cpp
+@@ -1097,14 +1097,9 @@ int64 FUnixPlatformFile::FileSize(const TCHAR* Filename)
+ #endif
+-
+-	struct stat FileInfo;
+-	FileInfo.st_size = -1;
+-	if (stat(TCHAR_TO_UTF8(*CaseSensitiveFilename), &FileInfo) != -1)
+-	{
+-		// make sure to return -1 for directories
+-		if (S_ISDIR(FileInfo.st_mode))
+-		{
+-			FileInfo.st_size = -1;
+-		}
+-	}
+-	return FileInfo.st_size;
++
++	struct stat FileInfo;
++	if (stat(TCHAR_TO_UTF8(*CaseSensitiveFilename), &FileInfo) == -1 || S_ISDIR(FileInfo.st_mode))
++	{
++		return -1;
++	}
++	return FileInfo.st_size;
+ }

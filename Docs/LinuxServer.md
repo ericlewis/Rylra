@@ -39,6 +39,8 @@ python3 -B Tools/Rylra/test_linux_server.py "$out/LinuxServer"
 
 The host mounts game assets read-only. C++ and generated files live on the case-sensitive Linux volume. The build runs as the unprivileged builder account. The image contains the [Ubuntu build prerequisites](../Tools/Rylra/Linux/Dockerfile). It can be rebuilt locally with `docker build --platform linux/amd64 -t rylra-ue-build:5.9 Tools/Rylra/Linux`.
 
+The local build applies a [Unix file size fix](../Tools/Rylra/Linux/ue-5.9-unix-file-size.patch) to the private Linux engine volume. It saves the original file in that build's artifact directory. The engine on the Mac stays unchanged. In UE 5.9.0 a failed `stat` could leave a positive size in the output buffer under x86 translation. On a new camp this made both absent snapshots look damaged. The fix checks the return value before reading that buffer. Missing files and existing zero-byte saves remain distinct.
+
 ## Build on native Linux
 
 Use a licensed [engine source checkout](https://www.unrealengine.com/ue-on-github) at `5.9.0-release`, commit `3eff67728f3af055923319b71972e86b39cc77bd`. Follow Epic's [Linux setup](https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-requirements-for-unreal-engine) and [dedicated server instructions](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-dedicated-servers-in-unreal-engine). Complete engine setup as an ordinary user.
@@ -47,9 +49,13 @@ If filtering dependencies for disk space, keep `Engine/Platforms/Wasm/Source/Thi
 
 The matching Mac install uses network changelist 61469031. On a pristine source archive of that exact release with an unset changelist, use Epic's `Engine/Extras/Containers/Dockerfiles/linux/dev-slim/set-changelist.py` to populate `Engine/Build/Build.version` before compiling. A different engine revision needs a matching client rebuild. The normal engine and project version checks remain enabled.
 
+Use a dedicated Linux engine checkout for Rylra. From the project root, apply the file size fix once to that checkout before compiling. The Docker build above handles this step automatically.
+
 ```sh
 export UE_ROOT=/path/to/UnrealEngine
 export LINUX_MULTIARCH_ROOT=/path/to/v26_clang-20.1.8-rockylinux8
+git -C "$UE_ROOT" apply --check "$PWD/Tools/Rylra/Linux/ue-5.9-unix-file-size.patch"
+git -C "$UE_ROOT" apply "$PWD/Tools/Rylra/Linux/ue-5.9-unix-file-size.patch"
 bash Tools/Rylra/package_linux_server.sh "$HOME/rylra-build"
 python3 -B Tools/Rylra/host_camp.py start --linux-server "$HOME/rylra-build/LinuxServer" \
   --state-dir "$HOME/.local/share/Rylra" --camp meadow
